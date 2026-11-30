@@ -20,7 +20,11 @@ See `VERSIONS.md`.
 
 ## PHONIEX AI engines (free Qwen first, Claude as backup)
 
-PHONIEX AI (`/assistant`, code in `src/app/api/assistant/route.ts`) replies in English, Modern Standard Arabic or **Emirati dialect**, matching how the user writes.
+PHONIEX AI (`/assistant`, code in `src/app/api/assistant/route.ts`) is the organising assistant: bookings, appointments, reminders, notes and registrations. It replies in English, Modern Standard Arabic or **Emirati dialect**, matching how the user writes.
+
+- **Notifications:** saved reminders and appointments notify at the times picked under "Notify me" (at the time, 15 min, 1 hour, 2 hours or 1 day before), through browser notifications (`public/sw.js`) plus an in-page alert. They work while the page is open or installed to the home screen. "Add to calendar" downloads an `.ics` with the same alerts, so the phone reminds people even when the site is closed.
+- **Upcoming** (`/assistant.html#upcoming`) lists everything coming up by day.
+- **Record & minutes** (meeting room → "Record & minutes" tab) records the meeting, shows the words live, and has PHONIEX AI write the minutes (summary, decisions, action items, reminders) to download as Word or PDF, share in the room chat, or add to a calendar. Room members can save the audio to Files. After pulling this change, redeploy the Apps Script (`era-backend/Code.gs`) so members' recordings are labelled as meeting recordings.
 
 It tries the engines in this order:
 
