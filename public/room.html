@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script src="/i18n/ar-ae.js"></script><script src="/i18n.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Conversation</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Inter:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600&display=swap" rel="stylesheet">
@@ -133,7 +134,7 @@ document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.cl
 /* ---------- record & minutes ---------- */
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-const LANGS=[['en-US','English'],['ar-AE','عربي / إماراتي']];let li=(navigator.language||'').startsWith('ar')?1:0;
+const LANGS=[['en-US','English'],['ar-AE','عربي / إماراتي']];let li=(window.PHX_LANG||'ar')==='ar'||(navigator.language||'').startsWith('ar')?1:0;
 $('recLang').textContent=LANGS[li][1];$('recLang').onclick=()=>{if(recOn)return;li=1-li;$('recLang').textContent=LANGS[li][1]};
 let recOn=false,mr=null,chunks=[],sr=null,stream=null,t0=0,tick=null,audio=null,minutes=null;
 const canMake=()=>{$('mkMin').disabled=$('trans').value.trim().length<20};

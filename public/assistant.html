@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script src="/i18n/ar-ae.js"></script><script src="/i18n.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="manifest" href="/assistant.webmanifest"><meta name="theme-color" content="#0B0806"><meta name="apple-mobile-web-app-capable" content="yes">
 <title>PHONIEX AI</title>
@@ -549,7 +550,7 @@ function setKind(){q.placeholder=kind?{note:'What should I note down?',form:'Des
 
 /* ---------- voice ---------- */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec=null,heard=false;
-let vlang=LS.get('phx_vlang',(navigator.language||'').startsWith('ar')?'ar-AE':'en-US');
+let vlang=LS.get('phx_vlang',(window.PHX_LANG||'ar')==='ar'||(navigator.language||'').startsWith('ar')?'ar-AE':'en-US');
 const setLang=()=>{$('lang').textContent=vlang==='ar-AE'?'ع':'EN';$('lang').title=vlang==='ar-AE'?'Voice: Arabic (tap for English)':'Voice: English (tap for Arabic)'};setLang();
 $('lang').onclick=()=>{vlang=vlang==='ar-AE'?'en-US':'ar-AE';LS.set('phx_vlang',vlang);setLang();say(vlang==='ar-AE'?'Voice set to Arabic':'Voice set to English')};
 function say(t){$('voiceMsg').textContent=t;clearTimeout(say.t);if(t)say.t=setTimeout(()=>{if(!rec)$('voiceMsg').textContent=''},6000)}
