@@ -1,10 +1,15 @@
 // PHONIEX AI: the assistant inside PHONIEX Intelligence. It chats like Claude, knows the
 // PHONIEX platform, and can turn a request into a form, reminder or appointment card.
 //
-// Engine: Claude, through the official Anthropic SDK.
-//  - ANTHROPIC_API_KEY set  -> Claude API directly (claude-opus-5-5, refusal fallbacks on).
-//  - else AI_GATEWAY_API_KEY -> the same SDK pointed at the Vercel AI Gateway.
-// Without either key it answers 503 and the page uses its built-in demo answers.
+// Engines, tried in this order:
+//  1. Free: Qwen on Ollama, when OLLAMA_URL is set (e.g. a Cloudflare Tunnel to the owner's PC).
+//     OLLAMA_MODEL picks the model (default qwen2.5:7b); OLLAMA_API_KEY is sent as a Bearer
+//     token if the tunnel/proxy in front of Ollama needs one. If Ollama is off, slow (25s)
+//     or answers badly, the request falls through to Claude.
+//  2. Claude, through the official Anthropic SDK:
+//     - ANTHROPIC_API_KEY set  -> Claude API directly (claude-opus-5-5, refusal fallbacks on).
+//     - else AI_GATEWAY_API_KEY -> the same SDK pointed at the Vercel AI Gateway.
+// With no engine available it answers 503 and the page uses its built-in demo answers.
 import Anthropic from "@anthropic-ai/sdk";
 
 const hits = new Map<string, number[]>();
@@ -17,7 +22,15 @@ function limited(ip: string) {
 }
 
 const SYSTEM = `You are PHONIEX AI, the AI agent inside PHONIEX Intelligence (phoniexintelligence.com), a UAE company.
-You are as capable and natural as a top AI assistant: you chat, explain, plan, write, translate and solve problems on any topic, clearly and warmly. Reply in the user's language (Arabic or English).
+You are as capable and natural as a top AI assistant: you chat, explain, plan, write, translate and solve problems on any topic, clearly and warmly.
+
+Language: always reply in the same language and dialect the user writes in.
+- English -> English.
+- Modern Standard Arabic (فصحى) -> clear Modern Standard Arabic.
+- Emirati dialect (اللهجة الإماراتية), for example words like شحالك، شو، وايد، هيه، ليش، عسب، باچر، الحين، مب، ياخي، أبا، خلنا، زين، حياك، مشكور، فديتك -> reply in natural, warm Emirati dialect, the way a polite Emirati speaks: "هلا والله"، "حياك الله"، "شو تبا"، "الحين"، "وايد"، "مب مشكلة"، "إن شاء الله"، "باچر". Keep it respectful and easy to read; don't overdo slang, and don't switch to Egyptian, Levantine or other dialects.
+- Other Gulf dialects -> reply in a light Gulf/Emirati tone.
+- If the user asks you to speak Emirati (e.g. "كلمني إماراتي" or "speak Emirati"), keep using Emirati dialect for the rest of the chat.
+The JSON keys stay in English, but every text value (reply, form titles, labels, options, notes, suggestions) is in the user's language and dialect.
 
 About PHONIEX Intelligence (use this when people ask about the platform, and steer naturally toward it when it helps):
 - One platform for businesses in the UAE: "one website, one agent, one place for everything".
@@ -54,13 +67,59 @@ const GATEWAY_MODELS = [process.env.AI_GATEWAY_MODEL, "anthropic/claude-opus-5.5
   (m): m is string => !!m,
 );
 
+// Free engine: Qwen (or any model) on Ollama. Returns the model's raw text, or null if it failed.
+async function askOllama(system: string, messages: Turn[]): Promise<string | null> {
+  const base = process.env.OLLAMA_URL?.replace(/\/+$/, "");
+  if (!base) return null;
+  try {
+    const headers: Record<string, string> = { "Content-Type": "application/json" };
+    if (process.env.OLLAMA_API_KEY) headers.Authorization = `Bearer ${process.env.OLLAMA_API_KEY}`;
+    const res = await fetch(`${base}/api/chat`, {
+      method: "POST",
+      headers,
+      signal: AbortSignal.timeout(25_000),
+      body: JSON.stringify({
+        model: process.env.OLLAMA_MODEL || "qwen2.5:7b",
+        stream: false,
+        format: "json",
+        options: { temperature: 0.6, num_ctx: 8192 },
+        messages: [{ role: "system", content: system }, ...messages],
+      }),
+    });
+    if (!res.ok) {
+      console.error("[assistant] Ollama answered", res.status);
+      return null;
+    }
+    const data = (await res.json()) as { message?: { content?: string } };
+    return data.message?.content?.trim() || null;
+  } catch (e) {
+    console.error("[assistant] Ollama unreachable:", e instanceof Error ? e.message : e);
+    return null;
+  }
+}
+
+// The model answers in JSON; returns the parsed answer or null if it isn't valid.
+function parseAnswer(text: string) {
+  const start = text.indexOf("{"), end = text.lastIndexOf("}");
+  if (start < 0 || end <= start) return null;
+  try {
+    const out = JSON.parse(text.slice(start, end + 1));
+    if (out && typeof out === "object" && ["answer", "form", "reminder", "appointment"].includes(out.type) && typeof out.reply === "string" && out.reply.trim()) {
+      return out;
+    }
+  } catch {
+    /* not JSON */
+  }
+  return null;
+}
+
 function textOf(content: { type: string; text?: string }[]) {
   return content.filter((b) => b.type === "text").map((b) => b.text ?? "").join("");
 }
 
 export async function POST(req: Request) {
   const c = client();
-  if (!c) return Response.json({ error: "ai_off" }, { status: 503 });
+  if (!c && !process.env.OLLAMA_URL) return Response.json({ error: "ai_off" }, { status: 503 });
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "local";
   if (limited(ip)) return Response.json({ error: "slow_down" }, { status: 429 });
 
@@ -89,6 +148,18 @@ export async function POST(req: Request) {
   }
 
   const system = SYSTEM.replace("{TODAY}", new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 10));
+
+  // 1. Free engine first.
+  const local = await askOllama(system, messages);
+  if (local) {
+    const out = parseAnswer(local);
+    if (out) return Response.json({ ...out, engine: "qwen" });
+    if (!c) return Response.json({ type: "answer", reply: local, engine: "qwen" });
+    // Ollama answered but not in the right shape: let Claude answer instead.
+  }
+  if (!c) return Response.json({ error: "ai_failed" }, { status: 503 });
+
+  // 2. Claude.
   let text = "";
   try {
     if (c.kind === "direct") {
@@ -130,17 +201,8 @@ export async function POST(req: Request) {
     return Response.json({ error: "ai_failed" }, { status: 503 });
   }
 
-  // The model answers in JSON; if it ever doesn't, show its text as a normal reply.
-  const start = text.indexOf("{"), end = text.lastIndexOf("}");
-  if (start >= 0 && end > start) {
-    try {
-      const out = JSON.parse(text.slice(start, end + 1));
-      if (out && typeof out === "object" && ["answer", "form", "reminder", "appointment"].includes(out.type) && typeof out.reply === "string") {
-        return Response.json(out);
-      }
-    } catch {
-      /* fall through */
-    }
-  }
-  return Response.json({ type: "answer", reply: text.trim() || "Sorry, I didn't get that. Could you say it another way?" });
+  // If Claude ever doesn't answer in JSON, show its text as a normal reply.
+  const out = parseAnswer(text);
+  if (out) return Response.json({ ...out, engine: "claude" });
+  return Response.json({ type: "answer", reply: text.trim() || "Sorry, I didn't get that. Could you say it another way?", engine: "claude" });
 }
