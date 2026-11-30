@@ -12,6 +12,7 @@
 //     - else AI_GATEWAY_API_KEY -> the same SDK pointed at the Vercel AI Gateway.
 // With no engine available it answers 503 and the page uses its built-in demo answers.
 import Anthropic from "@anthropic-ai/sdk";
+import { activityNotes } from "@/lib/emirati-activities";
 
 const hits = new Map<string, number[]>();
 function limited(ip: string) {
@@ -231,7 +232,8 @@ export async function POST(req: Request) {
       else messages.push({ ...t });
     }
 
-    const r = await run(SYSTEM.replace("{TODAY}", today()), messages, okChat, false);
+    const hidden = activityNotes([message, ...history.slice(-4).map((h) => h.content)].join("\n"));
+    const r = await run(SYSTEM.replace("{TODAY}", today()) + hidden, messages, okChat, false);
     if (!r) return Response.json({ error: "ai_failed" }, { status: 503 });
     if ("refusal" in r) return Response.json({ type: "answer", reply: "Sorry, I can't help with that one. Is there something else I can organise for you?", engine: r.engine });
     if ("out" in r) return Response.json({ ...r.out, engine: r.engine });
