@@ -497,7 +497,7 @@ One PHONIEX Intelligence. Many Roles. || PHONIEX Intelligence واحد… وأد
 Only you see details || التفاصيل لك إنت بس
 Only you. Customers can see and cancel their own bookings, and nothing else. || إنت بس. العملاء يشوفون ويلغون حجوزاتهم هم، ولا شي غيرها.
 Open || افتح
-Open PHONIEX AI || افتح PHONIEX AI
+Open PHONIEX AI || افتح مساعد العنقاء
 Open and closed || مفتوح ومسكّر
 Open form || افتح النموذج
 Open menu || افتح القايمة
@@ -521,8 +521,8 @@ Over AED 100,000 || أكثر من ١٠٠,٠٠٠ درهم
 Owner || صاحب الشغل
 Owner key || مفتاح صاحب الشغل
 Owner sign-in || دخول صاحب الشغل
-PHONIEX AI can make mistakes. Check dates and details before you share. || PHONIEX AI يمكن يغلط. شيّك على التواريخ والتفاصيل قبل ما تشارك.
-PHONIEX AI is writing the minutes… || PHONIEX AI قاعد يكتب المحضر…
+PHONIEX AI can make mistakes. Check dates and details before you share. || مساعد العنقاء يمكن يغلط. شيّك على التواريخ والتفاصيل قبل ما تشارك.
+PHONIEX AI is writing the minutes… || مساعد العنقاء قاعد يكتب المحضر…
 PHONIEX Intelligence Bots handle routine work like reminders and exports, so you don't have to do it by hand. || بوتات PHONIEX Intelligence تشيل الشغل الروتيني مثل التذكيرات والتصدير، فما تحتاج تسويه بيدك.
 PHONIEX Intelligence Finds Answers || PHONIEX Intelligence يلقى لك الجواب
 PHONIEX Intelligence Handles What's Next || PHONIEX Intelligence يتكفل بالخطوة الياية
@@ -607,7 +607,7 @@ Reborn || انبعاث
 Received || وصل
 Recents || الأخيرة
 Record & minutes || التسجيل والمحضر
-Record the meeting and PHONIEX AI writes the minutes for you: summary, decisions, action items and follow-up reminders. Works in English, Arabic and Emirati. || سجّل الاجتماع وPHONIEX AI يكتب لك المحضر: ملخص، قرارات، مهام وتذكيرات متابعة. يشتغل بالإماراتي والعربي والإنجليزي.
+Record the meeting and PHONIEX AI writes the minutes for you: summary, decisions, action items and follow-up reminders. Works in English, Arabic and Emirati. || سجّل الاجتماع ومساعد العنقاء يكتب لك المحضر: ملخص، قرارات، مهام وتذكيرات متابعة. يشتغل بالإماراتي والعربي والإنجليزي.
 Recording isn’t supported in this browser. Open the room in Chrome or Safari. || التسجيل ما يشتغل في هالمتصفح. افتح الغرفة في كروم أو سفاري.
 Recruitment interviews || مقابلات التوظيف
 Register for the upcoming test. || سجّل في الاختبار الياي.
@@ -961,7 +961,7 @@ Set a reminder || سوّ تذكير
 Book an appointment || احجز موعد
 Suggestions · tap to use, or keep typing || اقتراحات · اضغط عشان تستخدمها، أو كمّل كتابة
 Hide suggestions || خفّ الاقتراحات
-Nothing saved yet. Ask PHONIEX AI to create one, then tap Save. || ما في شي محفوظ للحين. اطلب من PHONIEX AI يسويه، وبعدين اضغط حفظ.
+Nothing saved yet. Ask PHONIEX AI to create one, then tap Save. || ما في شي محفوظ للحين. اطلب من مساعد العنقاء يسويه، وبعدين اضغط حفظ.
 Question || سؤال
 Answer type || نوع الجواب
 Choices || الخيارات
@@ -980,3 +980,6 @@ Rating 1–5 || تقييم ١–٥
 Yes / No || هيه / لا
 File upload || رفع ملف
 and we'll contact you. || وبنتواصل وياك.
+
+PHONIEX AI || مساعد العنقاء
+PHONIEX AI · PHONIEX Intelligence || مساعد العنقاء · PHONIEX Intelligence

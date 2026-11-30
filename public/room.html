@@ -172,7 +172,7 @@ function docHtml(m){const ar=m.language==='ar'||/[؀-ۿ]/.test(m.summary||'');co
  ${L(m.decisions).length?`<h3>${T2.dc}</h3><ul>${L(m.decisions).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
  ${L(m.actions).length?`<h3>${T2.a}</h3><table><tr><th>#</th><th>${T2.a}</th><th>${T2.o}</th><th>${T2.due}</th></tr>${L(m.actions).map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.task||x)}</td><td>${esc(x.owner||'')}</td><td>${esc(x.due||'')}</td></tr>`).join('')}</table>`:''}
  ${L(m.reminders).length?`<h3>${T2.r}</h3><ul>${L(m.reminders).map(x=>`<li>${esc(x.title)} · ${esc(x.date||'')} ${esc(x.time||'')}</li>`).join('')}</ul>`:''}
- <p class="meta" style="margin-top:16px">PHONIEX Intelligence · PHONIEX AI</p></div>`}
+ <p class="meta" style="margin-top:16px">PHONIEX Intelligence · ${ar?'مساعد العنقاء':'PHONIEX AI'}</p></div>`}
 function showMinutes(){const m=minutes;$('minOut').innerHTML=`<div class="doc" id="docBody">${docHtml(m)}</div>
  <div class="mrow" style="margin-top:10px"><button class="btn sm" id="dWord" type="button">Download Word</button><button class="btn sm ghost" id="dPdf" type="button">Print / PDF</button>${SCRIPT_URL&&me?'<button class="btn sm ghost" id="dShare" type="button">Share in chat</button>':''}${L(m.reminders).length?'<button class="btn sm ghost" id="dCal" type="button">Add reminders to calendar</button>':''}</div>`;
  const name=(m.title||'Meeting minutes').replace(/[^\w\- ؀-ۿ]/g,'').slice(0,60)||'Meeting minutes';
