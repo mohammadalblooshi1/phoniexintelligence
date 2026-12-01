@@ -11,6 +11,7 @@
 //     - ANTHROPIC_API_KEY set  -> Claude API directly (claude-opus-5-5, refusal fallbacks on).
 //     - else AI_GATEWAY_API_KEY -> the same SDK pointed at the Vercel AI Gateway.
 // With no engine available it answers 503 and the page uses its built-in demo answers.
+// Photos ("Snap it, book it", mode "photo") go to OLLAMA_VISION_MODEL when set, otherwise Claude.
 import Anthropic from "@anthropic-ai/sdk";
 import { activityNotes } from "@/lib/emirati-activities";
 
@@ -79,7 +80,31 @@ Answer with ONE JSON object and nothing else:
  "language":"en|ar"}
 Use empty arrays when there is nothing for a section. "reminders" are follow-ups worth a reminder (deadlines, next meeting).`;
 
+// "Snap it, book it": the user sends a photo of an invitation card, appointment slip, school
+// notice or ticket, and PHONIEX AI turns it into an appointment or reminder. The photo is only
+// read to fill the card; this route never stores or logs it.
+const PHOTO = `
+
+PHOTO MODE ("Snap it, book it"): the user sent a photo, usually an invitation or wedding card, a clinic or hospital appointment slip, a school notice, a ticket or a poster, so you can save it for them.
+- Read the date, time, place and who or what it is for from the photo. Cards are often in Arabic, English or both. If a Hijri date is shown, convert it to Gregorian only when you are sure; otherwise say so.
+- Pick "appointment" for anything with a time to attend (weddings, visits, clinic appointments, school meetings, events); "reminder" for a deadline or due date; "note" when there is no date (for example a business card); "answer" when the photo is unreadable or is not a card, slip, notice or ticket, and kindly ask them to type the details.
+- Never invent anything that is not visible. If the date or time is missing or unclear, pick a sensible one and say clearly in "reply" that they should check it.
+- Start "reply" with one short line saying what you read from the photo (in Emirati: for example "قريت من الكرت: ...").
+- Use at most 3 alerts: PHONIEX never sends more than 3 alerts for one item.
+- Do not copy Emirates ID numbers, card numbers, file or medical record numbers or medical details into the result. A title, who it is with, the place and the time are enough.
+- If the user wrote a message with the photo, follow it. If the photo has no Arabic or English text to go by, reply in Emirati Arabic.`;
+
 type Turn = { role: "user" | "assistant"; content: string };
+type ClaudeTurn = { role: "user" | "assistant"; content: string | Anthropic.ContentBlockParam[] };
+type Photo = { mediaType: "image/jpeg" | "image/png" | "image/webp"; data: string };
+
+// Accepts a data URL ("data:image/jpeg;base64,...") of a reasonable size; anything else is rejected.
+function photoFrom(v: unknown): Photo | null {
+  if (typeof v !== "string" || v.length > 7_000_000) return null;
+  const m = /^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/.exec(v);
+  if (!m || m[2].length < 200) return null;
+  return { mediaType: m[1] as Photo["mediaType"], data: m[2] };
+}
 type Engine = "qwen" | "claude";
 
 function client() {
@@ -98,9 +123,12 @@ function textOf(content: { type: string; text?: string }[]) {
 }
 
 // Free engine: Qwen (or any model) on Ollama. Returns the model's raw text, or null if it failed.
-async function askOllama(system: string, messages: Turn[], long: boolean): Promise<string | null> {
+// `vision` sends photos to a vision model (OLLAMA_VISION_MODEL, e.g. qwen2.5vl:7b) on the last user turn.
+async function askOllama(system: string, messages: Turn[], long: boolean, vision?: { model: string; images: string[] }): Promise<string | null> {
   const base = process.env.OLLAMA_URL?.replace(/\/+$/, "");
   if (!base) return null;
+  const turns: (Turn & { images?: string[] })[] = messages.map((t) => ({ ...t }));
+  if (vision && turns.length) turns[turns.length - 1].images = vision.images;
   try {
     const headers: Record<string, string> = { "Content-Type": "application/json" };
     if (process.env.OLLAMA_API_KEY) headers.Authorization = `Bearer ${process.env.OLLAMA_API_KEY}`;
@@ -109,11 +137,11 @@ async function askOllama(system: string, messages: Turn[], long: boolean): Promi
       headers,
       signal: AbortSignal.timeout(long ? 60_000 : 25_000),
       body: JSON.stringify({
-        model: process.env.OLLAMA_MODEL || "qwen2.5:7b",
+        model: vision?.model || process.env.OLLAMA_MODEL || "qwen2.5:7b",
         stream: false,
         format: "json",
         options: { temperature: 0.5, num_ctx: long ? 16384 : 8192 },
-        messages: [{ role: "system", content: system }, ...messages],
+        messages: [{ role: "system", content: system }, ...turns],
       }),
     });
     if (!res.ok) {
@@ -129,7 +157,7 @@ async function askOllama(system: string, messages: Turn[], long: boolean): Promi
 }
 
 // Backup engine: Claude. Returns text, "refusal", or throws.
-async function askClaude(c: NonNullable<ReturnType<typeof client>>, system: string, messages: Turn[]): Promise<string> {
+async function askClaude(c: NonNullable<ReturnType<typeof client>>, system: string, messages: ClaudeTurn[]): Promise<string> {
   if (c.kind === "direct") {
     const res = await c.sdk.beta.messages.create({
       model: "claude-opus-5-5",
@@ -138,7 +166,7 @@ async function askClaude(c: NonNullable<ReturnType<typeof client>>, system: stri
       fallbacks: "default",
       output_config: { effort: "medium" },
       system,
-      messages,
+      messages: messages as Anthropic.Beta.Messages.BetaMessageParam[],
     });
     return res.stop_reason === "refusal" ? "refusal" : textOf(res.content);
   }
@@ -189,14 +217,45 @@ async function run(system: string, messages: Turn[], ok: (o: Record<string, unkn
   return { raw: text, engine: "claude" as Engine };
 }
 
-const today = () => new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 10);
+// Photo version of run(): a local vision model first (only when OLLAMA_VISION_MODEL is set), then Claude.
+async function runPhoto(system: string, text: string, photo: Photo) {
+  const c = client();
+  const visionModel = process.env.OLLAMA_VISION_MODEL;
+  if (visionModel) {
+    const local = await askOllama(system, [{ role: "user", content: text }], true, { model: visionModel, images: [photo.data] });
+    if (local) {
+      const out = jsonIn(local);
+      if (okChat(out)) return { out: out!, engine: "qwen" as Engine };
+      if (!c) return { raw: local, engine: "qwen" as Engine };
+    }
+  }
+  if (!c) return null;
+  const reply = await askClaude(c, system, [
+    { role: "user", content: [{ type: "image", source: { type: "base64", media_type: photo.mediaType, data: photo.data } }, { type: "text", text }] },
+  ]);
+  if (reply === "refusal") return { refusal: true, engine: "claude" as Engine };
+  const out = jsonIn(reply);
+  if (okChat(out)) return { out: out!, engine: "claude" as Engine };
+  return { raw: reply, engine: "claude" as Engine };
+}
+
+// PHONIEX never sends more than 3 alerts for one item.
+function capAlerts(out: Record<string, unknown>) {
+  for (const k of ["appointment", "reminder"]) {
+    const item = out[k] as { alerts?: unknown } | undefined;
+    if (item && Array.isArray(item.alerts)) item.alerts = item.alerts.slice(0, 3);
+  }
+  return out;
+}
+
+const today = () =>new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 10);
 
 export async function POST(req: Request) {
   if (!client() && !process.env.OLLAMA_URL) return Response.json({ error: "ai_off" }, { status: 503 });
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "local";
   if (limited(ip)) return Response.json({ error: "slow_down" }, { status: 429 });
 
-  let body: { message?: unknown; category?: unknown; history?: unknown; mode?: unknown; transcript?: unknown; title?: unknown };
+  let body: { message?: unknown; category?: unknown; history?: unknown; mode?: unknown; transcript?: unknown; title?: unknown; image?: unknown };
   try {
     body = await req.json();
   } catch {
@@ -204,6 +263,21 @@ export async function POST(req: Request) {
   }
 
   try {
+    // Snap it, book it: a photo of a card, slip, notice or ticket becomes an appointment or reminder.
+    if (body.mode === "photo") {
+      if (!client() && !process.env.OLLAMA_VISION_MODEL) return Response.json({ error: "ai_off" }, { status: 503 });
+      const photo = photoFrom(body.image);
+      if (!photo) return Response.json({ error: "bad_photo" }, { status: 400 });
+      const note = typeof body.message === "string" ? body.message.trim().slice(0, 1000) : "";
+      const category = typeof body.category === "string" ? body.category.slice(0, 40) : "";
+      const text = (category ? `[My field: ${category}] ` : "") + (note || "Save this for me from the photo.");
+      const r = await runPhoto(SYSTEM.replace("{TODAY}", today()) + PHOTO, text, photo);
+      if (!r) return Response.json({ error: "ai_failed" }, { status: 503 });
+      if ("refusal" in r) return Response.json({ type: "answer", reply: "Sorry, I can't help with that photo. Type the date, time and place, and I'll set it up.", engine: r.engine });
+      if ("out" in r) return Response.json({ ...capAlerts(r.out!), engine: r.engine });
+      return Response.json({ type: "answer", reply: (r.raw ?? "").trim() || "Sorry, I couldn't read that photo. Type the date, time and place, and I'll set it up.", engine: r.engine });
+    }
+
     // Meeting minutes from a recorded transcript.
     if (body.mode === "minutes") {
       const transcript = typeof body.transcript === "string" ? body.transcript.trim().slice(0, 40000) : "";
