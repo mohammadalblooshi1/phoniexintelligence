@@ -74,3 +74,75 @@ Booking and AI products:
 - Bookings stop at confirmation: no user-controlled reminder limits, and spam after sign-up is a known complaint (Booksy).
 - Recording without clear consent is a live trust problem (the Otter lawsuit).
 - Language toggles use flag icons, and the identity cues are "Arabian nights" clichés or missing entirely.
+
+---
+
+## 2026-12-01 (UAE time)
+
+Note: text-only fetching again, so colours were rarely visible. The Umm Al Quwain museum page (moet.gov.ae) and a Square community thread failed to load and are not counted. Vendor figures below are the vendors' own claims.
+
+### Sites checked today (29)
+
+UAE sites (look, feel, tone):
+1. Fujairah Tourism — https://tourism.fujairah.ae/ — Itinerary builder, 360° tours of the fort, the museum and Masafi, and an accessibility panel with a night mode. The footer shows a "last updated" date.
+2. Visit Ajman — https://visit-ajman.ae/en/destinations/ — "Ajman Echo" AI guide with suggested prompts, a happiness rating widget, and complaint and WhatsApp links. Warm "Sincerely Emirati" copy built around coffee, dates and the hand-on-heart greeting.
+3. Visit Ras Al Khaimah, Al Jazirah Al Hamra — https://visitrasalkhaimah.com/discover/attractions/al-jazirah-al-hamra/ — Identity from coral-stone houses, barjeel and pearling. "Add to my trip" button. The language menu uses flag emojis (avoid this).
+4. Sharjah Art Foundation, Visit — https://sharjahart.org/en/visit — Plain, practical tone. Tours in Arabic, English, Farsi, Hindi and Urdu with 2–3 days' notice. Detailed cookie choices.
+5. ICP, People of Determination and seniors — https://icp.gov.ae/en/services/services-for-people-of-determination-and-the-elderly/ — Sign-language avatar, read-aloud and a night reading mode. Seniors aged 70+ have fewer steps (no re-fingerprinting).
+6. Al Khayma Heritage Restaurant (Michelin) — https://guide.michelin.com/en/dubai-emirate/dubai/restaurant/al-khayma — Bib Gourmand. Bread is baked in view and the place is part museum. Bookings by phone only. OpenTable lists different hours and a different address.
+7. GHAFF fragrance house (Grazia) — https://graziamagazine.com/me/articles/emirati-fragrance-house-ghaff/ — Named after the ghaf tree. Its scents are named after UAE places and ideas (Murban, Jaywan). Quiet, confident premium tone.
+8. UAE fragrance founders (Monocle) — https://monocle.com/design/uae-fragrance-entrepreneurs/ — Scent as hospitality (bukhoor, layering), including one brand made to scent rooms rather than skin.
+9. Oudcraft (Dubai Design Week) — https://www.dubaidesignweek.ae/marketplace/2024/oud-craft — Emirati oud brand with a dark-grey, black and white palette and a responsible-sourcing story.
+10. Dunes & Waves café (Dubai Design Week) — https://www.dubaidesignweek.ae/marketplace/2023/dunes-waves/ — Camel-milk coffee, ghaf honey and date latte. Local-farm wellness positioning.
+11. Daan Coffee, Abu Dhabi (Khaleej Times) — https://www.khaleejtimes.com/lifestyle/food/abu-dhabi-daan-coffee-emirati-cafe — Family-run. The interior is inspired by palm-frond homes, with daily bukhoor, and guests are welcomed with Emirati coffee.
+12. Dubai Calendar (App Store) — https://apps.apple.com/ae/app/dubai-calendar/id501018460 — Government events and tickets app, rated 3.3. Reviewers object to having to accept tracking before buying.
+13. Etihad, Al Ain Oasis — https://www.etihad.com/en-be/abu-dhabi/attractions/al-ain-oasis — Falaj and date-palm story, with advice on the best time of day and which days are busy.
+14. Mall of the Emirates Digital Concierge — https://malloftheemirates.com/en/Digital-Concierge — Send a store name and a photo on WhatsApp, and staff shop for you and deliver within 4 hours. It does not say whether the agents are people or AI.
+15. Kempinski MoE Digital Concierge — https://www.kempinski.com/en/mall-of-the-emirates/overview/services-and-facilities/digital-concierge-services — 24/7 WhatsApp concierge for dining, spa and tours. Generic luxury tone.
+16. ServiceMarket (Trustpilot) — https://ca.trustpilot.com/review/servicemarket.com — UAE home services, rated 3.7. Complaints: same-day cancellations after payment, slow refunds, and WhatsApp that only notifies and cannot be replied to.
+
+Booking and AI products:
+17. Zavis — https://www.zavis.ai/ai-receptionist-comparison-uae — UAE clinic AI on WhatsApp, Instagram and phone, with 52 EMR links. Unsure or clinical cases go to staff in about 10 s. After a no-show it sends one WhatsApp offering two slots.
+18. Mursalai (Product Hunt) — https://www.producthunt.com/products/mursalai — GCC clinic WhatsApp bot. Thin page with inconsistent claims.
+19. Gallabox voice agents — https://gallabox.com/blog/ai-voice-agents-dubai — A voice call continues on WhatsApp with the same context. The Arabic FAQ answer is an unfilled placeholder.
+20. Square AI Receptionist (NextClient) — https://squareup.com/us/en/app-marketplace/app/ai-receptionist — Voice booking into the Square calendar. US and Canada only.
+21. SimplyBook.me Ask Simply and AI Voice Booking — https://simplybook.me/en/ai-voice-booking — Owner-side setup by chat, plus customer voice or typed booking. Says voice is not stored, only text. Paid per "AI credit".
+22. Read.ai — https://www.read.ai/post/six-new-languages-now-supported — Notes in 25+ languages including Arabic, with automatic language detection.
+23. Sembly AI (press release, 2023) — https://www.einpresswire.com/article_print/651136985/sembly-ai-expands-global-reach-with-support-for-right-to-left-languages-like-arabic-and-hebrew-in-ai-meeting-notes — Arabic RTL notes, and a chatbot that answers questions across many meetings.
+24. HappyScribe Arabic notetaker — https://www.happyscribe.com/ai-meeting-notetaker/arabic — Handles Arabic/English switching mid-meeting, gives summaries in the original language, and has an in-call pause/remove control.
+25. Verloop (Dubai clinics) — https://www.verloop.io/blog/whatsapp-automate-patient-engagement-dubai-clinic/ — WhatsApp check-in, pre-visit instructions and lab alerts. Claims to understand Gulf dialect.
+26. Mindbody (checkthat.ai summary) — https://checkthat.ai/brands/mindbody/reviews — Complaints: price, bugs, rigid customisation.
+27. Booker (Capterra) — https://www.capterra.com/p/90708/Booker/reviews/ — Group and multi-service bookings are hard. Outages and billing errors.
+28. Zocdoc waitlist guide — https://www.zocdoc.com/resources/blog/article/how-to-improve-patient-waitlist-management-and-fill-cancellations-faster/ — Offers a freed slot to a few people at a time, and the first to confirm gets it. Cites an Emirates Health Services no-show model.
+29. NexHealth reminders — https://www.nexhealth.com/features/reminders — Reminders 1 week, 1 day and 1 hour before, with no cap on how many. Confirm with one click.
+
+### Unique ideas worth keeping
+
+1. **Snap it, book it.** From https://malloftheemirates.com/en/Digital-Concierge (requests made by photo).
+   - Why unique: no booking assistant seen accepts a photo of an invitation card, a clinic slip or a wedding card as the starting point.
+   - PHONIEX version: the user sends a photo of a card or appointment slip, and مساعد العنقاء reads the date, time and place, then offers to save it with reminders (still within the 3-alert limit).
+2. **Gentle "quiet time" hint when booking.** From https://www.etihad.com/en-be/abu-dhabi/attractions/al-ain-oasis (advice on time of day and busy days).
+   - Why unique: booking tools show free slots, not how crowded a time usually is.
+   - PHONIEX version: one optional line such as "هالوقت عادةً زحمة، العصر أهدى", based on the business's own past bookings and never pushy.
+3. **Ask across all past minutes.** From Sembly's cross-meeting chatbot (einpresswire link above).
+   - Why unique: the log only covers recording minutes, not asking questions across them.
+   - PHONIEX version: "شو اتفقنا عن الميزانية في آخر ٣ اجتماعات؟" answered in Emirati Arabic, citing which meeting each point came from. Only the user's own private minutes are searched.
+4. **Seniors and People of Determination mode.** From https://icp.gov.ae/en/services/services-for-people-of-determination-and-the-elderly/.
+   - Why unique: no booking assistant seen offers a slower, simpler path, and ICP shows it is expected in the UAE.
+   - PHONIEX version: one toggle that gives larger text, reads the reply aloud, asks one question at a time, and offers "كلم شخص" earlier by default.
+5. **"Last checked" stamp on facts the assistant quotes.** From the Fujairah footer date and the Michelin/OpenTable mismatch on Al Khayma's hours and address.
+   - Why unique: it builds on the honesty pillar, because listings online often contradict each other.
+   - PHONIEX version: when the assistant gives opening hours or an address, it adds "آخر تأكيد: ..." and says plainly when it is unsure.
+6. **Ghaf, areesh and the hand-on-heart welcome as identity cues.** From GHAFF (ghaf tree), Daan Coffee (palm-frond homes) and Visit Ajman (hand-on-heart greeting).
+   - Why unique: these are new Emirati cues beyond the heritage-house language already in the log, with no flags or falcons.
+   - PHONIEX version: ghaf-leaf line icons, a woven palm-frond (areesh) texture for backgrounds, and an opening animation where the assistant greets with a hand on its heart. Plans and booking types get local names in the GHAFF style.
+
+### Gaps seen in others
+
+- AI status is hidden: Mall of the Emirates calls its agents "expert agents" without saying whether they are people or AI, and Gallabox only advises disclosing AI "if asked".
+- "Arabic support" usually means MSA or a language list. Dialect is claimed (Verloop, HappyScribe) but never shown, and Gallabox's Arabic FAQ answer is an unfilled placeholder.
+- Reminders have no cap (NexHealth), so PHONIEX's 3-alert limit stands out.
+- WhatsApp is used one-way (ServiceMarket), so customers cannot reply to fix a problem.
+- Government apps force tracking consent before purchase (Dubai Calendar). PHONIEX can stay consent-light.
+- Group and multi-service bookings are clumsy (Booker), and nobody handles a family booking several people at once in one chat.
+- Directory data conflicts (Michelin vs OpenTable), with no "last verified" signal anywhere.
