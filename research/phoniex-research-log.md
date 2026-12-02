@@ -146,3 +146,74 @@ Booking and AI products:
 - Government apps force tracking consent before purchase (Dubai Calendar). PHONIEX can stay consent-light.
 - Group and multi-service bookings are clumsy (Booker), and nobody handles a family booking several people at once in one chat.
 - Directory data conflicts (Michelin vs OpenTable), with no "last verified" signal anywhere.
+
+---
+
+## 2026-12-02 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Some official sites (Qasr Al Hosn, Hatta) give little detail, so reseller listings (Klook, Kidzapp) were used alongside them. Vendor and competitor-written reviews (Synthflow on Goodcall, AInora on Arini, Jamie on Otter/Fireflies) are biased and treated with care.
+
+### Sites checked today (28)
+
+UAE sites (look, feel, tone):
+1. Al Bait Sharjah and Al Faya Lodge (Dezeen) — https://www.dezeen.com/2020/01/23/shurooq-al-faya-lodge-al-bait-hotel-sharjah — Restored 19th-century family homes beside the souk, where guests sleep in the rooms rather than look at them. Al Faya is an old desert petrol station turned into a five-room lodge.
+2. Qasr Al Hosn tickets — https://tickets.qasralhosn.ae/ (plus https://www.klook.com/activity/27622-qasr-al-hosn-ticket) — The House of Artisans and the grounds are free. The fort itself is ticketed. No language or visitor categories are shown. A reseller reviewer mentions a coffee welcome.
+3. Visit Hatta, Wadi Hub — https://www.visithatta.com/en/play/adventures — Bold all-caps, upbeat family tone. Activities are listed as cards, but you book by phoning the operators. "Book Now" goes to hotel rooms instead. No weather information.
+4. KHDA parent summary reports — https://web.khda.gov.ae/en/About-Us/Whats-New/Parent-summary-and-wellbeing-reports-for-all-priva — Each parent gets a short personal summary of a long school inspection report.
+5. Logma, Dubai Mall — https://thedubaimall.com/en/shop/logma — Warm "heritage through a modern lens" copy, but generic "Middle Eastern" wording, with nothing clearly Emirati named.
+6. Talli House at Sikka (Dubai Media Office) — https://www.mediaoffice.ae/en/news/2023/february/26-02/talli-threads-bring-together — Talli (UNESCO-listed braided thread craft) shown through textiles, furniture and live craftswomen.
+7. Nakhlah (Dubai Design Week) — https://www.dubaidesignweek.ae/marketplace/2025/nakhlah — Young Emirati founders. The palm tree stands for generosity and resilience. Dates, totes, hoodies. Proud, youthful tone.
+8. Cultural Foundation Abu Dhabi FAQ — https://culturalfoundation.ae/faqs — Plain practical answers: free entry, prayer rooms, the Musallah location, wheelchairs, the children's library. No language or late-arrival policy.
+9. Mleiha Archaeological Centre (Kidzapp) — https://kidzapp.com/kids-activities/sharjah/explore-the-city/mleiha-archaeological-centre-43743 — Fossil hunts, stargazing and cave tours. You book online, then must phone to fix the date. Clear refund tiers (72 h full, 24 h half). Age and height rules vary by activity.
+10. Al Ain Zoo, Plan Your Visit — https://www.alainzoo.com/en/plan-your-visit — Family tone, wheelchairs for seniors and People of Determination, and a list of closed exhibits. No heat or best-time advice.
+11. GEMS World Academy tour booking — https://www.gemsworldacademy-dubai.com/en/book-a-tour — Lists only hours, an email and a phone number. No slot picker, and "Get a call back" is the only fast path.
+12. Dubai Health app — https://apps.apple.com/ae/app/id1437186269?l=en-gb — Rated 4.3. Dependents, sick-leave certificates, UAE PASS. Reviewers report errors when loading doctors, and WhatsApp support answers "as soon as possible" with no date.
+13. SEHA WhatsApp booking (Abu Dhabi Media Office) — https://www.mediaoffice.abudhabi/en/health/seha-enhance-self-service-by-automating-70-of-patient-bookings/ — Book, change and cancel with Emirates ID plus phone number, synced to the app. No mention of language choice or a human handoff.
+14. Rizek (App Store) — https://apps.apple.com/app/rizek/id1493511485 — 250+ home, beauty and health services in Arabic and English. Reviews: providers do not turn up, and nobody takes ownership afterwards.
+
+Booking and AI products:
+15. Maqsam AI agent — https://maqsam.com/ai-agent — Jordan/GCC Arabic voice AI that claims to handle all dialects and to escalate to people. It does not say whether it tells callers it is an AI.
+16. Luma waitlist — https://help.luma.com/p/waitlist — Waitlisted guests' payments are held and only taken if the host approves them. Approval is manual, with no time limit to claim a spot.
+17. Skedda — https://www.skedda.com/features — Room booking from an interactive floor plan. Check-in by QR code or email confirms the room is really used. Booking windows and quotas.
+18. OpenTable Concierge (Restaurant Online) — https://www.restaurantonline.co.uk/Article/2026/07/22/opentable-expands-its-ai-dining-assistant-concierge/ — AI now on the home page and inside each restaurant's profile for questions such as parking. No stated limits or path to staff.
+19. City AM on AI booking bots — https://www.cityam.com/opentable-launches-ai-concierge-but-do-we-really-need-a-bot-to-book-dinner/ — Concerns about invented details, accidental double bookings and losing human judgement.
+20. Jamie notetaker (vendor blog) — https://www.meetjamie.ai/en/blog/otter-ai-vs-fireflies — Records on the device with no bot, works offline for in-person meetings, and deletes the audio after transcription.
+21. Arini (AInora review) — https://ainora.lt/blog/arini-ai-dental-receptionist-review-alternatives-2026 — Dental AI phone agent. Requests outside its rules go to staff, and it does recall calls. US only, with no language list.
+22. Treatwell (Trustpilot) — https://ca.trustpilot.com/review/treatwell.com?page=8 — Reminders are praised. Complaints: the platform told a customer to "sort it out with the salon", and a closed salon could still be booked.
+23. Resy Notify — https://helpdesk.resy.com/what-is-notify-and-how-does-it-work-BJrJzPQLu — Asks to be alerted when a table matching your criteria opens. The help page is thin on how to claim it.
+24. Goodcall (Synthflow review) — https://synthflow.ai/blog/goodcall-review — The owner describes the business in plain words, the agent is built for them, they run practice calls before going live, and they can roll back. Handoff tries up to 3 contacts in turn. English only, and texts are one-way.
+25. Tock Experiences — https://exploretock.com/join/experiences/ — Free, deposit or prepaid bookings, add-ons, and guest tags such as dietary notes.
+26. Motion (Capterra, low ratings) — https://www.capterra.com/p/214264/Motion/reviews/?rating=2 — Auto-scheduling feels rigid. No undo. The AI support chat was unhelpful. Expensive.
+27. Fathom (Trustpilot) — https://ca.trustpilot.com/review/fathom.video?page=2 — Praised summaries. Complaints: it joins calls at random or misses them, people were recorded without enough notice, and support is email only.
+28. Acuity intake forms — https://acuityscheduling.com/learn/client-intake-form-automation — Returning clients get a short "revisit" form asking only what has changed since their last visit. A different form for each service.
+
+### Unique ideas worth keeping
+
+1. **Personal share of the minutes ("شو المطلوب منك").** From KHDA's per-parent summaries of a long report.
+   - Why unique: notetakers send everyone the same full summary. KHDA shows that a short personal version is what people actually read.
+   - PHONIEX version: after a meeting, each attendee gets only their own action items and deadlines in Emirati Arabic, with a link to the full minutes. Any follow-up still counts toward the 3-alert limit.
+2. **"Did anything change since last time?" instead of re-asking everything.** From Acuity's revisit form.
+   - Why unique: it goes further than the log's "rebook your favourite worker". Repeat registrations and clinic visits normally make people fill everything in again.
+   - PHONIEX version: for a returning user, the assistant says "عندي بياناتك من آخر مرة، شي تغيّر؟" and asks only about what changed. The user can see and edit what is stored.
+3. **Handoff chain with an honest reply time.** From Goodcall's three-contact handoff and the Dubai Health "as soon as possible" complaint.
+   - Why unique: the log's handoff card covers what is passed on. This covers what happens if nobody picks it up, which is exactly where Rizek and Treatwell users got stuck.
+   - PHONIEX version: complaints and urgent cases go to staff member A, then B, then a manager if nobody answers within a set time. The user is told honestly, for example "حوّلت طلبك لشخص، الرد المتوقع خلال ساعة". The user is never told to sort it out with the provider themselves.
+4. **Sections named after the rooms of an Emirati house.** From Al Bait Sharjah ("sleep in the heritage, do not just look at it").
+   - Why unique: the log covers heritage textures and frames. This is about how the site is organised, not decoration.
+   - PHONIEX version: optional Arabic section names such as المجلس (meetings and minutes), الليوان (notes), الدهريز (inbox and requests) and the dalla corner (reminders), each with a plain English label too.
+5. **Talli braid as the progress indicator.** From Talli House at Sikka.
+   - Why unique: it is a new UNESCO-listed Emirati cue beyond Sadu, ghaf and areesh, with no flags or falcons.
+   - PHONIEX version: a thin talli-style braided line fills in step by step as a booking or registration is completed.
+6. **Practice run before the assistant goes live, with undo.** From Goodcall (practice calls and rollback), and the "no undo" complaint about Motion.
+   - Why unique: SimplyBook-style setup by chat is already logged, but testing safely before customers see it is not.
+   - PHONIEX version: a business owner chats with their own مساعد العنقاء in a "تجربة" mode, sees exactly what customers would see, and can restore the previous version in one tap.
+
+### Gaps seen in others
+
+- "Book online" often isn't really online: Mleiha still needs a phone call to fix the date, Hatta activities are phone-only, and GEMS tours are email or call-back only. PHONIEX can finish the whole booking in one conversation.
+- No reply time after a handoff (Dubai Health), and nobody owns the problem when a provider fails (Rizek, Treatwell).
+- Waitlists have no time limit to claim a spot (Luma, Resy). An "earlier slot" offer from PHONIEX should state how long it is held.
+- Arabic AI vendors (Maqsam, SEHA WhatsApp) and global ones (OpenTable Concierge) do not say plainly that you are talking to an AI or what it cannot do.
+- Global AI receptionists are English or US only (Goodcall, Arini) and send one-way texts. Gulf dialect plus replies people can answer is still open ground.
+- Notetakers join calls at random or record without enough notice (Fathom). Consent-first minutes remain an advantage.
+- UAE attraction pages leave out heat and best-time advice (Al Ain Zoo, Hatta), even though Etihad's Al Ain page shows it is welcome.
