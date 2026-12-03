@@ -217,3 +217,73 @@ Booking and AI products:
 - Global AI receptionists are English or US only (Goodcall, Arini) and send one-way texts. Gulf dialect plus replies people can answer is still open ground.
 - Notetakers join calls at random or record without enough notice (Fathom). Consent-first minutes remain an advantage.
 - UAE attraction pages leave out heat and best-time advice (Al Ain Zoo, Hatta), even though Etihad's Al Ain page shows it is welcome.
+
+---
+
+## 2026-12-03 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Several pages were news or listing pages rather than the brand's own site (Coffee Museum, House of Wisdom, Khor Fakkan, CDA majlis booking). Vendor and competitor-written reviews (CloudTalk on Rosie, Zapier on tl;dv, Zenoti's own page) are treated with care. The Setmore Trustpilot page fetched showed mostly 5-star reviews, so its complaint list comes from Trustpilot's own summary.
+
+### Sites checked today (28)
+
+UAE sites (look, feel, tone):
+1. Sheikh Zayed Grand Mosque, cultural tours — https://www.szgmc.gov.ae/en/tour-booking-form — Called "booking", but tours are free 45-minute walk-in groups in Arabic or English. No dress or etiquette guidance on this page, and the age rule only covers visitors 16+.
+2. Coffee Museum, Al Fahidi (The National) — https://www.thenationalnews.com/lifestyle/things-to-do/2026/01/09/museums-of-the-uae-dubai-coffee-museum — Heritage house where gahwa is roasted in front of you and served with dates as a welcome. Informal, collector's-home feel. No booking.
+3. House of Wisdom, Sharjah (Bayut) — https://www.bayut.com/mybayut/sharjah-house-of-wisdom/ — Library with private pods and meeting rooms; its app reserves books and orders café coffee. Booking of pods is not explained.
+4. Aseelah (Eat App listing) — https://eatapp.co/aseelah-radisson-blu-deira-creek — Emirati restaurant listing with an Arabic version, RAK spice mixes and local-market sourcing named. No deposit or special-request options.
+5. ERTH Abu Dhabi (Esquire ME) — https://www.esquireme.com/culture/travel-culture/local-culture-and-authentic-design-at-erth-abu-dhabi — Logo chevrons drawn from UAE weaving. The villa butler is called a "mudeef" (host), and dining is framed as Emirati custom.
+6. Cleveland Clinic Abu Dhabi portal — https://clevelandclinicabudhabi.ae/en/my-portal — Booking, results and messaging. Family or carers get "proxy" access only after the patient accepts their invite.
+7. Dubai Culture, Book Space in Heritage Sites — https://www.dubaiculture.ae/en/e-services/Book-Space-in-Heritage-Sites — Book heritage-site spaces for meetings and workshops. Needs Emirates ID, passport and agenda; asks for two weeks' notice. Fee field unlabeled.
+8. Dubai Culture, Etihad Museum guided tour request — https://dubaiculture.ae/en/e-services/guided-tour-booking-request-for-etihad-museum — "Online booking" that actually means emailing the museum. Virtual tours mentioned with no steps.
+9. CDA community majlis booking (Hi Dubai) — https://focus.hidubai.com/heres-how-emiratis-can-book-a-majlis-for-free-in-dubai — Emiratis book a free community majlis for weddings, graduations and lectures via apps or email. Hospitality is limited to fuala only. Funerals mentioned without a clear booking category.
+10. Ajman Museum hall booking — https://www.ajman.ae/en/servicecatalog/services/2901 — UAE Pass login, AED 4,000 fee plus a AED 3,000 guarantee cheque. Steps are listed out of order and documents are only given for government bodies.
+11. Jubail Mangrove Park — https://jubailisland.ae/jubail-mangrove-park/ — Calm green/teal conservation tone. Booking widget separates adults, children and People of Determination; WhatsApp contact. AR/EN switch but English content; no heat or tide advice.
+12. Khor Fakkan (The National) — https://www.thenationalnews.com/travel/2024/03/26/khor-fakkan-uae-what-to-see-and-do/ — East-coast waterfalls, Al Rabi Tower trail, Najd Al Maqsar mud-house village. Almost no booking information anywhere.
+13. Al Jalila Cultural Centre, calligraphy workshops — https://dubaiculture.gov.ae/en/events/Arabic-Calligraphy---July-2025 — Ruq'ah, Thuluth, Diwani classes. No ages, price, language or capacity on the listing.
+14. Darb (App Store) — https://apps.apple.com/ae/app/darb/id1509721720 — Abu Dhabi tolls, rated 4.6. Complaints: unclear per-vehicle fees, forced top-ups, a bug that caused a fine, slow support.
+15. Vaniday (App Store) — https://apps.apple.com/ae/app/vaniday/id978065950 — Salon booking, English only. Users say the UAE silently disappeared from the country list.
+16. Mirror UAE (App Store) — https://apps.apple.com/us/app/mirror-uae/id6443582511 — Home or in-salon beauty booking, English only, one rating. The only review is in Arabic.
+
+Booking and AI products:
+17. Fin by Intercom (G2) — https://www.g2.com/products/fin/reviews — Fast answers in 36 languages. Complaints: wrong answers on multi-step questions, loops, and handing to a human too late when a customer is frustrated.
+18. Vagaro (Trustpilot) — https://www.trustpilot.com/review/www.vagaro.com — Complaints: confusing booking, spam emails, hidden fees, and a "Fill My Books" feature that sent a salon's clients offers from competitors.
+19. SavvyCal — https://savvycal.com/ — The invitee can lay their own calendar over yours, sees a whole week at once, and is steered toward the host's preferred times.
+20. Bookwhen — https://bookwhen.com/features — Class passes, waitlist with a response window the host sets, child vs adult attendees, password-only events. Nine languages, no Arabic.
+21. tl;dv (Zapier) — https://zapier.com/blog/tldv-features/ — Queries across several meetings, recurring weekly reports, teammates tagged on live timestamps, clip reels.
+22. Rosie AI (CloudTalk review) — https://www.cloudtalk.io/blog/rosie-ai-review/ — Learns from the business's website and Google profile. English and Spanish only; live transfer only on higher plans.
+23. Setmore (Trustpilot) — https://uk.trustpilot.com/review/setmore.com?page=4 — Support praised; summary notes slow or weak help and a cluttered interface. Templated replies to reviews.
+24. Upfirst (G2) — https://www.g2.com/products/upfirst/reviews — Cheap AI answering with spam-call filtering and post-call summaries. Interrupts callers who pause; struggles with background noise.
+25. Doodle — https://doodle.com/en/resources/blog/ten-doodle-features-you-might-not-know-about/ — Group polls with a deadline, "book on behalf" of someone else, custom questions.
+26. Sunsama — https://www.sunsama.com/features/daily-planning-and-shutdown — Guided daily ritual: review yesterday, plan, prioritise, then a shutdown that ends the workday.
+27. Arabot (profile) — https://arabicagenticai.pages.dev/companies/arabot/ — Jordan-born Arabic chatbot claiming Gulf, Egyptian and Levantine dialects, on WhatsApp and web, on-premises option. No handoff described.
+28. Zenoti AI Receptionist — https://www.zenoti.com/ai-receptionist — Salon/spa AI that books by voice or text, upsells on every call, calls unconfirmed guests and enforces cancellation fees. No languages stated.
+
+### Unique ideas worth keeping
+
+1. **Trusted family helper (وكيل العائلة) with the owner's approval.** From Cleveland Clinic Abu Dhabi's proxy access.
+   - Why unique: the log covers family bookings as a gap, but not one person safely managing another's appointments. Emirati families often have a son or daughter handling a parent's bookings.
+   - PHONIEX version: a parent can let a family member manage their bookings and reminders. It only starts after the parent accepts ("فلان يبا يرتب مواعيدك، توافق؟"), can be withdrawn any time, and the parent can choose who gets the alerts.
+2. **One evening digest instead of many pings ("باچر عندك").** From Sunsama's daily planning and shutdown ritual.
+   - Why unique: the 3-alert cap limits nagging; this changes the shape. Several reminders for the next day become one calm message.
+   - PHONIEX version: an optional single message after Maghrib listing tomorrow's appointments and tasks, which the user can confirm or move in one reply. It counts as one alert for all of them.
+3. **"Our times side by side" when two people agree on a time.** From SavvyCal's invitee calendar overlay and week view.
+   - Why unique: every booking tool seen imposes the host's slots; here both sides see overlap.
+   - PHONIEX version: when someone books with another PHONIEX user, the assistant shows "أوقاتك وأوقاته" on one week view, only with both people's consent and only showing free/busy, never details.
+4. **Ready-check before any registration ("قبل لا نبدأ").** From Ajman Museum hall booking, Dubai Culture heritage spaces and CDA majlis booking, where documents, fees and lead times are unclear or out of order.
+   - Why unique: UAE service pages bury requirements; nobody checks you have everything before you start.
+   - PHONIEX version: before a registration, the assistant lists in plain Emirati Arabic what is needed (Emirates ID, licence, deposit, notice period) and the real lead time, asks "عندك كل شي؟", and only then starts.
+5. **Quiet condolence mode (العزاء).** From CDA's community majlis booking, which covers funerals with no clear path.
+   - Why unique: no booking product seen treats a death in the family differently. Normal tone, emojis and upsells would feel wrong.
+   - PHONIEX version: when a booking is for an aza, the assistant switches to a short, respectful tone, sends no promotions or extra reminders, and can share the majlis times and location once with the family list.
+6. **Loop detector that offers a person automatically.** From Fin reviews (loops, late handoff when customers are frustrated).
+   - Why unique: the log has a "كلم شخص" button and a handoff chain; this is the assistant noticing on its own.
+   - PHONIEX version: if the same request fails twice or the user sounds upset, the assistant says honestly "شكلي ما فهمتك زين، أحولك لشخص؟" instead of trying a third time.
+
+### Gaps seen in others
+
+- "Booking" pages that are really walk-in, email or phone (Sheikh Zayed Grand Mosque tours, Etihad Museum tours, Khor Fakkan). PHONIEX can actually finish the booking.
+- UAE beauty booking apps are English only (Vaniday, Mirror UAE) even when their users review in Arabic; Vaniday quietly dropped the UAE.
+- Booking platforms market to customers without consent and even push competitors' offers (Vagaro). PHONIEX can promise no marketing from bookings.
+- Global AI receptionists stop at English/Spanish (Rosie) or don't state languages (Zenoti); Arabic chatbots (Arabot) don't describe a human handoff.
+- Fees and requirements are unclear (Darb per-vehicle fees, Ajman's guarantee cheque, Dubai Culture's unlabeled fee field). A plain "what it costs and what you need" step would stand out.
+- Upsell on every call (Zenoti) is the opposite of PHONIEX's human-first tone; this is a place to be deliberately different.
