@@ -250,7 +250,32 @@ function capAlerts(out: Record<string, unknown>) {
 
 const today = () =>new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 10);
 
+// The PHONIEX iPhone app (Capacitor) loads its pages from capacitor://localhost and calls this
+// route on the live site, so that one origin (and only that one) is allowed cross-origin.
+const APP_ORIGINS = new Set(["capacitor://localhost", "ionic://localhost"]);
+function cors(req: Request): Record<string, string> {
+  const origin = req.headers.get("origin") ?? "";
+  if (!APP_ORIGINS.has(origin)) return {};
+  return {
+    "Access-Control-Allow-Origin": origin,
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "86400",
+    Vary: "Origin",
+  };
+}
+
+export async function OPTIONS(req: Request) {
+  return new Response(null, { status: 204, headers: cors(req) });
+}
+
 export async function POST(req: Request) {
+  const res = await handle(req);
+  for (const [k, v] of Object.entries(cors(req))) res.headers.set(k, v);
+  return res;
+}
+
+async function handle(req: Request): Promise<Response> {
   if (!client() && !process.env.OLLAMA_URL) return Response.json({ error: "ai_off" }, { status: 503 });
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "local";
   if (limited(ip)) return Response.json({ error: "slow_down" }, { status: 429 });

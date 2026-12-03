@@ -308,7 +308,7 @@ function localAnswer(text,kind,cat){const t=text.toLowerCase();
 function C(k){if(CATS[k])return CATS[k];if(k&&k.startsWith('my:')){const n=k.slice(3);return {name:n,ex:[['form',`${n} booking form`,'Name, phone and preferred time',`Create a booking form for ${n}`],['form',`${n} registration`,'Collect details from new people',`Create a registration form for ${n}`],['appointment',`${n} appointment`,'Add a meeting to your calendar',`Book a ${n} appointment tomorrow at 10 am`],['reminder',`${n} reminder`,'Never miss a task',`Remind me about ${n} tomorrow at 9 am`],['form',`${n} feedback`,'Ask people how it went',`Create a feedback form for ${n}`]],sugg:[`Booking form for ${n}`,`Registration form for ${n}`,`Feedback form for ${n}`,`Request form for ${n}`,`Reminder for ${n} every week`]}}return null}
 /* ---------- state ---------- */
 let myCats=LS.get('phx_mycats',[]),cat=LS.get('phx_cat',''),kind='',chats=LS.get('phx_chats',[]),items=LS.get('phx_items',[]),pins=LS.get('phx_pins',[]),cur=null,busy=false;
-const save=()=>{LS.set('phx_chats',chats.slice(0,40));LS.set('phx_items',items.slice(0,200));LS.set('phx_pins',pins);renderSide()};
+const save=()=>{LS.set('phx_chats',chats.slice(0,40));LS.set('phx_items',items.slice(0,200));LS.set('phx_pins',pins);renderSide();try{window.PHX_onItems&&window.PHX_onItems(upcoming())}catch(_){}};
 function newChat(){cur={id:Date.now().toString(36),title:'New chat',msgs:[]};render();closeSide();$('q').focus()}
 function openChat(id){const c=chats.find(x=>x.id===id);if(c){cur=c;render();closeSide()}}
 
@@ -459,6 +459,7 @@ const whenTxt=d=>d.toLocaleString('en-GB',{timeZone:'Asia/Dubai',weekday:'short'
 const step=(d,r)=>{const x=new Date(d);if(r==='daily')x.setUTCDate(x.getUTCDate()+1);else if(r==='weekly')x.setUTCDate(x.getUTCDate()+7);else x.setUTCMonth(x.getUTCMonth()+1);return x};
 function nextStart(it){let s=startOf(it.data);const r=it.type==='reminder'?it.data.repeat:'none';let n=0;while(r&&r!=='none'&&s.getTime()<Date.now()-36e5&&n++<5000)s=step(s,r);return s}
 const upcoming=()=>items.filter(i=>i.type==='reminder'||i.type==='appointment').map(it=>({it,s:nextStart(it)})).filter(x=>x.s.getTime()>Date.now()-36e5).sort((a,b)=>a.s-b.s);
+window.PHX_upcoming=upcoming; // used by the PHONIEX iPhone app to schedule native reminders
 const LEAD={15:['15 min','15 دقيقة'],60:['1 hour','ساعة'],120:['2 hours','ساعتين'],1440:['1 day','يوم']};
 function toast(title,body,onClick){const t=document.createElement('div');t.className='toast';t.dir='auto';t.innerHTML=`<b>${esc(title)}</b><span>${esc(body||'')}</span>`;
  t.onclick=()=>{t.remove();(onClick||(()=>{}))()};$('toasts').append(t);setTimeout(()=>t.remove(),12000)}
