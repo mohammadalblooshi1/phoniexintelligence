@@ -232,7 +232,7 @@ UAE sites (look, feel, tone):
 3. House of Wisdom, Sharjah (Bayut) — https://www.bayut.com/mybayut/sharjah-house-of-wisdom/ — Library with private pods and meeting rooms; its app reserves books and orders café coffee. Booking of pods is not explained.
 4. Aseelah (Eat App listing) — https://eatapp.co/aseelah-radisson-blu-deira-creek — Emirati restaurant listing with an Arabic version, RAK spice mixes and local-market sourcing named. No deposit or special-request options.
 5. ERTH Abu Dhabi (Esquire ME) — https://www.esquireme.com/culture/travel-culture/local-culture-and-authentic-design-at-erth-abu-dhabi — Logo chevrons drawn from UAE weaving. The villa butler is called a "mudeef" (host), and dining is framed as Emirati custom.
-6. Cleveland Clinic Abu Dhabi portal — https://clevelandclinicabudhabi.ae/en/my-portal — Booking, results and messaging. Family or carers get "proxy" access only after the patient accepts their invite.
+6. Cleveland Clinic Abu Dhabi portal — https://clevelandclinicabudhabi.ae/en/my-portal — Booking, results and messaging. The patient invites a family member, friend or carer from the "Sharing Hub", and that person must accept before seeing the record. The page doesn't say what the link uses (email, phone, ID) or what the proxy can do.
 7. Dubai Culture, Book Space in Heritage Sites — https://www.dubaiculture.ae/en/e-services/Book-Space-in-Heritage-Sites — Book heritage-site spaces for meetings and workshops. Needs Emirates ID, passport and agenda; asks for two weeks' notice. Fee field unlabeled.
 8. Dubai Culture, Etihad Museum guided tour request — https://dubaiculture.ae/en/e-services/guided-tour-booking-request-for-etihad-museum — "Online booking" that actually means emailing the museum. Virtual tours mentioned with no steps.
 9. CDA community majlis booking (Hi Dubai) — https://focus.hidubai.com/heres-how-emiratis-can-book-a-majlis-for-free-in-dubai — Emiratis book a free community majlis for weddings, graduations and lectures via apps or email. Hospitality is limited to fuala only. Funerals mentioned without a clear booking category.
@@ -260,9 +260,9 @@ Booking and AI products:
 
 ### Unique ideas worth keeping
 
-1. **Trusted family helper (وكيل العائلة) with the owner's approval.** From Cleveland Clinic Abu Dhabi's proxy access.
+1. **Trusted family helper (وكيل العائلة) with the owner's approval.** From Cleveland Clinic Abu Dhabi's proxy access (the patient invites, the family member accepts; both sides must agree).
    - Why unique: the log covers family bookings as a gap, but not one person safely managing another's appointments. Emirati families often have a son or daughter handling a parent's bookings.
-   - PHONIEX version: a parent can let a family member manage their bookings and reminders. It only starts after the parent accepts ("فلان يبا يرتب مواعيدك، توافق؟"), can be withdrawn any time, and the parent can choose who gets the alerts.
+   - PHONIEX version: a parent can let a family member manage their bookings and reminders. Either side can start it, linked by the parent's phone number; it only becomes active once the parent approves by replying from that phone ("فلان يبا يرتب مواعيدك، توافق؟"), can be withdrawn any time, and the parent can choose who gets the alerts.
 2. **One evening digest instead of many pings ("باچر عندك").** From Sunsama's daily planning and shutdown ritual.
    - Why unique: the 3-alert cap limits nagging; this changes the shape. Several reminders for the next day become one calm message.
    - PHONIEX version: an optional single message after Maghrib listing tomorrow's appointments and tasks, which the user can confirm or move in one reply. It counts as one alert for all of them.
