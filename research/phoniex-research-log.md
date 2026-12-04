@@ -287,3 +287,71 @@ Booking and AI products:
 - Global AI receptionists stop at English/Spanish (Rosie) or don't state languages (Zenoti); Arabic chatbots (Arabot) don't describe a human handoff.
 - Fees and requirements are unclear (Darb per-vehicle fees, Ajman's guarantee cheque, Dubai Culture's unlabeled fee field). A plain "what it costs and what you need" step would stand out.
 - Upsell on every call (Zenoti) is the opposite of PHONIEX's human-first tone; this is a place to be deliberately different.
+
+---
+
+## 2026-12-04 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Several entries are news or listing pages rather than the brand's own site (Smart Police Stations, Museum of the Future, ADJD case registration, Deliveroo, Sharjah Heritage Days, iReserved, Ilna AI, Nomad Kalba, Skej, Krisp). The Museum of the Future article is from 2022 and the ADJD one from 2021, so details may have changed. Vendor pages (Unifonic, Podium, Lucidya, Wittify, Mangomint, Fellow) and the sponsored Lindy article are the vendors' own claims. Three pages failed or were empty and are not counted (TableCheck, Souk Al Arsah via Millennium, and an Abu Dhabi Police page that turned out to be about recruitment).
+
+### Sites checked today (28)
+
+UAE sites (look, feel, tone):
+1. Dubai Police Smart Police Stations (Gulf Today) — https://www.gulftoday.ae/news/2026/03/12/dubais-smart-police-stations-providing-24-hours-services-without-any-human-intervention — 33 stations in four formats (SPS, drive-thru, walk-in, suburban points), 24 h. Billed as "no human intervention", yet criminal reports go through a live video call with an officer who sends a statement to sign. No accessibility details.
+2. Museum of the Future tickets (Khaleej Times, 2022) — https://www.khaleejtimes.com/travel/uae-attractions/dubais-museum-of-the-future-ticket-prices-bookings-visiting-hours-you-need-to-know?amp=1 — Every ticket has a fixed time slot. Free for children, People of Determination and Emirati seniors. Arabic calligraphy façade as identity. No late-arrival rule given.
+3. ADJD Interactive Case Registration (Khaleej Times, 2021) — https://www.khaleejtimes.com/uae/abu-dhabi-new-ai-backed-system-to-ease-court-services-for-residents?amp=1 — The person types in their details; the AI works out the case type, the right court and the fee, then gives a case number and first hearing date. No human route mentioned.
+4. DubaiNow (App Store) — https://apps.apple.com/ae/app/dubainow/id619712783 — 320+ services from 50+ entities, rated 4.8. Complaints: crashes, failed payments with slow refunds, email support that goes quiet. No AI or reminders described.
+5. Deliveroo UAE reservations (Gulf News) — https://gulfnews.com/business/corporate-news/deliveroo-uae-launches-in-app-restaurant-reservations-powered-by-sevenrooms-1.500567342 — Table booking inside the delivery app, synced live with SevenRooms. Languages not mentioned.
+6. Careem (Trustpilot) — https://www.trustpilot.com/review/careem.ae — 1.8/5 from 25 reviews. Bots misread requests, template replies, refunds refused because a failed order was marked "completed".
+7. Al Mrzab, Abu Dhabi (Michelin) — https://guide.michelin.com/en/abu-dhabi-emirate/abu-dhabi/restaurant/al-mrzab — Bib Gourmand Emirati/Kuwaiti. Old Abu Dhabi photos, private cabins and majlis seating, neon sign. Long waits; booking by phone only.
+8. Sharjah Heritage Days, 23rd edition (Khaleej Times) — https://www.khaleejtimes.com/uae/sharjah-heritage-days-23rd-edition-february-15-2026 — Heritage as "living practice": luqaimat made in an arisha, dama board games, children's village, touring to Khorfakkan, Kalba, Dibba Al Hisn and Al Dhaid. No entry details.
+9. Sadu in modern fashion (Gulf News) — https://gulfnews.com/uae/people/from-sofa-fabric-to-haute-couture-bedouin-sadu-comes-a-long-way-in-the-uae-1.103588870 — Traditional Sadu palette (black, white, brown, beige; plant dyes such as henna, turmeric, indigo). Geometric motifs stand for dunes, grass and waves; a chain of overlapping rings stands for unity. Note: some Sadu motifs include falcons, so pick motifs carefully.
+10. Umm Al Quwain National Museum (MoET) — https://www.moet.gov.ae/en/-/umm-al-quwain-national-museum — Inside Al-Ali Fort. Formal ministry page with accessibility tools, but no hours, no booking, and Arabic via a translation widget the ministry disclaims.
+11. myAster — https://myaster.com/en/faq/about-myaster — UAE/KSA health app and site with Arabic version, family health profiles, instant GP video calls, pharmacy. Clearly says it is not for emergencies.
+12. Practo UAE launch (Zawya) — https://www.zawya.com/en/press-release/companies-news/practo-launches-instant-online-access-to-verified-doctors-hospitals-and-clinics-in-uae-uo59upxf — Search doctors by symptom, not only specialty; verified reviews; insurance shown per clinic. Languages not mentioned.
+13. iReserved (Tbreak) — https://tbreak.com/ireserved-uae-launch-smart-booking-platform/ — Emirati-founded premium venue booking; pick your table on a floor plan; deposits. No AI or languages described.
+14. Ilna AI (Entrepreneur ME) — https://mena.entrepreneur.com/technology/new-ai-platform-ilna-ai-sets-out-to-streamline-customer/500404 — UAE small-business "AI employee" in Arabic and English, built from the owner's website, test before paying. Designed so callers "may not even know" it is AI. No handoff described.
+15. Nomad, Kalba (Khaleej Times) — https://www.khaleejtimes.com/uae/no-wi-fi-no-lights-sharjahs-nomad-luxury-trailers-to-open-soon-in-kalbas-mountain-valleys?amp=1 — Shurooq off-grid retreat: solar trailers, no Wi-Fi, lights-off policy for the night sky. Calm "disconnect" positioning.
+
+Booking and AI products:
+16. Unifonic Agentic Care — https://www.unifonic.com/en/agentic/customer-care — Saudi CPaaS AI across WhatsApp, SMS, voice and more. Risky actions need human approval; an audit view shows what the AI did, why, and where a human stepped in. Disclosure not stated.
+17. Wittify.ai (The Startup Scene) — https://thestartupscene.me/In-Depth/Wittify-s-AI-Agents-Run-Customer-Service-in-25-Arabic-Dialects — Claims 25+ Arabic dialects, ~95% accuracy, QA on every call. No handoff or disclosure described.
+18. Lucidya AI agent (Khaleej Times) — https://www.khaleejtimes.com/kt-network/lucidya-introduces-enterprise-ai-agent-designed-for-arabic-first-businesses — 15+ dialects incl. Arabic-English code-switching. Audit logs, rollback, approval for refunds and account changes. Disclosure not stated.
+19. Podium AI Employee — https://www.podium.com/product/ai-employee — Books on the calendar, re-engages past customers, sandbox before going live. Calls itself a "team member"; no disclosure stated, no languages listed.
+20. Yelp "Check for Me" (TechCrunch) — https://techcrunch.com/2026/10/20/yelp-can-now-call-on-your-behalf-to-check-wait-times-at-a-restaurant/ — The user's own AI phones the restaurant to ask about the wait, then texts the answer back. Admits agent-to-agent calls may break down.
+21. Mangomint Express Booking — https://www.mangomint.com/features/express-booking.md — Staff text a link; the client adds card, accepts the policy, uploads photos. The link expires after a time the business sets, and an expired booking stops blocking the slot.
+22. Jane App online booking — https://jane.app/features/online-booking — Clinic booking with automatic waitlist offers, intake after booking, family care in the portal. Page has copy errors (wrong card text, leftover markup).
+23. Planity (Trustpilot) — https://ca.trustpilot.com/review/www.planity.com — 4.5/5. Praised: simple booking. Complaints: phone verification codes that never arrive, small grey text, few languages, deposit refunds unclear.
+24. Google Calendar appointment schedules — https://support.google.com/calendar/answer/11608416?hl=en — Booking page that hides clashing times; reminders, payments and email verification only on paid plans.
+25. Fellow action items — https://fellow.ai/features/action-items — Items detected from the transcript, each person sees only theirs, and open items from last time appear in the brief before the next recurring meeting.
+26. Skej (TechCrunch) — https://techcrunch.com/2024/05/28/skejs-ai-meeting-scheduling-assistant-works-like-adding-an-ea-to-your-email — Add the assistant to an email thread and ask it for times; it proposes, then sends the invite. Deliberately no app.
+27. Lindy scheduling from email (TestingCatalog, sponsored) — https://www.testingcatalog.com/lindy-can-now-schedule-meetings-from-email-thread/ — CC it on a thread; it books an agreed time or replies once with three slots, reading constraints like "mornings only".
+28. Krisp note taker (press release) — https://markets.financialcontent.com/worldnow.wgem/article/worldnewswire-2026-5-19-privacy-first-ai-note-taker-how-krisp-keeps-your-conversations-secure — Bot-free capture as a virtual mic; 17 languages. Presented as a plus that no one on the call sees a recording notice.
+
+### Unique ideas worth keeping
+
+1. **The assistant phones a business for you, and says it is an AI ("أتصل عنك").** From Yelp "Check for Me" (re-checked: the user enters party size and phone number, Yelp's AI calls the restaurant, then texts the result; the page doesn't say whether the restaurant is told it is an AI).
+   - Why unique: the log only covers businesses' own AI calling their customers (Cal.ai, Arini). Here the user's assistant does the calling, which helps with places like Al Mrzab that only take phone bookings.
+   - PHONIEX version: the user says "شوف لي إذا عندهم طاولة الليلة لأربعة". مساعد العنقاء calls, opens with "أنا مساعد ذكي أتصل عن فلان", asks only what was agreed, and sends one message back with the answer and a "احجز" button. If it reaches another bot or the call gets confused, it stops and tells the user honestly instead of guessing.
+2. **"What I did for you" log with a person marked where one stepped in (سجل العنقاء).** From Unifonic ("what the AI did, why, and where humans stepped in") and Lucidya (audit logs and rollback).
+   - Why unique: those logs are for companies; no consumer assistant seen shows the user its own actions. The log's undo idea covers owner setup, not a user's history.
+   - PHONIEX version: a simple Arabic list per user: "حجزت، ذكّرتك، أرسلت لفلان", with the reason and a ✋ mark where a staff member took over, plus "تراجع" on anything that can still be undone.
+3. **Add the assistant to a group chat to settle a time once.** From Skej and Lindy (CC the assistant on a thread; it replies once with three options).
+   - Why unique: the log has side-by-side calendars for two PHONIEX users, but not a family or friends group where most people aren't users.
+   - PHONIEX version: the user adds مساعد العنقاء to a group thread for a family gathering or majlis; it reads constraints ("بعد المغرب", "مب الخميس"), posts three options once, and books the winner. It joins only when invited and says it is an AI when it enters.
+4. **Open items from last time, before the next meeting ("من آخر جلسة").** From Fellow (open action items carried into the next recurring meeting's brief).
+   - Why unique: the log covers personal minutes and searching past meetings, not carrying unfinished items forward.
+   - PHONIEX version: before a recurring meeting, each person gets one short message with only their items still open from last time. It counts as one of the 3 alerts.
+5. **Say it in your own words, the assistant finds the right service.** From ADJD Interactive Case Registration (AI works out case type, court and fee from the person's details).
+   - Why unique: it goes one step before the log's ready-check: people often don't know which service or department they need at all.
+   - PHONIEX version: "عندي مشكلة مع ..." → the assistant names the likely service, who handles it and the cost, says how sure it is, then runs the ready-check. If unsure, it hands to a person instead of picking.
+
+### Gaps seen in others
+
+- AI disclosure is still missing or avoided: Ilna AI is designed so callers may not realise; Podium calls itself a "team member"; Unifonic, Lucidya, Wittify, Skej and Lindy don't say. PHONIEX's open "أنا مساعد ذكي" stands out.
+- Recording without notice is sold as a feature (Krisp). PHONIEX's consent-first minutes are the opposite.
+- Agent-to-agent calls are a known weak spot (Yelp admits it) and nobody says what happens then.
+- Arabic AI vendors compete on dialect counts (15+, 25+) and accuracy claims, but none shows Emirati dialect specifically or a human handoff.
+- Many UAE places still give no hours, entry or booking details online (UAQ museum, Sharjah Heritage Days, Al Mrzab phone-only, Museum of the Future late-arrival rule).
+- Support breaks after a failed service: Careem's "completed" status blocks refunds, DubaiNow refunds take months. A plain "it didn't happen, here's what's next" path is open ground.
+- Basic booking friction persists: verification codes that never arrive and small grey text (Planity).
