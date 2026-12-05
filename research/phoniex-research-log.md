@@ -6,6 +6,22 @@ Rules: research only; never repeat a site already listed; paraphrase, never copy
 
 ---
 
+## Reviewed shortlist: the ideas really worth keeping (updated 2026-12-06)
+
+Mohammad asked for a second look across all 170 sites. These are the ideas that best fit PHONIEX's core jobs (bookings, reminders, notes, registrations, minutes) and its Emirati, human-first identity. Each source was opened again on 2026-12-06.
+
+1. **Book by occasion: فوالة، غدا، زيارة مجلس.** Confirmed: cultures.ae lists Fuala (Emirati tea time) as its own bookable slot next to breakfast, lunch and dinner. Most Emirati of all the ideas and seen nowhere else. (Log 2026-11-30)
+2. **Snap it, book it: send a photo of an invitation or appointment card.** Confirmed: Mall of the Emirates customers send a photo, store name and description on WhatsApp and the team acts on it. PHONIEX's own step is reading the date, time and place from the card. (Log 2026-12-01)
+3. **Minutes with consent first, audio not kept.** Confirmed: Granola does not keep the recording and reminds the user to ask permission each time. (Log 2026-11-30)
+4. **Your part of the minutes, plus your open items before the next meeting.** Confirmed: Fellow carries open action items into the brief before the next recurring meeting. Whether each person sees only their own items is unclear on its page; the KHDA source was weaker than first logged (see correction). (Log 2026-12-02 and 2026-12-04)
+5. **Trusted family helper (وكيل العائلة) with the parent's approval.** Confirmed: at Cleveland Clinic Abu Dhabi the patient sends the invite and the family member must accept. What the helper can do is not stated. (Log 2026-12-03)
+6. **Ready-check before any registration (قبل لا نبدأ).** Confirmed: Ajman Museum's hall booking lists approval before documents, documents only for government bodies, AED 4,000 fee plus a AED 3,000 guarantee cheque. (Log 2026-12-03)
+7. **One evening message for tomorrow (باچر عندك).** Source is weak: Sunsama only shows a morning planning ritual, so this is mainly PHONIEX's own idea. Kept because it fits the 3-alert limit so well. (Log 2026-12-03)
+
+Not kept on the shortlist: the 2026-12-05 ideas (Mohammad did not like them) and the "always a person" idea (removed at his request).
+
+---
+
 ## 2026-11-30 (UAE time; the run fired just before the 1–13 Dec period)
 
 Note: several home pages (TAMM, u.ae, DEWA, RTA, Louvre Abu Dhabi, Dubai Culture, Fresha, Okadoc, Eat App, Justlife, Cal.com, Smith.ai) could not be fetched directly, so their own subpages, help pages or App Store listings were used instead. Text-only fetching meant colours and typography were rarely visible.
@@ -25,7 +41,7 @@ UAE sites (look, feel, tone):
 10. Jumeirah, Madinat Jumeirah — https://www.jumeirah.com/en/stay/dubai/madinat-jumeirah — Luxury "Arabian nights" copy, a resident rate, and contact by phone or email only.
 11. Al Seef Heritage Hotel (Hilton) — https://www.hilton.com — Generic chain template with an unfilled placeholder in its meta text. Heritage appears only in the hotel's name.
 12. Bateel — https://bateel.com/ar/our-story — Identity comes from the date palm and gift presentation. The /ar/ page served English.
-13. Mediclinic app FAQ — https://www.mediclinic.ae/en/corporate/Mediclinic-app/mediclinic-app-faq.html — In-person, video or phone booking in Arabic and English. Opt-in alert when an earlier slot opens.
+13. Mediclinic app FAQ — https://www.mediclinic.ae/en/corporate/Mediclinic-app/mediclinic-app-faq.html — In-person, video or phone booking in Arabic and English. Alert when your doctor has an earlier date (re-checked 2026-12-06: the page doesn't say whether it is opt-in or how the slot is taken).
 14. Sharjah Archaeology Authority — https://saa.shj.ae/en/about/ — Formal, deferential tone. No language switch was seen.
 
 Booking and AI products:
@@ -159,7 +175,7 @@ UAE sites (look, feel, tone):
 1. Al Bait Sharjah and Al Faya Lodge (Dezeen) — https://www.dezeen.com/2020/01/23/shurooq-al-faya-lodge-al-bait-hotel-sharjah — Restored 19th-century family homes beside the souk, where guests sleep in the rooms rather than look at them. Al Faya is an old desert petrol station turned into a five-room lodge.
 2. Qasr Al Hosn tickets — https://tickets.qasralhosn.ae/ (plus https://www.klook.com/activity/27622-qasr-al-hosn-ticket) — The House of Artisans and the grounds are free. The fort itself is ticketed. No language or visitor categories are shown. A reseller reviewer mentions a coffee welcome.
 3. Visit Hatta, Wadi Hub — https://www.visithatta.com/en/play/adventures — Bold all-caps, upbeat family tone. Activities are listed as cards, but you book by phoning the operators. "Book Now" goes to hotel rooms instead. No weather information.
-4. KHDA parent summary reports — https://web.khda.gov.ae/en/About-Us/Whats-New/Parent-summary-and-wellbeing-reports-for-all-priva — Each parent gets a short personal summary of a long school inspection report.
+4. KHDA parent summary reports — https://web.khda.gov.ae/en/About-Us/Whats-New/Parent-summary-and-wellbeing-reports-for-all-priva — Customised summary of key inspection findings for parents (re-checked 2026-12-06: the page says it is per school; it doesn't say it is personal to each parent or how long it is).
 5. Logma, Dubai Mall — https://thedubaimall.com/en/shop/logma — Warm "heritage through a modern lens" copy, but generic "Middle Eastern" wording, with nothing clearly Emirati named.
 6. Talli House at Sikka (Dubai Media Office) — https://www.mediaoffice.ae/en/news/2023/february/26-02/talli-threads-bring-together — Talli (UNESCO-listed braided thread craft) shown through textiles, furniture and live craftswomen.
 7. Nakhlah (Dubai Design Week) — https://www.dubaidesignweek.ae/marketplace/2025/nakhlah — Young Emirati founders. The palm tree stands for generosity and resilience. Dates, totes, hoodies. Proud, youthful tone.
@@ -254,7 +270,7 @@ Booking and AI products:
 23. Setmore (Trustpilot) — https://uk.trustpilot.com/review/setmore.com?page=4 — Support praised; summary notes slow or weak help and a cluttered interface. Templated replies to reviews.
 24. Upfirst (G2) — https://www.g2.com/products/upfirst/reviews — Cheap AI answering with spam-call filtering and post-call summaries. Interrupts callers who pause; struggles with background noise.
 25. Doodle — https://doodle.com/en/resources/blog/ten-doodle-features-you-might-not-know-about/ — Group polls with a deadline, "book on behalf" of someone else, custom questions.
-26. Sunsama — https://www.sunsama.com/features/daily-planning-and-shutdown — Guided daily ritual: review yesterday, plan, prioritise, then a shutdown that ends the workday.
+26. Sunsama — https://www.sunsama.com/features/daily-planning-and-shutdown — Guided daily ritual: review yesterday, plan, prioritise, prepare, share (re-checked 2026-12-06: the page gives no shutdown steps).
 27. Arabot (profile) — https://arabicagenticai.pages.dev/companies/arabot/ — Jordan-born Arabic chatbot claiming Gulf, Egyptian and Levantine dialects, on WhatsApp and web, on-premises option. No handoff described.
 28. Zenoti AI Receptionist — https://www.zenoti.com/ai-receptionist — Salon/spa AI that books by voice or text, upsells on every call, calls unconfirmed guests and enforces cancellation fees. No languages stated.
 
