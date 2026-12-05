@@ -8,6 +8,8 @@ Rules: research only; never repeat a site already listed; paraphrase, never copy
 
 ## Reviewed shortlist: the ideas really worth keeping (updated 2026-12-06)
 
+**Already on the site (Mohammad, 2026-12-06): all 7 ideas below are already built. Do not suggest them again in later runs.**
+
 Mohammad asked for a second look across all 170 sites. These are the ideas that best fit PHONIEX's core jobs (bookings, reminders, notes, registrations, minutes) and its Emirati, human-first identity. Each source was opened again on 2026-12-06.
 
 1. **Book by occasion: فوالة، غدا، زيارة مجلس.** Confirmed: cultures.ae lists Fuala (Emirati tea time) as its own bookable slot next to breakfast, lunch and dinner. Most Emirati of all the ideas and seen nowhere else. (Log 2026-11-30)
