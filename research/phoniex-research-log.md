@@ -398,19 +398,16 @@ Booking and AI products:
 
 ### Unique ideas worth keeping
 
-1. **"أبا شخص" remembered: the user can choose to always deal with a person.** From Phorest Front Desk AI (re-checked: staff switch AI off per client via the 3-dot menu; the page does not say clients can choose this, or whether it carries over to future chats).
-   - Why unique: the log has a "كلم شخص" button, a loop detector and a handoff chain, all per conversation. Here the choice sticks. Phorest leaves it to staff; giving it to the user is the human-first version.
-   - PHONIEX version: in settings or by saying "أبا أتعامل مع شخص دايماً", the user's future requests go straight to staff, with the assistant only taking notes in the background. Staff see a clear "يفضّل شخص" tag. The user can switch back any time.
-2. **Owner's morning brief ("صباح الخير، هذا اللي صار في الليل").** From Meta Business Agent (morning briefing on overnight chats).
+1. **Owner's morning brief ("صباح الخير، هذا اللي صار في الليل").** From Meta Business Agent (morning briefing on overnight chats).
    - Why unique: the log's evening digest is for customers. No log entry gives the business owner one calm summary of what the assistant handled overnight.
    - PHONIEX version: one message each morning to the owner: bookings made, requests waiting for a person (marked ✋), and anything urgent first. One message, never a stream.
-3. **"Which time suits you for a call?" when handing to a person.** From Aldar Academies' enquiry form (preferred call-back window).
+2. **"Which time suits you for a call?" when handing to a person.** From Aldar Academies' enquiry form (preferred call-back window).
    - Why unique: the log's handoff ideas cover summaries, reply times and escalation, but not letting the user pick when the person contacts them.
    - PHONIEX version: on handoff the assistant asks "متى يناسبك نتصل؟ الصبح، بعد العصر، أو بعد المغرب؟" and staff see that window on the handoff card.
-4. **Closure alert for a place you have booked.** From Jebel Jais (closes in extreme weather; visitors must check the site) and Al Noor Island (may close for private events Nov–Mar).
+3. **Closure alert for a place you have booked.** From Jebel Jais (closes in extreme weather; visitors must check the site) and Al Noor Island (may close for private events Nov–Mar).
    - Why unique: the log covers heat advice and "last checked" stamps, but not telling someone already booked that the place will be closed.
    - PHONIEX version: if a venue announces a weather or event closure, the assistant sends one message ("المكان مسكّر باچر بسبب المطر") with a one-tap rebook or cancel. It counts toward the 3-alert limit.
-5. **"Move it instead?" asked once, with cancel still one tap.** From Phorest (offers to reschedule before a late cancellation).
+4. **"Move it instead?" asked once, with cancel still one tap.** From Phorest (offers to reschedule before a late cancellation).
    - Why unique: competitors use cancellation fees or repeated pressure; nobody in the log offers a gentle single alternative.
    - PHONIEX version: on cancel, the assistant asks once "تبا نأجله بدل ما نلغيه؟" with two slots, and "لا، ألغيه" sitting right beside them. No fee talk, no second ask.
 
