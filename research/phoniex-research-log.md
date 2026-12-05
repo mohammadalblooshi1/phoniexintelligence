@@ -355,3 +355,71 @@ Booking and AI products:
 - Many UAE places still give no hours, entry or booking details online (UAQ museum, Sharjah Heritage Days, Al Mrzab phone-only, Museum of the Future late-arrival rule).
 - Support breaks after a failed service: Careem's "completed" status blocks refunds, DubaiNow refunds take months. A plain "it didn't happen, here's what's next" path is open ground.
 - Basic booking friction persists: verification codes that never arrive and small grey text (Planity).
+
+---
+
+## 2026-12-05 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Several entries are reseller, news or review pages rather than the brand's own site (Al Shindagha and Al Noor Island via Headout, Qasr Al Watan via a 2019 Khaleej Times guide, Liwa via Khaleej Times, Burjeel via Gulf News, Telal via Etihad, Gahwatna via Entrepreneur ME). Vendor pages and vendor-written reviews (Avoma, Circleback, Dialzara, Bayzat, Meta, and CloudTalk on Loman, Perfect Venue on Hostie) are the vendors' own claims. Not counted: two WAM pages (Irthi e-commerce, Sharjah Museums online ticketing) that loaded empty, a Jebel Jais terms page with no booking terms, a Microsoft Bookings page behind a login, and Al Fanar's own site (the brand is already in the log).
+
+### Sites checked today (28)
+
+UAE sites (look, feel, tone):
+1. Al Shindagha Museum (Headout) — https://www.headout.com/al-shindagha-museum/al-shindagha-museum-entry-ticket-e-18492/ — 21 heritage houses including a Perfume House, gahwa and dates on arrival, a majlis where visitors can try traditional dress. The listing says "cancel for free" but the terms say no cancellation.
+2. Manarat Al Saadiyat (Visit Abu Dhabi) — https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/manarat-al-saadiyat — "Add to itinerary" and "Save" buttons, a three-question FAQ (with a typo in the venue name). English only, no booking or accessibility details.
+3. Qasr Al Watan (Khaleej Times, 2019) — https://www.khaleejtimes.com/uae/your-ultimate-guide-to-uaes-latest-landmark-qasr-al-watan — White granite and limestone chosen for purity and peace. "Al Barza" show on the majlis as a place of consensus. Guided tours every 30 min in Arabic or English. No dress or etiquette guidance.
+4. Liwa International Festival 2026 (Khaleej Times) — https://www.khaleejtimes.com/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app — 11 Dec–2 Jan at Tal Moreeb. First official app for calendar, announcements, and booking camping spots and RV parking. Fareej heritage village, House of Poetry, gahwa workshops.
+5. Jebel Jais FAQ — https://visitjebeljais.com/faqs?hsLang=en — Zipline weight and height limits, winter-jacket advice. Activities may close in extreme weather and visitors must check the website themselves; nothing says how booked guests are told.
+6. Al Noor Island, Sharjah (Headout) — https://www.headout.com/al-noor-island-tickets/al-noor-island-tickets-e-18528/ — Calm landscaped island, Butterfly House, evening visits. May close for private events Nov–Mar; hours conflict within the listing.
+7. Dubai Opera accessibility — https://dubaiopera.com/en-US/accessibility — Accessible restrooms per level, 10 accessible parking bays. Wheelchair seats need an emailed order form; no hearing loop, sensory or Arabic details.
+8. Telal Resort Al Ain (Etihad) — https://www.etihad.com/en-ae/abu-dhabi/hotels/telal-resort — Desert-conservation setting, tent villas, an on-site souk of Emirati products, Khatter restaurant. Promotional "exclusive escape" tone. Uses a falconry show (a cue PHONIEX avoids).
+9. Gahwatna (Entrepreneur ME) — https://mena.entrepreneur.com/news-and-trends/emirati-born-brand-gahwatna-partners-with-union-coop-to/492638 — Emirati gahwa brand with a pop-up in a Union Coop mall. Gahwa as a five-senses experience and "a sense of belonging"; named gahwa moments for Eid.
+10. Masraana Coffee (Dubai Design Week) — https://www.dubaidesignweek.ae/marketplace/2025/masraana-coffee/ — 2025 Dubai roaster with regional syrups (za'atar, meramiyeh, honey-cardamom). Ethical-sourcing tone; "Arab heritage" rather than specifically Emirati.
+11. Aldar Academies — https://aldaracademies.com/ — Full Arabic version under /ar/. The "Let's Talk" form asks the parent for a preferred call-back window. Tours are confirmed by a person; virtual 3D tours per school; no chatbot. Student numbers conflict across the page.
+12. EHS appointment service — https://www.ehs.gov.ae/en/media-center/news/emirates-health-services-launches-new-appointment-service-on-its-app-to-assure-booking-in-less-than — Book in "under one minute": specialty, then emirate, then centre, then date. UAE Pass, change or cancel later. No notification or no-slot details.
+13. Burjeel x Hippocratic AI (Gulf News) — https://gulfnews.com/uae/health/uae-ai-healthcare-agent-speaks-15-languages-provides-real-time-support-to-patients-1.500097749 — Patient AI agents in 15+ languages including Emirati Arabic, with separate "supervisor" models for medicines, labs, escalation and policy. Disclosure and the handoff step are not described.
+14. Tabby (Trustpilot) — https://ca.trustpilot.com/review/tabby.ai — Score withheld by Trustpilot over fake reviews. Complaints: a bot that refuses changes "under any circumstances", an AI that would not arrange a call, a different agent every time, template replies.
+15. Bayzat AI Assistant — https://bayzat.com/ai-assistant — UAE HR platform AI for leave, policies, and insurance in plain words. No limits, handoff, channels or Arabic stated.
+
+Booking and AI products:
+16. Hostie (Perfect Venue review) — https://www.perfectvenue.com/post/hostie-review — Restaurant AI on phone, text and email; books into OpenTable, Resy, etc.; hands complaints and VIPs to staff with a summary. Disclosure not stated.
+17. Loman AI (CloudTalk review) — https://www.cloudtalk.io/blog/loman-ai-review/ — Orders and reservations in one voice agent. Languages not published; operators report guests hanging up on the AI; strict contracts.
+18. Phorest Front Desk AI — https://support.phorest.com/hc/en-us/articles/33199970495634-FrontDesk-AI-and-Phorest-Chat-Two-Way-SMS — Always says it is "AI". Pauses when a client asks for a person, sounds frustrated, or the AI is unsure; the chat turns red for staff with a summary. Staff can switch AI off per client. Offers to reschedule before a late cancellation.
+19. Noona waitlist — https://noona.app/hq/updates/improved-waitlists — Clients join a waitlist for a chosen service and staff member; the business filters by staff or duration to fill gaps and books manually.
+20. Meta Business Agent — https://about.fb.com/news/2026/06/meta-business-agent/ — Free AI on WhatsApp and Messenger that books appointments and hands off when the owner chooses. Sends the owner a morning briefing on overnight chats. Languages and disclosure not stated.
+21. Google "Ask for Me" — https://support.google.com/websearch/answer/16421135?hl=en — The user fills one form; Google's AI phones several nearby businesses and emails quotes within about 30 min. It does not book. US English only; disclosure to businesses not stated.
+22. Dialzara — https://dialzara.com/ — AI phone answering set up from your website in ~15 min, with transfer rules. Says callers "often can't tell" it is AI; languages not stated.
+23. My AI Front Desk (Trustpilot) — https://www.trustpilot.com/review/myaifrontdesk.com — 3.3/5. Complaints: charged after trials, refunds refused, no human support, inconsistent AI.
+24. Vimcal (Product Hunt) — https://www.producthunt.com/posts/vimcal/reviews — Fast keyboard calendar; drag slots to generate a copy-paste availability text; multi-time-zone view. Complaints: learning curve, limited calendar support.
+25. TidyCal (Trustpilot) — https://ca.trustpilot.com/review/tidycal.com — 3.1/5. One-time price praised; complaints about AI-only support, outages and forced branding.
+26. Avoma (vendor blog) — https://avoma.com/blog/ai-meeting-recorder-multilingual-support-accuracy — Admits no notetaker handles mid-sentence language switching well. Arabic in native script; notes in the meeting's language with an English summary on request.
+27. Tactiq Arabic transcription — https://tactiq.io/transcribe/arabic-transcription — Chrome extension, no bot joins. Live "key points so far?" questions; nothing on consent or dialects.
+28. Circleback (vendor comparison) — https://circleback.ai/compare/avoma-vs-fireflies-ai — Notes with or without a bot, Apple Watch recording, online and in-person meetings kept together. Consent and languages not stated.
+
+### Unique ideas worth keeping
+
+1. **"أبا شخص" remembered: the user can choose to always deal with a person.** From Phorest Front Desk AI (re-checked: staff switch AI off per client via the 3-dot menu; the page does not say clients can choose this, or whether it carries over to future chats).
+   - Why unique: the log has a "كلم شخص" button, a loop detector and a handoff chain, all per conversation. Here the choice sticks. Phorest leaves it to staff; giving it to the user is the human-first version.
+   - PHONIEX version: in settings or by saying "أبا أتعامل مع شخص دايماً", the user's future requests go straight to staff, with the assistant only taking notes in the background. Staff see a clear "يفضّل شخص" tag. The user can switch back any time.
+2. **Owner's morning brief ("صباح الخير، هذا اللي صار في الليل").** From Meta Business Agent (morning briefing on overnight chats).
+   - Why unique: the log's evening digest is for customers. No log entry gives the business owner one calm summary of what the assistant handled overnight.
+   - PHONIEX version: one message each morning to the owner: bookings made, requests waiting for a person (marked ✋), and anything urgent first. One message, never a stream.
+3. **"Which time suits you for a call?" when handing to a person.** From Aldar Academies' enquiry form (preferred call-back window).
+   - Why unique: the log's handoff ideas cover summaries, reply times and escalation, but not letting the user pick when the person contacts them.
+   - PHONIEX version: on handoff the assistant asks "متى يناسبك نتصل؟ الصبح، بعد العصر، أو بعد المغرب؟" and staff see that window on the handoff card.
+4. **Closure alert for a place you have booked.** From Jebel Jais (closes in extreme weather; visitors must check the site) and Al Noor Island (may close for private events Nov–Mar).
+   - Why unique: the log covers heat advice and "last checked" stamps, but not telling someone already booked that the place will be closed.
+   - PHONIEX version: if a venue announces a weather or event closure, the assistant sends one message ("المكان مسكّر باچر بسبب المطر") with a one-tap rebook or cancel. It counts toward the 3-alert limit.
+5. **"Move it instead?" asked once, with cancel still one tap.** From Phorest (offers to reschedule before a late cancellation).
+   - Why unique: competitors use cancellation fees or repeated pressure; nobody in the log offers a gentle single alternative.
+   - PHONIEX version: on cancel, the assistant asks once "تبا نأجله بدل ما نلغيه؟" with two slots, and "لا، ألغيه" sitting right beside them. No fee talk, no second ask.
+
+### Gaps seen in others
+
+- AI disclosure: Phorest is a good exception ("always identifies itself as AI"), but Dialzara treats "callers often can't tell" as a selling point, and Hostie, Loman, Meta, Google Ask for Me and Burjeel don't say.
+- AI support as a wall: Tabby's bot refuses changes and won't arrange a call; TidyCal and My AI Front Desk users can't reach a person. PHONIEX's human path is the difference.
+- AI calling on your behalf stays US/English-only (Google Ask for Me) and doesn't book; a Gulf-dialect version that also books is still open.
+- Booking listings contradict themselves ("cancel for free" vs non-refundable at Al Shindagha; conflicting hours at Al Noor Island). PHONIEX should show one clear policy line before confirming.
+- Closures and weather are left for visitors to discover (Jebel Jais). Proactive, single closure notices are unclaimed.
+- Venue accessibility still needs an email form (Dubai Opera), and attraction pages still skip it (Manarat, Al Noor Island).
+- Mid-sentence Arabic–English switching is admitted to be unsolved by notetakers (Avoma); Emirati code-switching minutes remain open ground.
