@@ -500,3 +500,39 @@ Booking and AI products:
 - Live UAE heritage pages still carry test links, leftover design labels and missing hours or accessibility (Visit Al Ain, SIBF, Al Qasba).
 - Global AI receptionists are still English-only or promise languages "soon" (Housecall Pro, Weave), so Gulf Arabic remains open.
 - Listings and discounts aren't honoured or are out of date (TheFork). PHONIEX should only promise what the business has confirmed.
+
+---
+
+## Preview – week 1 (2026-12-06)
+
+A preview only, not applied to the website. File: `research/previews/week-1.html` (also published as a private artifact, "PHONIEX – Week 1 preview"). Nothing goes on phoniexintelligence.com until Mohammad approves it.
+
+### What is proposed
+
+A new Emirati-first home page (Arabic first, RTL, EN switch) that replaces the copied SaaS structure, plus four mock screens inside the assistant. Each section takes the strongest part of a different kind of site.
+
+| Section | Status | Merges from | What competitors don't have |
+|---|---|---|---|
+| Welcome hero ("حيّاك الله، تفضّل"), says "مساعد ذكي، مب إنسان" in the first sentence | New | Visit Ajman (https://visit-ajman.ae/en/destinations/), Coffee Museum gahwa welcome (https://www.thenationalnews.com/lifestyle/things-to-do/2026/01/09/museums-of-the-uae-dubai-coffee-museum), Al Fahidi wind towers (https://dubaiculture.gov.ae/en/attractions/heritage-sites/al-fahidi-historical-neighbourhood/), Daan Coffee (https://www.khaleejtimes.com/lifestyle/food/abu-dhabi-daan-coffee-emirati-cafe) | AI sites open with an English slogan; UAE bots blur whether you talk to AI or staff |
+| Menu named after rooms of a house: الديوان (bookings), المجلس (meetings), ركن الدلّة (reminders), كلمتنا | New | Al Bait Sharjah (https://www.dezeen.com/2020/01/23/shurooq-al-faya-lodge-al-bait-hotel-sharjah), Sadu colours (https://gulfnews.com/uae/people/from-sofa-fabric-to-haute-couture-bedouin-sadu-comes-a-long-way-in-the-uae-1.103588870) | Every booking tool (and today's home page) uses Product / Solutions / Enterprise |
+| Booking by occasion, 4 steps, Talli-braid progress, companion question, one policy line ("صاحب المكان يقرر، مب أنا") | Occasion on the site; additions new | cultures.ae, Louvre Abu Dhabi 4-step tickets (https://www.louvreabudhabi.ae/en/buy-ticket/admission), Talli House (https://www.mediaoffice.ae/en/news/2023/february/26-02/talli-threads-bring-together), Sharjah Museums companion (https://gulftoday.ae/news/2024/04/06/sharjah-museums-authority-launches-online-ticketing-ahead-of-eid-al-fitr-celebrations), American Hospital Dubai (https://ahdubai.com/international), GlossGenius (https://glossgenius.com/reception) | Clock-only slots; nobody asks who comes with an elder; listings contradict their own cancellation terms |
+| Snap it, book it (wedding-card example) | On the site, moved up from the FAQ | Mall of the Emirates Digital Concierge | — |
+| المجلس: consent-first minutes, your part only | On the site | Granola, Fellow | Krisp sells no-notice recording; Fathom joins at random |
+| تجديداتك (renewals) in ركن الدلّة | New | Dubai Reminder (https://apps.apple.com/us/app/-/id6756177345), Doctolib (https://www.connexionfrance.com/practical/how-to-receive-personalised-healthcare-reminders-in-france/721316), UAEICP alerts | English only, 5 alerts, no link to the next step |
+| Handoff card with a named person, honest reply time and automatic next person | New | Smith.ai, SevenRooms, Goodcall (https://synthflow.ai/blog/goodcall-review), Phorest | TAMM/Rammas show no person in chat; Dubai Health "as soon as possible"; Tabby's bot wall |
+| كلمتنا: 3 reminders max, always says it's AI, fees are a person's decision, no marketing from bookings, plus a public "what I can't do" list and 999/998 | New | Housecall Pro (https://help.housecallpro.com/en/articles/9740104-csr-ai-overview), GlossGenius, Expo City llms-full.txt, Fresha | Dialzara/Ilna sell that callers can't tell it's AI; Zenoti enforces fees; Vagaro pushed competitors' offers |
+| على راحتك: larger text (working in the preview), read aloud, one question at a time, a person sooner | New | ICP (https://icp.gov.ae/en/services/services-for-people-of-determination-and-the-elderly/), Fujairah Tourism | No booking assistant has a slower path |
+| Screens: renewal from a photo; سجل العنقاء (what I did, ✋ where a person stepped in, undo); fee decided by the owner; home business address only after confirmation | New | Unifonic, Lucidya, GlossGenius, byFood Emirati Majles (https://www.byfood.com/experiences/authentic-emirati-majles-cultural-and-hospitality-experience-2776) | Action logs are only for companies; no booking tool protects a home host's address |
+
+### Deliberately not done
+
+- No flags or falcons (including Sadu motifs with falcons); the language switch is the word "EN".
+- Removed Product/Solutions/Enterprise menus, "Trusted By Teams Everywhere", social icons and footer links to pages that don't exist. No invented testimonials or logos. No app-store buttons, pricing tiers or upsells.
+- The 7 shortlisted ideas are not proposed again (shown only as existing). The 5 Dec ideas and the "always a person" setting are left out.
+- Kept off the home page for now: condolence mode, the assistant calling businesses, group-chat scheduling, dialect-count claims.
+
+### Top 3 findings of the week
+
+1. Renewal reminders that lead to a booking, in Arabic, with 3 alerts and no ID number stored: nobody in the UAE does this.
+2. Honesty as a hard rule: competitors let AI enforce fees and some sell that callers can't tell it's AI. "الغرامة قرار شخص" plus "always says it's an AI" is unclaimed.
+3. A home page laid out like an Emirati house (الديوان، المجلس، ركن الدلّة) gives an identity no booking site has.
