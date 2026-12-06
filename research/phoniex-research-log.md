@@ -438,3 +438,65 @@ Booking and AI products:
 - Closures and weather are left for visitors to discover (Jebel Jais). Proactive, single closure notices are unclaimed.
 - Venue accessibility still needs an email form (Dubai Opera), and attraction pages still skip it (Manarat, Al Noor Island).
 - Mid-sentence Arabic–English switching is admitted to be unsolved by notetakers (Avoma); Emirati code-switching minutes remain open ground.
+
+---
+
+## 2026-12-06 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Several entries are news, listing or review pages rather than the brand's own site (Smart Salem and Al Qasba via Bayut, Dubai Public Library pods and UAEICP via Gulf News, SMA ticketing via Gulf Today, GDRFA and Signature Yashamgh and Monjez via Khaleej Times, Doctolib via Connexion France, Howie via GeekWire and Carly, Weave via Carly). Vendor pages (GlossGenius, Housecall Pro, Boulevard, Plaud, Ticket Tailor, SignUpGenius) are the vendors' own claims. Not counted: a webook.com press release (blocked) and a ClassPass blog post (failed to load). The Visit RAK food guide was read but not counted because the Visit RAK site is already in the log.
+
+### Sites checked today (26)
+
+UAE sites (look, feel, tone):
+1. Smart Salem, City Walk (Bayut) — https://www.bayut.com/mybayut/smart-salem-medical-fitness-centre — Visa medical test in about 30 min. A robot greets you, then you check in at a kiosk (Emirates ID or passport scan plus face check) and pay there. The certificate is emailed and sent straight to GDRFA. Languages aren't mentioned.
+2. Dubai Public Library study pods (Gulf News) — https://gulfnews.com/living-in-uae/ask-us/how-to-book-study-rooms-at-dubai-public-libraries-1.500306770 — Book a pod for 1 to 6 people online, in person or by toll-free phone, with Emirates ID and a mobile number. Members pay less (2 hours, a day or a week). Nothing on no-shows or reminders.
+3. Sharjah Museums Authority online ticketing (Gulf Today) — https://gulftoday.ae/news/2024/04/06/sharjah-museums-authority-launches-online-ticketing-ahead-of-eid-al-fitr-celebrations — Launched for Eid. Seniors over 60 get one free companion. No steps or languages described.
+4. Al Qasba, Sharjah (Bayut) — https://www.bayut.com/mybayut/about-al-qasba-sharjah — Canal-side family and arts hub (Maraya Art Centre, a theatre, a music centre, boat rides). Hours and prices are listed per activity, with no booking system and nothing on accessibility.
+5. Signature Yashamgh (Khaleej Times) — https://www.khaleejtimes.com/lifestyle/how-tech-is-transforming-the-uaes-traditional-kandura?amp=1 — Emirati headwear brand using AR filters to teach visitors how to wear a ghutrah, plus a ready-shaped ghutrah. Its sister brand Subha 3D-prints prayer beads. Heritage taught with technology.
+6. Visit Al Ain, Al Jahili Fort — https://visitalain.ae/en/experiences/history/al-jahili-fort — Warm heritage copy (mud brick, the Thesiger exhibit), but English only, with no hours, tickets or accessibility. Live page links to a test ("uat") subdomain and shows leftover design labels.
+7. UAEICP app notifications (Gulf News) — https://gulfnews.com/living-in-uae/visa-immigration/avoid-getting-visa-emirates-id-fines-by-enabling-notifications-on-your-phone-1.1686057196101 — Sign in with UAE Pass and turn on notifications to get alerts before your passport, visa or Emirates ID needs renewing. The article doesn't say how many days ahead.
+8. Dubai Reminder – UAE Renewals (App Store) — https://apps.apple.com/us/app/-/id6756177345 — Unofficial app that tracks visa, Emirates ID, passport, car registration, insurance, licence, Ejari and more. Alerts at 90/60/30/7/1 days, family members, data kept on the device and iCloud only. English only, no ratings yet, and no link to any renewal service.
+9. GDRFA residency renewal on WhatsApp (Khaleej Times) — https://www.khaleejtimes.com/new-gdrfa-dubai-service-renew-cancel-residency-via-whatsapp-december-7 — Renew or cancel Dubai residency in a WhatsApp chat (Salama) after a verification step, from 7 December. Called "AI-supported", but it isn't clear whether you are talking to AI or staff.
+10. Sharjah International Book Fair, Visit — https://sibf.com/en/visit — Warm and promotional, with an Arabic version, looping videos and animated stats. Separate forms for school visits and volunteers. No hours, prices or accessibility. A site error message appears and the menu has a typo.
+11. Monjez (Khaleej Times) — https://www.khaleejtimes.com/hospitality-tech-leader-mohamed-abougharib-launches-ai-platform-monjez — Hotel AI that puts WhatsApp, email, Instagram, Facebook and reviews in one inbox and handles FAQs and bookings. Languages, handoff and AI disclosure aren't stated.
+12. American Hospital Dubai, International Patients — https://ahdubai.com/international — One named coordinator from first appointment to rehab, airport pick-up, family accommodation, and a medical visa for the patient plus one companion. Translation is offered, but the languages aren't named.
+13. Emirates Post app (App Store UAE) — https://apps.apple.com/ae/app/emirates-post/id6449459572 — PO box auto-renewal. Rated 2.0. Complaints: tracking numbers "not found", no alert when a parcel arrives or a case closes, unanswered calls. Replies tell users to send an email.
+14. Emirati Majles experience, Abu Dhabi (byFood) — https://www.byfood.com/experiences/authentic-emirati-majles-cultural-and-hospitality-experience-2776 — An Emirati couple hosts up to 15 guests at home: gahwa, karak, traditional dress, home-cooked machboos and luqaimat. Book by age group. The villa number is only sent after the booking is confirmed. Cancel 24 h ahead.
+
+Booking and AI products:
+15. Partiful — https://help.partiful.com/hc/en-us/articles/26526377667739-Why-use-Partiful — One invite link. Guests reply with just a phone number, the host can message all guests at once, and the host decides whether guests see who else is coming. No message limits stated.
+16. SignUpGenius messaging — https://www.signupgenius.com/blog/messaging-features-need-to-know — Organisers set reminder timing, and each participant can also choose their own channel and timing. Texts only go to people who opted in. Most of this is on paid plans.
+17. Plaud (in-person notes) — https://www.plaud.ai/blogs/articles/how-to-use-an-ai-note-taker-for-in-person-meetings — Wearable recorder. Advises getting everyone's consent, even where the law doesn't require it. Speaker labels and templates. Audio goes to the cloud, and how long it is kept isn't stated.
+18. Doctolib preventive reminders (Connexion France) — https://www.connexionfrance.com/practical/how-to-receive-personalised-healthcare-reminders-in-france/721316 — Reminders for check-ups based on official health guidance, starting 3 months before the date someone becomes due. You can book straight from the notification, and reminders can be switched off.
+19. Howie (GeekWire; limits from Carly) — https://www.geekwire.com/2025/ai-scheduling-assistant-howie-raises-6m-launches-publicly-with-1000-paying-customers/ — Copy it into an email to schedule a meeting. Users write their preferences in plain words. Uncertain cases go to human reviewers who may read your emails. Paid plans can rename it so guests never see "Howie". During beta it once sent 147 emails in 2 hours.
+20. GlossGenius Reception — https://glossgenius.com/reception — Salon AI on phone, text and web chat that books straight into the calendar and offers other staff when someone is full. States the policy before booking. It never charges a late fee itself; the owner decides.
+21. Housecall Pro CSR AI — https://help.housecallpro.com/en/articles/9740104-csr-ai-overview — Says it is an AI at the start of every call. Emergencies are always forwarded or texted to the owner. Three handoff choices, plus a test button. English only. The page contradicts itself on whether booking is live.
+22. TheFork (Trustpilot) — https://uk.trustpilot.com/review/thefork.com?page=2 — Booking is praised as easy. Complaints: restaurants don't honour discounts or points, and closed restaurants are still listed.
+23. Boulevard — https://www.joinblvd.com/blog/mobile-appointment-bookings-for-salons — Book from Instagram, Facebook or Google without leaving them. Deposits at booking. AI receptionist "Beau". Many features are only described as things to look for.
+24. Thumbtack (pro page) — https://www.thumbtack.com/postservice — Customers choose pros directly, and pros get "limited competition per lead". Very little on the customer side.
+25. Ticket Tailor — https://www.tickettailor.com/blog/ticket-tailor-features-you-should-know-about — Check-in works offline, a whole group can check in at once, a waitlist can open before tickets go on sale, plus add-to-calendar and QR codes for posters. No reminders and no language options.
+26. Weave AI Receptionist (Carly) — https://www.usecarly.com/blog/weave-ai-receptionist/ — Dental AI with a "human-sounding voice". Patient languages are "coming soon". Hands off to a person, but the triggers aren't explained. Disclosure isn't stated.
+
+### Unique ideas worth keeping
+
+1. **Renewal radar (تجديداتك): reminders for when a document is about to expire, each one leading to the booking it needs.** From Dubai Reminder (tracks visa, Emirates ID, passport, car registration, Ejari etc. and alerts before expiry, for family members too, but links to no renewal service) and Doctolib (starts 3 months before the date, and you can book from the notification). The UAEICP app also alerts before renewal but doesn't say when.
+   - Why unique: the log covers reminders for appointments that are already booked. Nothing covers expiry dates, which matter in every UAE household (Emirates ID, residency, Mulkiya, Ejari, a child's passport). The UAE tools found are English-only, send 5 alerts, or don't connect the reminder to the next step.
+   - PHONIEX version: the user tells مساعد العنقاء the expiry dates (or sends a photo of the card). Only the date and document type are kept, never the ID number. At most 3 alerts (for example 90, 30 and 7 days before), each offering the next step ("تبا أحجز لك الفحص الطبي؟"), then the existing ready-check. It works for family members through the existing family helper.
+2. **The assistant never decides a penalty (الغرامة قرار شخص).** From GlossGenius Reception (it never charges a late fee on its own; the request goes to the owner to charge or waive).
+   - Why unique: competitors enforce fees automatically (Zenoti in the log). Making "only a person can charge, waive or refuse" a fixed rule is new and fits human-first.
+   - PHONIEX version: when a business policy says a fee applies, the assistant states it once before the user confirms. It never charges, refuses a refund or applies a penalty itself. It passes the case to staff and tells the user "صاحب المحل بيقرر، وبرد عليك".
+3. **Ask about a companion (مرافق) when booking for an elder.** From Sharjah Museums Authority (free companion for seniors over 60) and American Hospital Dubai (medical visa for the patient plus one companion).
+   - Why unique: the log's seniors mode makes the steps simpler. Nobody asks who is coming with the elder, although in Emirati families an elder rarely goes alone.
+   - PHONIEX version: when the booking is for someone 60+ or a Person of Determination, the assistant asks once "بيكون معاه مرافق؟" and adds the companion place (free or discounted where the venue allows it). The companion gets the details too, still within the 3-alert limit.
+4. **Home address shared only after the booking is confirmed (العنوان بعد التأكيد).** From byFood's Emirati Majles (the villa number is sent only after confirmation).
+   - Why unique: many Emirati home businesses (home kitchens, henna, majlis hosting) work from the family home. No booking tool in the log protects the host's address.
+   - PHONIEX version: for home-based businesses, the public page shows only the area. The exact location goes to the confirmed guest only, the day before, and is hidden again after the visit.
+
+### Gaps seen in others
+
+- Renewal reminders are split up: the government app doesn't say when it alerts, the unofficial app is English-only with 5 alerts, and neither books the next step.
+- Hidden humans and hidden AI: Howie's human reviewers may read your emails, and paid plans can remove the AI's name. GDRFA's "AI-supported" chat and Weave's "human-sounding voice" don't say who you are talking to. Housecall Pro ("I'm an AI" on every call) is the good example.
+- Parcel and case updates go silent (Emirates Post): no alert when something arrives or a case closes, and complaints get "please email us". A single "it's done" message is open ground for PHONIEX.
+- Live UAE heritage pages still carry test links, leftover design labels and missing hours or accessibility (Visit Al Ain, SIBF, Al Qasba).
+- Global AI receptionists are still English-only or promise languages "soon" (Housecall Pro, Weave), so Gulf Arabic remains open.
+- Listings and discounts aren't honoured or are out of date (TheFork). PHONIEX should only promise what the business has confirmed.
