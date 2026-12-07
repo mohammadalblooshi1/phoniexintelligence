@@ -538,3 +538,88 @@ A new Emirati-first home page (Arabic first, RTL, EN switch) that replaces the c
 3. A home page laid out like an Emirati house (الديوان، المجلس، ركن الدلّة) gives an identity no booking site has.
 
 Update 2026-12-07: Mohammad asked to delete the "complaints and promises" section (الشكاوى والوعود: handoff card, four promises, "what I can't do" list) from the week-1 preview. Removed from the preview with its reasons; don't propose it again as a home-page section.
+
+---
+
+## 2026-12-07 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Several entries are news, guide, store or review pages rather than the brand's own site (House of Artisans and Digital Sharjah and Malaffi via Bayut/Gulf News, 1971 Design Space via My Art Guides, Dawlati via Khaleej Times, Absher via a guide site and Saudi Gazette, WideBot via Mubasher, Sawt and Rekaz funding via Wamda, Otter via Carleton and NPR, Zoom AI Companion via a college IT help page, Notta via a competitor's blog (tl;dv, biased), Appointy via Software Advice). Vendor pages are the vendors' own claims. Not counted: irthi.com (under construction), Jameel Arts Centre (blocked), a MOHRE news page (404), Microsoft Bookings (login wall), Bland AI (no reliable source), a Wehon Spa Ajman listing and a Rūhi article (no detail). Maqsam was skipped because it is already in the log.
+
+### Sites checked today (40)
+
+UAE sites (look, feel, tone):
+1. Alserkal Avenue — https://alserkal.online/ — English only; lowercase menus, capital-letter buttons; hero, featured weekends/market, tenant spotlight, event list. No RSVP, tickets or reminders; events are plain links.
+2. House of Artisans, Qasr Al Hosn (Bayut) — https://www.bayut.com/mybayut/house-artisans-abu-dhabi — Sadu, khoos, talli and seacraft. Split hours (day and evening), tickets only through Qasr Al Hosn; workshops mentioned with no way to register.
+3. Tashkeel workshops — https://tashkeel.org/workshops/search?topic=mix — EN/العربية toggle, white theme, discipline filters, cards with status and facilitator. Winter camps split by age band (4–6, 7–12, 13–16). No fees, capacity or cancellation terms on the list.
+4. Dubai Municipality virtual appointments — https://www.dm.gov.ae/?p=363839 — 65 services (over half of DM's) can be handled by virtual appointment instead of a visit. The release doesn't say the channel, link, slot length or reminders. Site has an Arabic toggle, a floating Happiness Meter and an AI chat icon.
+5. Dubai Municipality service centres and Happiness Vehicle — https://www.dm.gov.ae/service-centers-and-happiness-vehicle/ — Call 800 900 to have some services brought to your home (e.g. drawing copies, planning permits, Makani plates). Who qualifies isn't explained.
+6. RAK Hospital patient services — https://rakhospital.com/patient-services — Book by phone, form or WhatsApp; staff call back to confirm (no time given). Clear visiting rules (ward hours, two ICU windows, NICU parents only, max two visitors). EN/AR. Two different emergency numbers on the page.
+7. SmartUAQ / DigitalUAQ (App Store) — https://apps.apple.com/ae/app/smartuaq/id1063110068 — Submit, track and pay for Umm Al Quwain government requests, with "delegation management" and a rating after each ticket. Listing says English only. 4.5 from 759; complaints about failed payments. No appointments or reminders.
+8. Digital Sharjah (Gulf News, 2021) — https://gulfnews.com/living-in-uae/telephone-internet/how-to-use-the-digital-sharjah-app-to-access-all-sharjah-government-services-1.1638427921771 — 41 services in seven groups, split by citizen/resident/visitor. Taxi booking has family, ladies' and People of Determination options; RAHMA home nursing and volunteer sign-up.
+9. Malaffi health portal (Gulf News + DoH) — https://www.doh.gov.ae/en/featured/malaffi — Sign in with UAE Pass, see labs, allergies, medicines and diagnoses. Nothing on family access, notifications or appointments.
+10. Abu Dhabi Police app (App Store) — https://apps.apple.com/ae/app/abu-dhabi-police/id475276158 — AR/EN; fines, plates, stations, emergency. No appointments; current release note says traffic services are disabled. Reviewers say 999 calls go to a slow line that doesn't call back.
+11. 1971 Design Space, Sharjah (My Art Guides) — https://myartguides.com/artspaces/non-profit/dubai-sharjah/1971-design-space/ — Free design hub on Flag Island since 2015; reached only by phone or email, no booking.
+12. Dawlati (Khaleej Times) — https://www.khaleejtimes.com/uae/new-uae-job-search-app-dawlati-how-emirati-built-platform-after-jobseeking-struggle — Emirati father-and-son startup; UAE PASS-verified job seekers matched by AI. Nothing on Arabic, alerts or reminders.
+
+Gulf and Arabic booking and AI:
+13. Rekaz (Saudi) — https://rekaz.io/home/en/tools/bookings/ — Booking rules by time, capacity and service; WhatsApp or phone "confirmation calls". Businesses draw service areas on a map and each booking takes the customer's location. No AI feature named on the page.
+14. Sehhaty (Google Play) — https://play.google.com/store/apps/details?id=com.lean.sehhaty — Saudi MoH app (absorbed Mawid); bookings for self and family. 4.7 on Play. Complaint: flu-vaccine appointment confirmed twice, vaccine out of stock both times.
+15. Absher appointments (guide site + Saudi Gazette) — https://saudilifeguide.com/?p=2858 — Sector → services → region → branch → date → ticket. One appointment can cover several services (up to 5 Civil Affairs). Changing often means cancel and rebook; Hijri/Gregorian confusion; "no slots" screens. Absher Travel warns of causeway congestion.
+16. Taqriry.ai (Product Hunt) — https://www.producthunt.com/posts/taqriry-ai — Riyadh meeting assistant; "built for dialects" (none named), notes, action items, who-said-what search. Nothing on consent or privacy.
+17. Munsit by CNTXT AI (App Store UAE) — https://apps.apple.com/ae/app/munsitai/id6749622996 — Arabic speech-to-text claiming 25+ dialects; added meeting notes with a bot. A reviewer found Emirati dialect good but not perfect. Privacy label lists tracking for third-party ads.
+18. Fenek AI by Kanari AI (QSTP) — https://qstp.org.qa/kanari-ai-launches-fenek-ai-the-first-mena-focused-automatic-transcription-and-subtitling-platform-for-dialectal-languages/ — Qatari transcription across dialects, including Arabic-English switching mid-sentence; edit, export, subtitles. No speakers or minutes mentioned.
+19. WideBot Voice Agent (Mubasher) — https://www.sharikatmubasher.com/media-hub/news/21511395/widebot-ai-unveils-groundbreaking-arabic-voice-ai-for-whatsapp-business — Voice calls inside WhatsApp for bookings; Saudi, Egyptian and Emirati dialects; answers only from verified data. Nothing on handoff or AI disclosure.
+20. Sawt (Wamda) — https://www.wamda.com/en/2025/07/sawt-raises-1-million-transform-voice-based-customer-service — Saudi phone agents for support and bookings, Arabic-native, local-first privacy. No detail on dialects, handoff or disclosure.
+21. ZIWO AI Voice Agent — https://www.ziwo.io/sa/product/ai-voice-agent/ — Saudi-dialect voice agent, data hosted in KSA, priced per minute. Same silence on booking, handoff and disclosure.
+22. Altibbi (App Store) — https://apps.apple.com/us/app/altibbi-online-doctors-24-7/id1065353019 — Jordanian Arabic-first doctor calls and chat, medication reminders, no booking. Complaints: dropped calls lose the consultation, plan limits shown only after payment, replies just give an email.
+23. Qatar Museums Culture Pass (App Store) — https://apps.apple.com/us/app/culture-pass/id1435470257?l=ar — Listing says the app is no longer supported and should be uninstalled; tickets were always web-only.
+24. Bookpeep, Kuwait (App Store) — https://apps.apple.com/kw/app/bookpeep/id6451081055 — Salon booking, 4.0 from 27. A user asks to search by service rather than by salon.
+25. Foodics Black — https://www.foodics.com/press/foodics-unveils-foodics-black-at-leap/ — "Smart reservations" and floor management; no AI feature, waitlist or guest preferences named.
+
+Global booking, AI and notes:
+26. PolyAI — https://www.poly.ai/ — Restaurant voice agent moves a booking and texts the details; claims 90% of calls on big deployments end with no human. No handoff detail, disclosure, reminders or Arabic.
+27. Retell AI call transfer docs — https://docs.retellai.com/build/single-multi-prompt/transfer-call — Cold, warm (private whisper briefing to the human, optional three-way debrief) and AI-screened transfers. Doesn't say what happens if nobody answers.
+28. Otter.ai (Carleton + NPR) — https://www.carleton.edu/ai/blog/an-uninvited-guest-what-you-should-know-about-otter-ais-notetaker/ — Joins linked-calendar meetings on its own, emails summaries to attendees who never agreed, comes back after removal. NPR reports a class action (allegations only).
+29. Fireflies.ai live help — https://guide.fireflies.ai/articles/8186888414-talk-to-fireflies-in-live-meetings — Anyone types "/ff" plus a question in meeting chat and gets a text answer; posts a message saying it's active. Who sees replies isn't stated.
+30. Zoom AI Companion (college IT help page) — https://support.cwi.edu/TDClient/30/Portal/KB/ArticleDet?ID=358 — Consent prompt; summary goes to the host only. Details under today's best idea.
+31. YouCanBook.me Meeting Requests — https://ycbm.capacity.com/article/459186/using-tentative-bookings — A booking can be a request that holds the slot ("??" in the calendar title) until the host accepts or rejects. No expiry or what-the-booker-is-told rule stated.
+32. Chili Piper Handoff — https://www.chilipiper.com/products/handoff — Teammate enters a prospect's email, the right colleague is picked, then booked or connected live. No-shows are credited back so round-robin stays fair.
+33. StyleSeat — https://help.styleseat.com/articles/13612559-what-if-i-cancel-late-or-do-not-show-up-to-my-appointment — Fees set by the professional (Strict/Moderate); StyleSeat says it doesn't influence whether they're charged. Clients can opt out of reminders; reminder text is fixed.
+34. Quandoo — https://restaurants.quandoo.com/en-gb/blog/strategies-to-reduce-restaurant-no-shows — Claims confirmations, reminders and fast rebooking of cancelled tables; reminder timings given are advice, not a stated feature.
+35. Timely Consult — https://help.gettimely.com/hc/en-gb/articles/1500002785882-Introduction-Timely-Consult — Intake forms sent by hand or automatically; if the client already returned the form, the reminder leaves the link out. Known issues: duplicate forms, no printing.
+36. Amie AI notes — https://amie.so/documentation/features/ai-notes — Records system audio locally with no indicator for others and no mention of consent; handles mixed-language meetings; action items with owner and time estimate.
+37. Clockwise — https://getclockwise.com/autopilot — Page only announces shutdown on 27 March 2026; Focus Time blocks are removed.
+38. Zoho Bookings AI — https://www.zoho.com/bookings/features/build-ai-scheduling-assistants.html — APIs and MCP so outside AI agents can book, move and cancel. Nothing on confirmation, handoff or Arabic.
+39. Notta (tl;dv review, biased) — https://tldv.io/blog/notta-ai-review/ — Reported as Japanese-first; "bilingual" means two separate transcripts; billing complaints.
+40. Appointy (Software Advice) — https://www.softwareadvice.com/ca/medical/appointy-profile/reviews/ — Reminders praised; no phone support, templates can't be edited, no export of past appointments.
+
+### Unique ideas worth keeping
+
+1. **Say no to the minutes and still take part (اللي ما وافق، كلامه ما ينكتب).** ⭐ Best idea of the day, source re-checked.
+   - From: https://support.cwi.edu/TDClient/30/Portal/KB/ArticleDet?ID=358 (a college's Zoom AI Companion help page). Re-checked 2026-12-07: a consent prompt appears; to use audio or video you must accept it (this college has the warning enforced); someone who does not consent can only ask the host to turn AI Companion off, stay without speaking or video, or leave. The summary goes to the host only, who can edit, share or delete it; the page doesn't say attendees get a copy.
+   - Why unique: the log has "consent first, audio not kept", but nothing for the person who says no. Elsewhere that person is silenced or must leave, and only the host gets the record.
+   - PHONIEX version: each attendee answers once at the start. Anyone who answers "لا" can still talk; their words are left out and the minutes show "مشارك ما وافق على التدوين". Every attendee who agreed gets the same copy, not only the host.
+2. **Done means quiet (خلّصت؟ خلاص ما بنذكرك).**
+   - From: https://help.gettimely.com/hc/en-gb/articles/1500002785882-Introduction-Timely-Consult (if the form is already returned, the reminder drops the link).
+   - Why unique: the log caps alerts at 3 but never says an alert should shrink or cancel itself once the person has done the task.
+   - PHONIEX version: before sending any of the 3 alerts, the assistant checks whether the person already confirmed, filled the ready-check or paid; if so it drops that part or cancels the alert, and notes "ألغيت تذكير لأنك خلّصت" in سجل العنقاء.
+3. **One trip for several errands (مشوار واحد، كل معاملاتك).**
+   - From: https://saudilifeguide.com/?p=2858 (Absher lets one appointment cover several services, up to 5 for Civil Affairs).
+   - Why unique: the renewal radar handles one document at a time. Nobody groups errands due at the same place into one visit.
+   - PHONIEX version: when booking one service, the assistant checks the user's renewals for anything else due at the same centre and asks once: "عندك بعد تجديد الملكية في نفس المكان، نخلصهم في مشوار واحد؟"
+4. **Do you need to go at all? (لازم تروح؟)**
+   - From: https://www.dm.gov.ae/?p=363839 (65 services by virtual appointment) and https://www.dm.gov.ae/service-centers-and-happiness-vehicle/ (call 800 900 to have some services come to your home). Both are separate from the normal visit booking.
+   - Why unique: the log's "say it in your own words" finds the right service; nothing checks whether the trip itself can be avoided.
+   - PHONIEX version: before booking an in-person government visit, the assistant says once if a virtual or at-home option exists ("ترا هالمعاملة فيها موعد عن بُعد، تبا نخليها جي؟"), with a "last checked" date because these offers change.
+5. **Visiting turns for a patient (دور الزيارة).**
+   - From: https://rakhospital.com/patient-services (ward hours, two ICU windows, NICU parents only, max two visitors per patient).
+   - Why unique: families visiting a patient in groups is very Emirati, and no tool spreads relatives across the allowed windows.
+   - PHONIEX version: one family member asks the assistant to arrange visits; it pairs relatives within the hospital's rules ("انت وأم سالم من ٤ لين ٥…"), one reminder each, and says which rules it used and when they were last checked.
+
+### Gaps seen in others
+
+- Meeting tools leave the attendee out: Zoom gives the summary to the host only, Otter emails summaries nobody agreed to and rejoins after removal, Amie records with no indicator, and the Arabic tools (Taqriry, Munsit, Fenek) say nothing about consent; Munsit's privacy label lists ad tracking.
+- Gulf voice AI (WideBot, Sawt, ZIWO) leads with dialects and local hosting but never says it tells callers it is an AI or how a person takes over.
+- "We'll call you" with no time: RAK Hospital confirms by call-back with no window; Abu Dhabi Police app reviewers say the line doesn't call back; Retell and YouCanBook.me don't say what happens when nobody answers.
+- Government booking gaps: no reminders (RAK Hospital, DM, Malaffi, SmartUAQ, Absher), change means cancel-and-rebook, Hijri/Gregorian confusion, announced services without steps (DM virtual appointments).
+- Arabic is missing or second: Alserkal and SmartUAQ list English only, and the strongest Emirati craft spaces (House of Artisans, 1971 Design Space) have no booking path at all.
