@@ -536,3 +536,5 @@ A new Emirati-first home page (Arabic first, RTL, EN switch) that replaces the c
 1. Renewal reminders that lead to a booking, in Arabic, with 3 alerts and no ID number stored: nobody in the UAE does this.
 2. Honesty as a hard rule: competitors let AI enforce fees and some sell that callers can't tell it's AI. "الغرامة قرار شخص" plus "always says it's an AI" is unclaimed.
 3. A home page laid out like an Emirati house (الديوان، المجلس، ركن الدلّة) gives an identity no booking site has.
+
+Update 2026-12-07: Mohammad asked to delete the "complaints and promises" section (الشكاوى والوعود: handoff card, four promises, "what I can't do" list) from the week-1 preview. Removed from the preview with its reasons; don't propose it again as a home-page section.
