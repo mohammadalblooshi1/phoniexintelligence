@@ -47,7 +47,7 @@ h1,h2,h3{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:6
 .home.big{font-size:19px}
 .sadu{height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='18'%3E%3Crect width='48' height='18' fill='%239B3A1F'/%3E%3Crect y='0' width='48' height='3' fill='%230B0806'/%3E%3Crect y='15' width='48' height='3' fill='%230B0806'/%3E%3Cpath d='M0 15 L12 3 L24 15Z' fill='%23EBD9BF'/%3E%3Cpath d='M24 3 L36 15 L48 3Z' fill='%230B0806'/%3E%3Cpath d='M12 7 L15 9 L12 11 L9 9Z' fill='%239B3A1F'/%3E%3Cpath d='M36 7 L39 9 L36 11 L33 9Z' fill='%23E2A64B'/%3E%3C/svg%3E") repeat-x}
 .sadu.thin{height:10px;background-size:27px 10px}
-.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:rgba(11,8,6,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{position:relative;z-index:40;background:rgba(11,8,6,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .hd .in{display:flex;align-items:center;gap:10px;padding-block:10px}
 .logo{display:flex;align-items:center;gap:8px;text-decoration:none;flex:none}
 .logo svg{width:24px;height:30px}
@@ -61,6 +61,7 @@ h1,h2,h3{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:6
 .tools{display:flex;gap:6px;flex:none}
 .tbtn{background:var(--card);border:1px solid var(--line);border-radius:10px;min-width:40px;height:40px;padding:0 10px;font-weight:600;font-size:.9em}
 .tbtn[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+@media(min-width:861px){.hd{position:sticky;top:env(safe-area-inset-top,0px)}}
 @media(max-width:860px){.hd .in{flex-wrap:wrap}.rooms{order:3;width:100%;margin:0}.tools{margin-inline-start:auto}}
 
 .hero{position:relative;background:linear-gradient(180deg,#140A06,#1D0D06 60%,#2A1207);overflow:hidden}
@@ -176,7 +177,9 @@ h1,h2,h3{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:6
 /* promises */
 .prom{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:12px;margin-top:24px}
 .pr{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;gap:6px;align-content:start}
-.pr .n{font:700 1.8em 'Reem Kufi',sans-serif;color:var(--gold);line-height:1}
+.plist{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}
+.plist li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:var(--mut)}
+.plist li b{color:var(--ink)}
 .pr h3{font-size:1.08em}
 .pr p{margin:0;color:var(--mut);font-size:.93em}
 .cant{margin-top:16px;border:1px solid #4A3E22;background:#16130B;border-radius:18px;padding:16px}
@@ -291,7 +294,7 @@ h1,h2,h3{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:6
     <a href="#h-diwan" data-en="Bookings <span>· the Diwan</span>">الديوان <span>· الحجوزات</span></a>
     <a href="#h-majlis" data-en="Meetings <span>· the Majlis</span>">المجلس <span>· الاجتماعات</span></a>
     <a href="#h-dalla" data-en="Reminders <span>· Dalla corner</span>">ركن الدلّة <span>· التذكيرات</span></a>
-    <a href="#h-promise" data-en="Our word">كلمتنا</a>
+    <a href="#h-promise" data-en="Our promises">وعودنا</a>
   </nav>
   <div class="tools">
     <button class="tbtn" id="bigA" aria-pressed="false" title="خط أكبر" data-en="Aa">أ+</button>
@@ -431,38 +434,45 @@ h1,h2,h3{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:6
 <!-- Promise -->
 <section class="sec g" id="h-promise"><div class="in">
   <div class="shead"><div>
-    <div class="room"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg><span data-en="Our word">كلمتنا</span></div>
-    <h2 data-en="When you need a person, you get a person">يوم تبا شخص، يوصلك شخص</h2>
-    <p class="lead" data-en="Complaints and emergencies go to a person, with a summary so you never repeat yourself, and an honest reply time.">الشكاوى والطوارئ تروح لشخص، ويّا ملخص عسب ما تعيد كلامك، ووقت رد صادق.</p>
-  </div><a class="pin new" href="#w-hand" data-en="New: handoff card and reply time · why?">جديد: بطاقة التحويل ووقت الرد · ليش؟</a></div>
+    <div class="room"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg><span data-en="Our promises">وعودنا لك</span></div>
+    <h2 data-en="If you have a complaint, a real person handles it">إذا عندك شكوى، يتابعها شخص حقيقي</h2>
+    <p class="lead" data-en="The assistant doesn't handle complaints or emergencies itself. It writes a short summary for the team, so you don't have to explain twice, and tells you who will reply and when.">المساعد ما يحل الشكاوى والطوارئ بروحه. يكتب ملخص قصير للفريق عسب ما تعيد كلامك، ويقول لك منو بيرد عليك ومتى.</p>
+  </div><a class="pin new" href="#w-hand" data-en="New idea · why?">فكرة جديدة · ليش؟</a></div>
   <div class="two">
-    <div class="hand">
-      <div class="tt"><span data-en="Handed to the team">تحويل للفريق</span><em data-en="Complaint">شكوى</em></div>
-      <dl>
-        <dt data-en="Summary">الملخص</dt><dd data-en="The 4:30 pm fuala booking on Monday was cancelled by the venue without notice. The customer wants a new date or a refund.">حجز فوالة الاثنين 4:30 م تلغى من المكان بدون إشعار. العميل يبا موعد ثاني أو يرجع المبلغ.</dd>
-        <dt data-en="Already tried">جربنا</dt><dd data-en="Two other slots offered, neither suits.">عرضت موعدين ثانيين، ما ناسبوا.</dd>
-        <dt data-en="Reply">الرد</dt><dd><b data-en="Fatima from the team · within 1 hour">فاطمة من الفريق · خلال ساعة</b></dd>
-      </dl>
-      <div class="chain"><span class="on" data-en="Fatima">فاطمة</span><b>←</b><span data-en="Ahmed, after 1 hour">أحمد بعد ساعة</span><b>←</b><span data-en="Manager">المدير</span></div>
+    <div>
+      <p class="small" style="margin:0 0 8px;color:var(--mut)" data-en="Example: a customer complains that the venue cancelled their booking.">مثال: عميل يشتكي إن المكان لغى حجزه.</p>
+      <div class="hand">
+        <div class="tt"><span data-en="What the team sees">اللي يشوفه الفريق</span><em data-en="Complaint">شكوى</em></div>
+        <dl>
+          <dt data-en="The problem">المشكلة</dt><dd data-en="The venue cancelled Monday's 4:30 pm booking without telling the customer.">المكان لغى حجز الاثنين 4:30 م بدون ما يخبر العميل.</dd>
+          <dt data-en="What they want">يبا</dt><dd data-en="A new date, or the money back.">موعد ثاني، أو يرجع له المبلغ.</dd>
+        </dl>
+      </div>
+      <div class="hand" style="margin-top:10px">
+        <div class="tt"><span data-en="What the customer sees">اللي يشوفه العميل</span></div>
+        <div class="bub" style="max-width:100%" data-en="I've passed your complaint to Fatima from the team. She'll reply within an hour. If she can't, Ahmed will take over.">حوّلت شكواك لفاطمة من الفريق، وبترد عليك خلال ساعة. وإذا ما قدرت، أحمد بيتابعها.</div>
+      </div>
     </div>
-    <div class="prom" style="margin-top:0">
-      <div class="pr"><span class="n">3</span><h3 data-en="Reminders at most">تذكيرات بالكثير</h3><p data-en="Per appointment. No floods, no late-night pings.">لكل موعد. لا زحمة رسائل ولا إزعاج في الليل.</p></div>
-      <div class="pr"><span class="n" data-en="AI">ذكي</span><h3 data-en="Always says it's an AI">دايماً أقول إني ذكاء اصطناعي</h3><p data-en="In chat, on calls and in meetings.">في الشات، وفي الاتصال، وفي الاجتماع.</p></div>
-      <div class="pr"><span class="n">✋</span><h3 data-en="Fees are a person's decision">الغرامة قرار شخص</h3><p data-en="I state the policy once. I never charge, refuse a refund or apply a fee myself.">أقول السياسة مرة وحدة. ما أخصم ولا أرفض استرجاع ولا أفرض غرامة بروحي.</p></div>
-      <div class="pr"><span class="n">0</span><h3 data-en="Marketing from your bookings">تسويق من حجوزاتك</h3><p data-en="Your bookings are never used to send you offers.">حجوزاتك ما تنستخدم عسب نرسل لك عروض.</p></div>
+    <div>
+      <b data-en="Four promises the assistant always keeps:">أربع وعود المساعد يلتزم فيها دايماً:</b>
+      <ul class="plist">
+        <li data-en="<b>Never more than 3 reminders</b> per appointment.">ما يرسل <b>أكثر من 3 تذكيرات</b> لأي موعد.</li>
+        <li data-en="<b>Always says it's an AI</b>, never pretends to be a person.">دايماً <b>يقول إنه ذكاء اصطناعي</b>، وما يتظاهر إنه إنسان.</li>
+        <li data-en="<b>Never charges a fine by itself.</b> If there's a cancellation fee, the business owner decides.">ما <b>يفرض غرامة بروحه</b>. إذا في رسوم إلغاء، صاحب المحل هو اللي يقرر.</li>
+        <li data-en="<b>No advertising.</b> Your bookings are never used to send you offers.">ما <b>يرسل لك إعلانات</b> من حجوزاتك.</li>
+      </ul>
     </div>
   </div>
   <div class="cant">
-    <b data-en="What I can't do (I'll tell you straight):">شو ما أقدر أسويه (وأقولها لك بصراحة):</b>
+    <b data-en="What the assistant can't do:">شو ما يقدر المساعد يسويه:</b>
     <ul>
-      <li data-en="Give a medical diagnosis or legal advice">أشخّص مرض أو أعطي رأي قانوني</li>
-      <li data-en="Pay or sign anything for you">أدفع أو أوقّع عنك</li>
-      <li data-en="Decide a fine, fee or refund">أقرر غرامة أو رسوم أو استرجاع</li>
-      <li data-en="Promise a time the venue hasn't confirmed">أوعدك بموعد المكان ما أكّده</li>
+      <li data-en="Give a medical diagnosis or legal advice">يشخّص مرض أو يعطي رأي قانوني</li>
+      <li data-en="Pay or sign anything for you">يدفع أو يوقّع عنك</li>
+      <li data-en="Decide a fine, fee or refund">يقرر غرامة أو رسوم أو استرجاع</li>
+      <li data-en="Promise a time the venue hasn't confirmed">يوعدك بموعد المكان ما أكّده</li>
     </ul>
-    <p class="sos" data-en="Emergency? Call 999 (police) or 998 (ambulance). I am not a replacement for emergency services.">حالة طارئة؟ اتصل 999 (الشرطة) أو 998 (الإسعاف). أنا مب بديل عن الطوارئ.</p>
+    <p class="sos" data-en="Emergency? Call 999 (police) or 998 (ambulance).">حالة طارئة؟ اتصل 999 (الشرطة) أو 998 (الإسعاف).</p>
   </div>
-  <a class="pin new" href="#w-promise" style="margin-top:12px" data-en="New: our word and limits · why?">جديد: كلمتنا وحدودي · ليش؟</a>
 </div></section>
 
 <!-- Ease -->
@@ -489,7 +499,7 @@ h1,h2,h3{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:6
 <footer class="foot g"><div class="in">
   <div><a class="logo" href="#home"><svg viewBox="0 0 300 380" aria-hidden="true"><use href="#bot"/></svg><span><b data-en="PHONIEX">العنقاء</b><small>PHONIEX Intelligence</small></span></a><p style="margin:10px 0 0" data-en="Bookings, reminders, notes, registrations and minutes, from the UAE.">حجوزات، تذكيرات، ملاحظات، تسجيلات ومحاضر، من الإمارات.</p></div>
   <div><h4 data-en="The house">البيت</h4><a href="#h-diwan" data-en="Bookings">الحجوزات</a><a href="#h-majlis" data-en="Meetings">الاجتماعات</a><a href="#h-dalla" data-en="Reminders">التذكيرات</a></div>
-  <div><h4 data-en="Pages">صفحات</h4><a href="#h-door" data-en="The assistant">المساعد</a><a href="#h-promise" data-en="Our word">كلمتنا</a><a href="#h-promise" data-en="Privacy">الخصوصية</a></div>
+  <div><h4 data-en="Pages">صفحات</h4><a href="#h-door" data-en="The assistant">المساعد</a><a href="#h-promise" data-en="Our promises">وعودنا</a><a href="#h-promise" data-en="Privacy">الخصوصية</a></div>
 </div></footer>
 </div>
 
@@ -604,7 +614,7 @@ h1,h2,h3{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:6
       <dt data-en="Only PHONIEX">ليش العنقاء بس</dt><dd data-en="Named person, a real reply time, and an automatic next person if nobody answers.">شخص باسمه، ووقت رد حقيقي، وإذا محد رد ينتقل للي بعده بروحه.</dd>
     </dl></article>
 
-    <article class="w" id="w-promise"><h3><span data-en="Our word, and what I can't do">كلمتنا، وشو ما أقدر أسويه</span><span class="st n" data-en="New">جديد</span></h3><dl>
+    <article class="w" id="w-promise"><h3><span data-en="Our promises, and what the assistant can't do">وعودنا، وشو ما يقدر المساعد يسويه</span><span class="st n" data-en="New">جديد</span></h3><dl>
       <dt data-en="Merges from">ماخوذ من</dt><dd data-en="Housecall Pro (says it's an AI on every call); GlossGenius (never charges a fee itself); Expo City's public file for AI models (stating what a service is); Fresha (2-reminder cap).">Housecall Pro (يقول إنه ذكاء اصطناعي كل مكالمة)؛ GlossGenius (ما يفرض رسوم بروحه)؛ ملف إكسبو سيتي العام للذكاء الاصطناعي؛ Fresha (حد للتذكيرات).</dd>
       <dt data-en="Links">الروابط</dt><dd><a href="https://help.housecallpro.com/en/articles/9740104-csr-ai-overview">housecallpro.com</a> · <a href="https://glossgenius.com/reception">glossgenius.com</a> · <a href="https://www.expocitydubai.com/llms-full.txt">expocitydubai.com</a> · <a href="https://www.fresha.com/blog/how-to-protect-your-business-against-no-shows-and-late-cancellations">fresha.com</a></dd>
       <dt data-en="Competitors miss">المنافسين ناقصهم</dt><dd data-en="Dialzara and Ilna AI sell that callers 'can't tell' it's AI; Zenoti enforces fees and upsells; Vagaro sent clients competitors' offers; no site says what its bot cannot do.">Dialzara وIlna AI يتفاخرون إن المتصل "ما يعرف"؛ Zenoti يفرض رسوم ويبيع زيادة؛ Vagaro أرسل للعملاء عروض المنافسين؛ ومحد يقول شو ما يقدر البوت يسويه.</dd>
