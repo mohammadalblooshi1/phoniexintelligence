@@ -623,3 +623,78 @@ Global booking, AI and notes:
 - "We'll call you" with no time: RAK Hospital confirms by call-back with no window; Abu Dhabi Police app reviewers say the line doesn't call back; Retell and YouCanBook.me don't say what happens when nobody answers.
 - Government booking gaps: no reminders (RAK Hospital, DM, Malaffi, SmartUAQ, Absher), change means cancel-and-rebook, Hijri/Gregorian confusion, announced services without steps (DM virtual appointments).
 - Arabic is missing or second: Alserkal and SmartUAQ list English only, and the strongest Emirati craft spaces (House of Artisans, 1971 Design Space) have no booking path at all.
+
+---
+
+## 2026-12-08 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Many entries are news, listing or review pages rather than the brand's own site (Suwaidi Pearls via Bayut and Visit RAK, park booking via Emirates247, du via a 2015 Fast Mode article, Emirates Bio Farm, Mleiha Glamping, EMAR EAT, Al Suhub and home-meal sellers via news, Bluedot via a competitor's review (biased), Abridge via UC Davis Health). Vendor pages are the vendors' own claims. Not counted: Zayed University open days, an Emirates NBD branch page, a Heidi blog post, a Supernormal blog post, the Tablein roadmap and a Nabla help article (nothing usable). Koalendar and TimeTap were read but too thin to count.
+
+### Sites checked today (31)
+
+UAE sites (look, feel, tone):
+1. Suwaidi Pearls, Al Rams RAK (Bayut + Visit RAK activity page) — https://www.bayut.com/mybayut/suwaidi-pearl-farm-rak — Family-founded pearl farm. The tour goes in order: pearling boat, mangroves, diving stories with the trader's pearl box, floating farm, optional oyster opening, shop. The Visit RAK FAQ gives a 60% chance of finding a pearl and asks for modest dress. Booking by phone, WhatsApp or a date/time/party-size form; tour languages not stated.
+2. Emirates Driving Institute FAQ — https://edi-uae.com/faq — 48 h notice to miss a class or you pay for make-up training. Publishes complaint reply times for each channel (walk-in 3 working days, email 7). WhatsApp chatbot contact.
+3. Abu Dhabi park/BBQ area reservation via TAMM (Emirates247 guide) — https://www.emirates247.com/uae-guide/how-to-reserve-a-park-or-garden-area-in-abu-dhabi-for-free-tamm-steps-rules-and-the-three-hour-limit/8106?ot=ot.AMPPageLayout — Free; UAE PASS → individual or entity → municipality → park → date/time. The booker signs a declaration (cleanliness, BBQ spots only, liability, respect customs) before the request is sent. 3-hour cap; the emailed permit is shown at the entrance.
+4. Ministry of Community Empowerment — https://moce.gov.ae/en — Formal service-card portal (welfare calculator, NPO permits, "971 From the Community" home-business scheme). "Ask Suhail" AI search with voice. No appointments. Menus appear twice, placeholder image text, Google Translate for other languages.
+5. du in-store pre-booking (Fast Mode, 2015) — https://www.thefastmode.com/services-and-innovations/6657-du-enables-pre-booking-of-customer-care-service-with-duapp — Book an hourly slot up to 2 h ahead and enter a code at the store kiosk to go next in line. Each hour keeps some slots for walk-ins; busy stores point you to nearby ones. Old article, current app not checked.
+6. Sharjah Social Services Department — https://sssd.shj.ae/en/services — EN/AR/French/Urdu, elderly home care and aid, eight branches including Kalba, Khorfakkan and Dibba Al-Hisn. Satisfaction slider; no booking or chat; blank email fields.
+7. Sharjah Chamber venue booking — https://sharjah.gov.ae/en/eservices/venue-booking/ — Halls with heritage names (Al-Barajeel, Al-Durra, Al Majara), priced by day, half day or hour. The form asks for seating style and guest count. Approval steps not stated; typos.
+8. Emirates Bio Farm, Al Ain (The National, 2021) — https://www.thenationalnews.com/lifestyle/food/abu-dhabi-s-emirates-bio-farm-is-open-for-private-bookings-1.1149149 — Private 3–8 pm group visit: farm tour, harvesting, tractor ride, then a desert majlis tent with a campfire at sunset. AED 2,000 for up to 20 people.
+9. Liwa Nights Bedouin Glamping (Cloudbeds page) — https://hotels.cloudbeds.com/en/reservation/VnFapR?currency=aed — 10 adults-only tents with prayer mats, a private majlis for whole-site hire, a date-farm add-on. English only, no cancellation terms. Offers falconry (a cue PHONIEX avoids).
+10. Home-made meal sellers (Khaleej Times, Nov 2024) — https://khaleejtimes.com/uae/uae-residents-sell-home-made-meals-for-pick-up-at-their-doorsteps-in-new-dining-trend?amp=1 — Doorstep pickup from home kitchens in Mirdif, Sharjah and Khorfakkan. Details under today's best idea.
+11. EMAR EAT (Gulf News, 2021) — https://gulfnews.com/food/a-new-uae-food-app-giving-home-cooks-the-power-of-business-1.1617302882847 — Helps home cooks get licensed; commission or monthly fee; most cooks are women. Customer ordering not described.
+12. Al Suhub Rest Area, Khorfakkan (Aletihad, 2024) — https://en.aletihad.ae/news/uae/4459191/al-suhub-rest-area--jewel-in-uae-s-tourism-crown-offers-brea — Round mountain viewpoint with a café, prayer rooms and trails. No hours, booking or tickets anywhere.
+13. Mleiha Glamping (The National, 2023) — https://thenationalnews.com/travel/2023/02/13/sharjah-launches-new-luxury-camping-experience-mleiha-glamping — 5 yurts; Unimog transfer at 5 pm, BBQ, 20 min stargazing, morning 4x4 and picnic breakfast, museum entry included. Booking channel not stated.
+14. BDC Sharjah / Belhasa (App Store) — https://apps.apple.com/us/app/bdc-sharjah/id6751397307 — Book lessons and tests, reminders, theory videos. English only; v1.1 fixed push notifications.
+15. UAQ heritage day tour (Airbnb Experience) — https://www.airbnb.ca/experiences/7208307 — 10 stops in 8 h (forts, museum, Falaj Al Mualla). English and Hindi guiding, no Arabic; auto-translated description; step-free access listed.
+
+Booking, AI and notes products:
+16. Heidi Health patient explainer — https://files.uk.zandahealth.com/58595e32-4b0f-4a3d-bbb9-cff5cf6211f2/public/UK_-_Heidi_Patient_Explainer-e460574f.pdf — Live transcription with no recording kept; consent first; the patient can withdraw (how is not stated).
+17. Heidi feature request (Canny) — https://getheidi.canny.io/features/p/consent-to-use-ai-scribe — Clinicians ask for one tick that stamps "consent given" at the top of the notes, because consent happens before transcription starts.
+18. Waitwhile — https://waitwhile.com/virtual-waitlist/ — Walk-ins and bookings in one flow; customers reply by text or email with no app; claims predicted wait times.
+19. Waitwhile (G2) — https://www.g2.com/products/waitwhile/reviews?page=3 — Complaints: unstable when busy, fees, English only, wait times that mislead customers.
+20. Qminder Appointments — https://www.qminder.com/blog/company-news/appointments-better-visitor-experience/ — Booked visitors and walk-ins share one queue and kiosk check-in; staff can ask which documents the visitor will bring; daily booking caps. Visitors can't yet cancel themselves.
+21. Assort Health — https://www.assorthealth.com/blog/ai-voice-agent-in-healthcare — Checks visit type and insurer rules before booking. Clinical, billing, "I want a person" and red-flag cases go to staff with a transcript. AI disclosure not mentioned.
+22. Hello Patient FAQ — https://www.hellopatient.com/faq — English/Spanish; records what the patient said before passing clinical questions to a person; refills decided by the prescriber. Disclosure not stated.
+23. Trafft (Trustpilot) — https://ca.trustpilot.com/review/trafft.com — 3.6/5. Double bookings, missing confirmations, one location blocking all, paid trials starting without notice.
+24. MeetGeek FAQ — https://support.meetgeek.ai/en/articles/6021876-frequently-asked-questions-faq — Bot or bot-free recording with a notice and pause; Arabic listed. Everyone on the invite gets the minutes, even if absent.
+25. Bluedot (Voibe review, biased) — https://www.getvoibe.com/resources/is-bluedot-safe/ — Can record with no visible notice; its terms leave consent to the user; conflicting deletion periods.
+26. Fyxer (Trustpilot) — https://www.trustpilot.com/review/fyxer.com?page=1 — 4.0/5. Complaints: charged after believing they had cancelled, emails filed away before the user sees them.
+27. Nabla consent script — https://nabla.com/copilot-patient-consent — The clinician reads a set script; audio is used during the visit and not saved; consent covers future visits too.
+28. Abridge at UC Davis Health — https://health.ucdavis.edu/patients-visitors/about-patient-care/quality-safety/clinical-note-taking-technology — Patients are told saying no won't affect their care. The clinician can pause for parts the patient wants left out. Recordings deleted after 30 days.
+29. Synthflow call transfers — https://docs.synthflow.ai/call-transfers.md — Cold, whisper or AI-summary transfer. If nobody answers: a fallback message or the next number. A "human availability" window stops transfers outside staff hours and says no one is available.
+30. Newo.ai — https://newo.ai/ — 4-step setup ending with testing, including what happens when a transfer fails. Languages and disclosure not stated.
+31. Cronofy multi-person scheduling — https://www.cronofy.com/api/markdown/multi-person-interview-scheduling — Books when 2–3 people from a pool of 10 are free; per-person caps (e.g. 3 a week); combines the next 14 days.
+
+### Unique ideas worth keeping
+
+1. **Car-side pickup for home businesses (استلام من السيارة).** ⭐ Best idea of the day, source re-checked.
+   - From: https://khaleejtimes.com/uae/uae-residents-sell-home-made-meals-for-pick-up-at-their-doorsteps-in-new-dining-trend?amp=1. Re-checked 2026-12-08: Noodles by SH (Mirdif, Dubai) takes orders through an Instagram link that asks for the car plate number and special requests, at least 30 min before arrival. IW Project (Khorfakkan) gives each customer their own pickup window so the doorstep doesn't get crowded and prepares orders in advance; it says it communicates ahead of time, but the page doesn't say a message is sent just before pickup. These are two separate sellers, not one flow.
+   - Why unique: the log protects a home host's address, but nothing handles the pickup itself. UAE home kitchens, bakers and henna or abaya sellers work from family homes where a crowd at the door is unwelcome.
+   - PHONIEX version: the customer gives their car plate and colour once. مساعد العنقاء spreads pickups into short windows ("استلامك ٦:١٠ لين ٦:٢٠") and gives the seller a simple "next arrival" line with the car. One confirmation message, no app, within the 3-alert limit.
+2. **Book when enough of the family can come (إذا اكتمل العدد).**
+   - From: https://www.cronofy.com/api/markdown/multi-person-interview-scheduling (any 2–3 of a pool of 10; per-person caps such as 3 a week; next 14 days).
+   - Why unique: the log's group-chat idea needs everyone to agree. Here the event goes ahead once a set number of the group is free, and nobody gets overloaded.
+   - PHONIEX version: "جمعة العيال إذا ٣ من ٧ فاضين". The assistant checks only free/busy of those who agreed, books the first time with enough people, and lets each person cap how often they're asked.
+3. **Some slots stay for people who don't book online (مواعيد للي يمرّون).**
+   - From: https://www.thefastmode.com/services-and-innovations/6657-du-enables-pre-booking-of-customer-care-service-with-duapp (each hour keeps some appointments for walk-ins; 2015 article). Qminder also serves bookings and walk-ins from one queue.
+   - Why unique: an assistant that books everything can shut out elders and people who just show up. Protecting their share is human-first.
+   - PHONIEX version: the business sets a share of each hour that the assistant never fills, and the assistant says so honestly ("الساعة هذي فيها مكان للي يحضرون بدون موعد").
+4. **A short host's pledge for shared spaces (تعهد المجلس).**
+   - From: Abu Dhabi park booking via TAMM (Emirates247 link above): a signed declaration before the request goes in; the emailed permit is the entry pass.
+   - Why unique: the log's ready-check covers documents and fees, not the manners expected of a guest using a shared majlis, hall or BBQ spot.
+   - PHONIEX version: before confirming, the assistant lists 2–3 house rules in Emirati Arabic, the booker agrees once, and the confirmation is shown at the door.
+5. **Honest odds before you wait (فرصتك الحقيقية).**
+   - From: https://visitrasalkhaimah.com/discover/activities/suwaidi-pearls/ (states a 60% chance of finding a pearl).
+   - Why unique: waitlists (Resy, Luma, Noona in the log) never say how likely a spot is.
+   - PHONIEX version: when someone joins a waitlist, the assistant gives a plain estimate from the business's own history ("عادةً ١ من ٣ يحصّلون مكان") or says it doesn't know.
+
+### Gaps seen in others
+
+- Clinical scribes (Heidi, Nabla, Abridge) leave consent to the clinician with no record in the notes. Only Abridge's hospital page says plainly that refusing changes nothing.
+- AI disclosure is still missing (Assort, Hello Patient, Newo), and some notetakers record with no notice (Bluedot) or send minutes to absentees without asking (MeetGeek).
+- Waitlist tools show wait times that mislead (Waitwhile) and are English only. Queue tools don't let visitors cancel (Qminder).
+- Smaller-emirate experiences (Al Suhub, Mleiha Glamping, Emirates Bio Farm, UAQ tour) give no booking channel, no Arabic guiding or no hours; Liwa Nights has no cancellation terms.
+- Billing traps after cancelling (Fyxer, Trafft) keep coming up. A clear "cancelled, nothing more will be charged" message is open ground.
+- Driving schools and social services publish rules (48 h notice, reply times) but send no reminder before the deadline.
