@@ -698,3 +698,68 @@ Booking, AI and notes products:
 - Smaller-emirate experiences (Al Suhub, Mleiha Glamping, Emirates Bio Farm, UAQ tour) give no booking channel, no Arabic guiding or no hours; Liwa Nights has no cancellation terms.
 - Billing traps after cancelling (Fyxer, Trafft) keep coming up. A clear "cancelled, nothing more will be charged" message is open ground.
 - Driving schools and social services publish rules (48 h notice, reply times) but send no reminder before the deadline.
+
+## 2026-12-09 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Several entries are news, guide or listing pages rather than the place's own site (Fujairah Fort and the Microsoft Tech Community thread could not be fetched and are not counted; an Arab News sponsored piece and the Quo/OpenPhone Sona help page timed out and are not counted). Vendor pages (HeyBreez, Speechmatics, Telnyx) are the vendors' own claims.
+
+### Sites checked today (27)
+
+UAE sites (look, feel, tone):
+1. Zayed National Museum (Visit Abu Dhabi) — https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/zayed-national-museum — Warm, respectful copy; 2–3 h visit guide; free entry for People of Determination plus one companion; Ramadan/holiday hours change. Design cues: barjeel-style towers and a falaj garden (the building form also references a falcon's wing, a cue PHONIEX avoids).
+2. Dubai Municipality, Discover Dubai heritage places — https://www.dm.gov.ae/discover-dubai-heritage-places/ — Tabs with map, hours and address per site; Souq Al Kabeer visits only by "Green Ticket" app appointment. The Arabic toggle says no translation is available for this page.
+3. Mohammed Bin Rashid Library (rules + venue hire) — https://www.mbrl.ae/library-rules-policies — Study rooms bookable ahead only by members; Special Collections by appointment; groups over 8 must pre-book, school groups a week ahead; no children under 5. Venue hire by web or email, no notice period stated.
+4. Zafaf.net UAE wedding venues — https://emirates.zafaf.net/en/private-wedding-venues — Directory of 25 halls (150–1,000 guests) with "price request" forms or a phone call; no online booking, no women-only filter; typos.
+5. Global Village Season 31 (Khaleej Times) — https://www.khaleejtimes.com/dubai-global-village-season-31-opening-key-rules-timings-guide — Free entry for under-3s, 65+ and People of Determination; modest dress; filming needs a permit. Prices not yet announced at writing.
+6. Hili Archaeological Park (Visit Al Ain + Visit Abu Dhabi) — https://visitalain.ae/en/experiences/history/hili-archaeological-park — English only, no hours, fees or booking; 360° tour. The Visit Abu Dhabi garden page also gives only a phone number.
+7. Call My Doctor (Khaleej Times) — https://www.khaleejtimes.com/kt-network/call-my-doctor-launches-digital-platform-to-strengthen-uaes-home-healthcare-ecosystem — Dubai home-visit doctors/nurses, "often within about 30 minutes"; no detail on flow, languages or family features.
+8. Milas, Dubai Mall (Scoop Empire) — https://scoopempire.com/milas-elegant-emirati-cuisine-dubai-mall — Named after the majlis; a small "welcome home" note at each place, Arabic tea after the meal and perfume offered on leaving. No booking details.
+9. Majalis Dubai (App Store, CDA) — https://apps.apple.com/hu/app/majalis-dubai/id1642457189 — Book a community majlis, see past/upcoming bookings, UAE PASS login, email notices only. Too few ratings to show; listing metadata English only.
+10. Bait Al Naboodah, Sharjah (The National, 2026) — https://www.thenationalnews.com/lifestyle/things-to-do/2026/05/29/museums-of-the-uae-bait-al-naboodah-sharjah/ — Merchant home around a courtyard with teak columns; three spiral stairs, one per family unit; malaqaf wind scoops; try-on jewellery. Dh10, or Dh20 for five museums.
+11. Heart of Sharjah — https://heartofsharjah.ae/ — EN/AR toggle, evocative copy (coral stone, wind towers, shaded courtyards), 1.5–2 h heritage tour booked by contact form, Souq Al Shanasiyah, calligraphy museum.
+12. Ministry of Justice e-marriage contract (Khaleej Times, 2026) — https://www.khaleejtimes.com/uae/uae-marriage-contract-online-guide — Ordered chain: applicant files with UAE PASS and pays Dh50 → officiant reviews and collects signatures → reviewer → judge approves → copy emailed to both spouses. Officiant appointments bookable; no timings given.
+13. Bab Al Shams (Hospitality Design) — https://hospitalitydesign.com/projects/bab-al-shams-resort-dubai/149310 — Teal lacquered tile in public areas, calm neutral rooms, teak, nacre inlay, original studded doors, geometric screens; heritage objects reframed rather than copied.
+14. Nabrman bespoke abayas (The National, 2016) — https://www.thenationalnews.com//nabrman-launches-home-service-for-bespoke-abayas-1.154630 — Fitting at the customer's home, where she can invite friends and family; booked by phone, 1–2 day wait. Old article.
+15. Saintly, Boujee Line, Arod abayas (Gulf News, 2026) — https://gulfnews.com/lifestyle/ramadan-and-eid-abayas-2026-three-uae-labels-bringing-style-and-elegance-1.500438993 — Emirati women-founded labels; ordering only by Instagram DM, made to order, up to 10 days.
+16. Careem DineOut Iftar/Suhoor guide — https://blog.careem.com/posts/where-to-book-iftar-and-suhoor — Pre-book a package, pay in app, show a code by SMS/email; deal-led, English only.
+17. Abu Dhabi iftar tents (Bayut) — https://www.bayut.com/mybayut/iftar-tents-abu-dhabi — Capital Majlis and Al Andalus tent: phone-only booking; group discounts from 20 people.
+18. Sharjah Ladies Club offer (Waffer) — https://waffer.dhr.gov.ae/en/ParticipantsDetails/Sports/Sharjah-Ladies-Club — Staff membership discount (expired 2024) claimed only by calling a named person. Thin.
+
+Booking, AI and notes products:
+19. TableCheck UAE Ramadan guide — https://tablecheck.com/en/blog/ramadan-uae-guide-traditions-iftar-dining-etiquette — Venues close by day and reopen near Maghrib; Iftar "from sunset to 9 pm"; guests should arrive on time and wait for the host. Changes go to the restaurant directly.
+20. Withjoy guest messaging — https://withjoy.com/guest-messaging/ — Send to guests by RSVP status (attending / awaiting / declined); schedule up to a year ahead; guests outside US/Canada get WhatsApp with delivered/read status.
+21. Google Meet "Take notes for me" — https://support.google.com/meet/answer/14754931?hl=en — Everyone is told notes are on; internal participants can stop it to keep sensitive parts out; host picks who receives notes; one language per meeting (no Arabic listed); "Summary so far" for late joiners.
+22. Google Meet in-person notes — https://support.google.com/meet/answer/17020724 — Android phone on the table takes notes; pause/stop; notes go only to whoever started it. Nothing on telling people in the room.
+23. HeyBreez (Wamda, Dec 2026) — https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets — Amman/Dubai Arabic voice AI, own models tuned on phone audio, code-switching, hands frustrated callers to people; doesn't train on customer calls. Disclosure not stated.
+24. Speechmatics on Arabic voice agents — https://www.speechmatics.com/company/articles-and-news/your-voice-agent-speaks-perfect-arabic-thats-the-problem — Vendor piece: MSA-trained agents fail on dialect and mid-sentence English; callers never say their dialect, so dialect packs break.
+25. Telnyx UAE — https://telnyx.com/united-arab-emirates — UAE numbers, Dubai point of presence, 59 Arabic voices incl. Gulf. No word on TDRA or data residency.
+26. Cliniko online bookings — https://help.cliniko.com/en/articles/1023955-a-quick-overview-of-online-bookings — No patient login; offers the first free slot per part of day (morning/afternoon/evening); matches returning patients by email + mobile and flags possible duplicates.
+27. Bookeo + Microsoft Bookings (Capterra) — https://capterra.com/p/117299/Bookeo/reviews/ and https://www.capterra.com/p/176567/Bookings/reviews/?page=2 — Bookeo 4.3: overbooking, timezone confusion, dated design, charged after cancelling. Bookings 4.4: SMS reminders showing the wrong time, can't start the week on a chosen day, clumsy group setup.
+
+### Unique ideas worth keeping
+
+1. **"What you missed" for people who arrive late (اللي فاتك).** ⭐ Best idea of the day, source re-checked.
+   - From: https://support.google.com/meet/answer/14754931?hl=en. Re-checked 2026-12-09: the page says a late joiner can catch up during the meeting with "Summary so far". The page doesn't say who can see it, whether it is private to the late joiner, or whether notes must already be running. The same page says internal participants can stop notes at any time to keep sensitive parts out of the summary.
+   - Why unique: the log covers consent, personal action items and open items before the next meeting, but nothing for the person who walks in late. In majlis-style meetings people arrive at different times, and re-explaining interrupts everyone.
+   - PHONIEX version: a latecomer quietly asks "شو فاتني؟" and gets 3 short lines on their own phone (decisions so far, anything that needs them), with no interruption to the room. Only parts already covered by everyone's consent are included, and nothing that was paused.
+2. **Who has your request now (عند منو الحين؟).**
+   - From: https://www.khaleejtimes.com/uae/uae-marriage-contract-online-guide (applicant → officiant → reviewer → judge → copy to both spouses).
+   - Why unique: the log's ready-check covers what to prepare before starting, not where a multi-person registration is after it starts. UAE registrations often pass through several hands with no timing shown.
+   - PHONIEX version: for registrations that need approvals, the assistant shows the chain as simple steps with the current holder named by role ("الحين عند المأذون"). It sends one message only when it moves to the step that needs the user, within the 3-alert limit.
+3. **Ramadan timing that follows Iftar (مواعيد على الفطور).**
+   - From: https://tablecheck.com/en/blog/ramadan-uae-guide-traditions-iftar-dining-etiquette (venues close by day and reopen near Maghrib; Iftar runs from sunset; guests arrive on time and wait for the host).
+   - Why unique: the log's "book by occasion" uses fixed occasions; in Ramadan the anchor itself moves every day with Maghrib, and few tools adjust.
+   - PHONIEX version: in Ramadan, times can be booked as "ساعة بعد الفطور" or "قبل السحور"; the assistant converts each day by the local Maghrib time and never sends a reminder in the minutes around Iftar.
+4. **A home visit the host can share (زيارة في البيت مع الأهل).**
+   - From: https://www.thenationalnews.com//nabrman-launches-home-service-for-bespoke-abayas-1.154630 (fitting at home; the customer can invite friends and family; 2016 article).
+   - Why unique: the log's group ideas are about finding a time; here one booking holds several people at one home, which suits abaya fittings, henna or tailoring for a family occasion.
+   - PHONIEX version: the host books one home visit and adds who will join; the assistant tells the provider the head count and rough time needed, and sends one confirmation to the host only. Guests' numbers are not shared with the provider.
+
+### Gaps seen in others
+
+- Meeting notes tools still skip Arabic (Google Meet lists 8 languages, no Arabic) and allow one language per meeting; in-person notes don't say how people in the room are told.
+- Arabic voice vendors (HeyBreez, Telnyx) lead on dialect and speed but stay silent on telling callers it is an AI.
+- Heritage and family places (Hili, iftar tents, Ladies Club offer, wedding halls) still rely on a phone number or contact form, with no hours, prices or online booking; home brands sell only by Instagram DM.
+- Arabic pages that say "no translation available" (Dubai Municipality) and English-only listings (Majalis Dubai, Careem guide) undercut the Arabic-first promise PHONIEX can own.
+- Basic booking tools still send reminders at the wrong time (Microsoft Bookings) or confuse time zones (Bookeo), and charge after cancelling (Bookeo again).
+- Identity cues seen today, without flags or falcons: courtyard + malaqaf wind scoops (Bait Al Naboodah), teal tile with teak and nacre (Bab Al Shams), a welcome note at the seat and perfume on leaving (Milas).
