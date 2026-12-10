@@ -769,3 +769,76 @@ Booking, AI and notes products:
 - Arabic pages that say "no translation available" (Dubai Municipality) and English-only listings (Majalis Dubai, Careem guide) undercut the Arabic-first promise PHONIEX can own.
 - Basic booking tools still send reminders at the wrong time (Microsoft Bookings) or confuse time zones (Bookeo), and charge after cancelling (Bookeo again).
 - Identity cues seen today, without flags or falcons: courtyard + malaqaf wind scoops (Bait Al Naboodah), teal tile with teak and nacre (Bab Al Shams), a welcome note at the seat and perfume on leaving (Milas).
+
+## 2026-12-10 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Several entries are news, guide or store pages rather than the brand's own site. Vendor pages are the vendors' own claims. Not counted: Mirzam chocolate (article not opened), Arabian Business on Mira and Careem, and minu-ai.ch (failed to load), the LINE reservation demo and an IACAD service page (redirect/not found), and Justlife henna and the Al Shindagha Museum workshops (already in the log or thin).
+
+### Sites checked today (33)
+
+UAE sites (look, feel, tone):
+1. Mira, the UAE government AI assistant, and Mira Lab (Gulf News + Channel Post) — https://gulfnews.com/uae/government/uae-launches-mira-lab-invites-public-to-test-ai-powered-government-services-1.500775775 and https://channelpostmea.com/2026/11/23/uae-launches-ai-powered-mira-concierge-agent-to-transform-government-services/ — One chat for services from 27 federal entities (renewals, permits, fines, health bookings, school updates). The public tests it and gives feedback at GITEX; first services due March 2027. Reminders, languages, privacy and human handoff are not stated.
+2. AskCareem (mid-east.info) — https://mid-east.info/careem-launches-askcareem-the-everything-agent-for-the-real-world/ — Ask in plain words, see a summary, nothing is booked or paid until you confirm. Checks live prices. Beta for Careem Plus in Dubai and Amman. Handoff to a person not described.
+3. Meta Muse in the UAE (The National, today) — https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/ — Personal agent on WhatsApp, web and phone, 40+ languages incl. Arabic; partners include myAster, Careem and Bayut. Asks before purchases and emails, and shows what it did. Reminders and dialect not mentioned.
+4. Dubai Health blood donation — https://dubaihealth.ae/blood-donation-process — Clear six steps with QR check-in, waiting times per donation type, and a donor e-card that rises from Blue to Pearl. No reminder of when you can give again.
+5. Volunteers.ae FAQ — https://www.volunteers.ae/faq — AR/EN. UAE Pass sign-up, QR scan at start and end to record hours, certificates, 5-working-day reviews. Emails give date and place; timing of reminders not stated.
+6. PetRepublic (Khaleej Times) — https://khaleejtimes.com/uae/e-passport-for-uae-pets-new-app-to-streamline-documents-vet-appointments?amp=1 — Digital pet passport with vaccination history, vet links, ownership transfer. No vaccination reminders or languages mentioned.
+7. Fujairah Heritage Village (Bayut) — https://www.bayut.com/mybayut/fujairah-heritage-village/ — Mud-brick and palm-leaf huts, bull-drawn irrigation (Al Yazrah), women's crafts, qahwa and dates. AED 5. No booking or contact.
+8. Dar Al Hay kanduras (The National, 2019) — https://www.thenationalnews.com/lifestyle/luxury/dar-al-hay-the-dubai-store-that-delivers-custom-kanduras-to-your-door-1.836968 — A tailoring truck comes to your home; 300+ front-stitch designs, quiet details such as initials and date inside. Saved measurements not mentioned.
+9. CanCan (Gulf News) — https://gulfnews.com/business/uae-based-startup-cancan-is-making-custom-kandooras-using-a-mobile-app-1.87005174 — UAE startup; measures you by phone camera, kandura in four days. Family orders and languages not mentioned.
+10. Sharjah Institute for Heritage, Dibba Al-Hisn — https://sih.shj.ae/en/media-center/news/sharjah-heritage-days-reinforce-authenticity-and-cultural-identity-in-dibba-al-hisn — AR/EN toggle, formal and proud. Folk arts, children's old games, heritage-village tour. No hours or sign-up.
+11. Sail with Bu Ateej, Abu Dhabi Culture — https://abudhabiculture.ae/en/events/sail-with-bu-ateej-sand-sea-salt — Dhow trip led by an elder Emirati storyteller, in Arabic and English, ages 10+. Warm copy; no price, dates or way to book on the page.
+12. Al Dhaid Date Festival (Gulf News) — https://gulfnews.com/uae/al-dhaid-date-festival-2026-to-open-in-sharjah-with-auctions-competitions-and-farmers-market-1.500693583 — Date market, auctions, farming workshops, folklore. Hours and farmer registration not given.
+13. Emirati cafés in Ras Al Khaimah (WOW RAK) — https://wow-rak.com/emirati-cafes-in-ras-al-khaimah — Ten cafés with local names (Siket Al Teben, Shai Wa Rigag, Al Medyaf), floor cushions, old-souq settings. Playful tone; phone numbers only, no Arabic script.
+14. AWQAF UAE app (App Store) — https://apps.apple.com/ae/app/awqaf-uae/id1499083710 — 4.3 from about 19k. Users are upset that the alert 15 minutes before Azan was removed and that alerts stop until the app is reopened.
+15. Zayed University academic advising — https://eservices.zu.ac.ae/Service/en/Card/Academic-Advising — Free service card; students find their own adviser and book in a separate system. Languages not stated.
+16. Al Mumtaz majlis tents — https://almumtaztents.com/majlis-tents — Sadu-style or modern interiors for rent. Asks for date, place, guests and style, by call, WhatsApp or email only. English page.
+17. Eventify Dubai wedding guest guide — https://eventifydubai.pages.dev/blog/wedding-guest-list-management-dubai/ — Advises printed cards for elders, asking early about separate halls, and a "calling committee" of relatives who each phone 20–30 guests.
+
+Gulf booking and invitations:
+18. Motanasb, Saudi (app listing) — https://mwm.ai/apps/motanasb/6761024760 — Arabic-first family invitations. Guests reply from a WhatsApp or SMS link without an app; helpers get part of the list with a quota. Only 2 ratings.
+19. Daawa (App Store) — https://apps.apple.com/bh/app/daawa/id6463821345 — Invitations, RSVP, QR entry and attendance reports. Listing says English only.
+20. Foriva (App Store) — https://apps.apple.com/sa/app/foriva/id6447125950 — AR/EN invitations with QR passes, reminders and a shared photo page; pay per pass.
+21. Halageen, Oman (Google Play) — https://play.google.com/store/apps/details?id=com.halageen.app — Barber booking in AR/EN. Each barber shows "free now" or "busy until"; "Cut me now" finds the nearest one free. Very new (5+ downloads).
+22. Ihlaq, Qatar (App Store) — https://apps.apple.com/qa/app/ihlaq/id1552668857 — Barber booking, 3.4 from 11. Users locked out because the SMS code never came.
+23. Urban Company (Trustpilot) — https://ca.trustpilot.com/review/www.urbancompany.com — 1.2/5 (global page, few UAE reviews). Staff who never arrive, no notice, a bot that says it can't help then disconnects, no call-backs.
+24. Bedayat, Saudi (App Store) — https://apps.apple.com/ae/app/bedayat/id6451140940 — One nursery's parent app: paperless registration, daily updates, messages to the teacher. Privacy label lists tracking.
+
+Reminder calls, AI and notes:
+25. Zangy — https://zangy.io/use-cases/elderly-care — Reminder phone calls to elders in a family member's own recorded voice. Details under today's best idea.
+26. CareCalls — https://carecalls.io/us/ — Check-in and medicine calls to any phone; up to three people alerted if unanswered. The elder's consent is not mentioned.
+27. Diana — https://www.getdiana.com/reminders — Calls a parent, takes a spoken answer, sends the family one calm summary. Doesn't say whether it tells the parent it is an AI.
+28. Mnesya — https://www.mnesya.app/ — Elder needs no account; one full-screen question with three answers: done, later, I can't. Caregiver is alerted after three unanswered tries. French and English.
+29. Apptoto AI Receptionist — https://www.apptoto.com/ai-automation/ai-receptionist-ai-assistant-soft-phone — Every call opens by saying it is an AI. Booking, moving and transferring are separate switches. US and Canada only.
+30. AI-Receptionist.com — https://ai-receptionist.com/en-gb/blog/march-2026-updates/ — Flags outdated or conflicting answers in the owner's information; keeps notes on callers, without saying whether callers are told.
+31. Wordly — https://www.wordly.ai/city-council-translation — Live meeting translation: scan a QR code, choose a language, read or listen on your own phone, no download. Glossary for names. Arabic and consent not mentioned on the page.
+32. Leexi — https://www.leexi.ai/en/ai-assistant/ai-note-taker/ai-meeting-minutes/ — Minutes can be drafted but held until the responsible person reviews them. Informing people is left to the organiser.
+33. Elm Clinic, Japan — https://www.elm-clinic.jp/en/reservation-app/ — The phone replaces the paper ticket and checks you in; reminder before the date. Staff speak Japanese only.
+
+### Unique ideas worth keeping
+
+1. **A reminder in the voice of someone they love (تذكير بصوت عيالك).** ⭐ Best idea of the day, source re-checked.
+   - From: https://zangy.io/use-cases/elderly-care. Re-checked 2026-12-10: the caregiver records a message in their own voice (20–30 seconds suggested) or uploads an MP3, and the parent gets it as a normal phone call, including on a landline. A missed call only shows in the caregiver's dashboard; the page doesn't say whether Zangy calls again, whether the parent agrees first, or how the call introduces itself.
+   - Why unique: the trusted family helper manages an elder's bookings, but the reminder still comes from a machine. None of the tools in the log offers this in Arabic, and many elders answer a voice more readily than a text (our view, not from the page).
+   - PHONIEX version: the son or daughter records "يمّه، باچر موعدج الساعة ١٠، بمرّ عليج ٩ ونص". مساعد العنقاء says first that it is the assistant passing on a recording, then plays it. Only a real recording, never a copied voice. The parent agrees once beforehand, and it counts as one of the 3 alerts. They can answer "تم", "بعدين" or "ما أقدر" (three answers seen at https://www.mnesya.app/); "ما أقدر" goes to the family member, so nobody nags.
+2. **Each side of the family invites its own share (كل بيت ومعازيمه).**
+   - From: https://mwm.ai/apps/motanasb/6761024760 (a family helper gets part of the guest list with a clear quota, and the host still sees the whole list; the page doesn't say exactly who sets the quota).
+   - Why unique: the log has group timing and a shared home visit, but nothing for splitting invitations, which in Gulf families are done by several relatives.
+   - PHONIEX version: the host gives each relative a number ("أم سالم ٤٠، خالتي مريم ٣٠"). Each invites their own people; the host sees one total and who is left. Phone numbers stay with whoever added them, and guests aren't chased by two relatives.
+3. **When can I next? (متى أقدر مرة ثانية؟)**
+   - From: https://dubaihealth.ae/blood-donation-process (whole blood every 56 days, platelets every 2 weeks, double red cells every 16 weeks; no reminder mentioned).
+   - Why unique: the renewal radar warns before something runs out. This is the opposite: the first day something is allowed again.
+   - PHONIEX version: if the user asks, the assistant works out the earliest date from the provider's published rule, shows the rule with its "last checked" date, and sends one message when the day comes, with a booking offer. It never judges whether the person is fit to donate; the centre does.
+4. **Follow the meeting in your own language (كلٍ يقرا بلغته).**
+   - From: https://www.wordly.ai/city-council-translation (scan a QR code, choose a language, no download or login, glossary for names; the page names no Arabic and says nothing about consent).
+   - Why unique: the log's minutes ideas are all in one language, while UAE meetings often mix Emiratis and residents.
+   - PHONIEX version: in المجلس, after everyone agrees, a QR code opens the live text in each person's language, with Emirati Arabic as the original. Words such as فوالة or ميلس stay as they are with a short explanation. The final minutes come in the language each person chose.
+
+### Gaps seen in others
+
+- The big assistants have arrived (Mira, AskCareem, Muse). As described today, none mentions Emirati dialect, limits on reminders or a person taking over. They focus on completing tasks; PHONIEX can own follow-up, family and manners.
+- "Confirm before anything happens" is now normal (AskCareem, Muse, Apptoto), so it is no longer a selling point by itself.
+- Tools that phone elders don't say whether the elder agreed, or whether they are told it is a machine (CareCalls, Diana, Zangy).
+- Services publish rules but don't follow up: Dubai Health gives donation intervals with no reminder mentioned; PetRepublic keeps vaccination history with none mentioned.
+- Alerts that fail silently lose trust (AWQAF Azan alerts stop until the app is reopened; Ihlaq login codes never arrive).
+- Emirati experiences are still hard to reach: the Bu Ateej dhow trip, Fujairah Heritage Village, RAK cafés and majlis tents have no online booking on the pages seen.
