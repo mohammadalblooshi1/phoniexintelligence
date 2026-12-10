@@ -22,6 +22,12 @@ Mohammad asked for a second look across all 170 sites. These are the ideas that 
 
 Not kept on the shortlist: the 2026-12-05 ideas (Mohammad did not like them) and the "always a person" idea (removed at his request).
 
+**Liked by Mohammad (2026-12-10), not yet built.** Do not suggest these again in later runs.
+- **What you missed, for people who arrive late (اللي فاتك).** A short private summary on the latecomer's own phone. Only covers what everyone agreed to and nothing that was paused. Source: Google Meet "Summary so far" (re-checked; the page doesn't say whether the summary is private). (Log 2026-12-09)
+- **Who has your request now (عند منو الحين؟).** The approval chain shown in steps, naming who holds the request now. One message only when it's the user's turn. Source: MOJ e-marriage contract chain. (Log 2026-12-09)
+- **Ramadan timing that follows Iftar (مواعيد على الفطور).** Times booked relative to Iftar or Suhoor, adjusted daily to Maghrib. No reminders around Iftar. Source: TableCheck UAE Ramadan guide. (Log 2026-12-09)
+- **A home visit the host can share (زيارة في البيت مع الأهل).** One home booking with family members added. The provider gets the head count but not the guests' numbers. Source: Nabrman home abaya fittings. (Log 2026-12-09)
+
 ---
 
 ## 2026-11-30 (UAE time; the run fired just before the 1–13 Dec period)
