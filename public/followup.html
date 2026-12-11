@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script src="/i18n/ar-ae.js"></script><script src="/i18n.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Follow-up agent · PHONIEX Intelligence</title>
 <meta name="description" content="After a client books, PHONIEX plans the WhatsApp and email reminders and follow-ups, writes them for you, and sends you a daily brief.">
@@ -163,7 +164,8 @@ const LS={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(_)
 const H=36e5,D=864e5;
 const pad=n=>String(n).padStart(2,'0');
 const localYmd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-const S=Object.assign({biz:'',phone:'',email:'',lang:'en',feed:'',book:location.origin+'/index.html',days:3,steps:{confirm:true,day:true,hour:true,thanks:true,follow:true}},LS.get('phx_fu_set',{}));
+const T=s=>(window.PHX_t||(x=>x))(s),AR=window.PHX_LANG!=='en';
+const S=Object.assign({biz:'',phone:'',email:'',lang:AR?'ar':'en',feed:'',book:location.origin+'/index.html',days:3,steps:{confirm:true,day:true,hour:true,thanks:true,follow:true}},LS.get('phx_fu_set',{}));
 let B=LS.get('phx_fu_books',null);
 const save=()=>{LS.set('phx_fu_books',B);LS.set('phx_fu_set',S)};
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2200)};
@@ -202,7 +204,7 @@ function stateOf(b,k){const now=Date.now(),due=dueOf(b,k);
  if(due>now)return 'u';return now-due>(k==='hour'?30*6e4:6*H)?'l':'d'}
 function tasks(){const out=[];B.forEach(b=>STEPS.forEach(([k,n])=>{const st=stateOf(b,k);out.push({b,k,n,st,due:dueOf(b,k)})}));return out.sort((a,b)=>a.due-b.due)}
 const when=ms=>{const d=new Date(ms),t=new Date();const same=localYmd(d)===localYmd(t);const tm=new Date(new Date(t).setDate(t.getDate()+1));
- return (same?'Today':localYmd(d)===localYmd(tm)?'Tomorrow':d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))+', '+fmtTime(ms)};
+ return (same?T('Today'):localYmd(d)===localYmd(tm)?T('Tomorrow'):d.toLocaleDateString(AR?'ar-AE':'en-GB',{weekday:'short',day:'numeric',month:'short'}))+(AR?'، ':', ')+fmtTime(ms,AR)};
 
 function render(){
  const T=tasks(),now=Date.now();
@@ -226,7 +228,7 @@ function brief(T){const t=new Date(),today=localYmd(t);
  const meet=B.filter(b=>localYmd(new Date(b.start))===today).sort((a,b)=>a.start-b.start);
  const now=T.filter(x=>x.st==='d'),late=T.filter(x=>x.st==='l');
  const week=T.filter(x=>(x.k==='follow'||x.k==='thanks')&&x.st!=='s'&&x.st!=='k'&&x.due<Date.now()+7*D);
- $('bDate').textContent=t.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ $('bDate').textContent=t.toLocaleDateString(AR?'ar-AE':'en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
  $('nMeet').textContent=meet.length;$('nNow').textContent=now.length;$('nLate').textContent=late.length;$('nWeek').textContent=week.length;
  $('lateBox').classList.toggle('warn',late.length>0);
  const lines=[`PHONIEX daily brief${S.biz?' · '+S.biz:''}`,$('bDate').textContent,'',`Meetings today: ${meet.length}`,...meet.map(b=>`- ${fmtTime(b.start)} ${b.name}${b.svc?' ('+b.svc+')':''}`),'',`Messages to send now: ${now.length}`,`Overdue: ${late.length}`,...late.slice(0,5).map(x=>`- ${x.b.name}: ${x.n}`),`Follow-ups this week: ${week.length}`,'','Open your follow-up agent: '+location.origin+'/followup.html'];
