@@ -840,3 +840,61 @@ Reminder calls, AI and notes:
 - Services publish rules but don't follow up: Dubai Health gives donation intervals with no reminder mentioned; PetRepublic keeps vaccination history with none mentioned.
 - Alerts that fail silently lose trust (AWQAF Azan alerts stop until the app is reopened; Ihlaq login codes never arrive).
 - Emirati experiences are still hard to reach: the Bu Ateej dhow trip, Fujairah Heritage Village, RAK cafés and majlis tents have no online booking on the pages seen.
+
+---
+
+## 2026-12-11 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Several entries are news, guide, store or review pages, not the brand's own site, and vendor pages are the vendors' own claims. Not counted: Taqriry, Munsit, Fenek, Hostie, Okadoc, Slang.ai, Mirror UAE and the Sharjah venue-booking page (already in the log), and a WAM page on the Abu Dhabi Majalis pavilion (loaded empty).
+
+### Sites checked today (26)
+
+UAE sites (look, feel, tone):
+1. TAMM 5.0 with GovIQ (The National, 2026-12-08) — https://www.thenationalnews.com/future/technology/2026/12/08/abu-dhabi-unveils-tamm-50-with-goviq-ai-assistant-that-can-anticipate-what-users-want/ — New since TAMM 3.0 (in the log): it contacts the user first when it spots a need, memory is opt-in, and a "Tamm Intelligence" page shows what it knows, can do and has done. Dialect, notifications and human handoff not stated.
+2. Sheikh Zayed Festival guide (Khaleej Times) — https://www.khaleejtimes.com/abu-dhabi-sheikh-zayed-festival-2026-2027-tickets-attractions — Al Wathba, daily from 4pm, AED 10. Free for People of Determination plus one companion, under-3s and 60+. Heritage Village and souq; nothing to book for crafts or activities.
+3. Al Marmoom expat camel marathon (Khaleej Times) — https://www.khaleejtimes.com/uae/dubai-camel-marathon-40-expats-28-nationalities-emirati-heritage — 40+ residents from 28 nationalities train with heritage-centre specialists before racing. Framed as "be part of our story". How to register not given.
+4. HHC camel care and riding training (Gulf News, 2020) — https://gulfnews.com/amp/story/uae%2Fregistration-now-open-for-camel-care-and-ride-training-in-dubai-1.72221848 — Open to nationals and expats, no experience needed, online form. Dates, cost and language not given.
+5. Turath Centre, Al Shindagha — https://alshindagha.dubaiculture.gov.ae/en/WhatsOn/Workshops/Pages/TurathProgram.aspx — Talli, khoos weaving, burqa sewing, dukhoon, gargoor and rope making. Formal tone. The schedule is only in a PDF and the page has no sign-up steps.
+6. Sharjah Ladies Club hike, RAK (Gulf News) — https://gulfnews.com/amp/story/uae%2Fsharjah-ladies-club-launches-women-only-hiking-adventure-in-ras-al-khaimah-1.500417499 — Women-only 4-hour hike in Asimah with breakfast, AED 250. Booking by phone only.
+7. Meylas (Michelin Guide) — https://guide.michelin.com/ae-az/en/abu-dhabi-emirate/abu-dhabi/restaurant/meylas — Emirati all-day café run by two sisters, started as a food truck, open kitchen. Michelin's tone is warm. Booking by phone only.
+8. Qasr Al Sarab experiences (Anantara) — https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/experiences — Desert dining, camels, archery, camp nights, Middle Eastern cooking. Lush, sensory copy. Experiences have no booking steps; the page warns about fake WhatsApp messages using the hotel's name.
+9. Kashkha — https://kashkha.com/pages/about-us — Dubai abaya brand. AR/EN switcher, but the About page is English only. Polished "culture with pride" tone with Gulf garment names (jalabiya, mukhawar). No fittings or appointments.
+10. Ajmal Dubai rebrand (Khaleej Times) — https://www.khaleejtimes.com/kt-network/ajmal-perfumes-rebrands-as-ajmal-dubai-celebrating-the-scent-of-a-city?amp=1 — Renamed after its home city, with a "Scent of a City" story about family and fragrance. No visual details or services described.
+11. Medcare telemedicine FAQ — https://www.medcare.ae/en/telemedicine/faqs.html — OTP-confirmed slot, consent form, then an agent connects you to the doctor and afterwards books labs and arranges the prescription. You can book for a spouse or parent. Mainly English; emergencies go to 999.
+12. ESE Parent (App Store) — https://apps.apple.com/us/app/id1671969912 — Public-school parent app: one profile per child, grades, badges and activities. AR/EN/ES. Rated 3.0 from 2 ratings.
+13. Sezer (App Store) — https://apps.apple.com/ae/app/sezer/id1475297313 — UAE salon and make-up booking at home or in the salon. English only, no privacy details given to Apple.
+14. Al Ain wedding halls (Khaleej Times, 2008) — https://www.khaleejtimes.com/article/municipality-to-control-booking-of-halls-in-al-ain — The municipality took over hall bookings after young Emiratis complained that private firms delayed them. Old, but it shows hall booking matters to Emiratis.
+15. Sharjah Public Libraries hall policy — https://shjlib.gov.ae/en/content/60/5 — Book online 4 weeks ahead, name both the event lead and the person handling paperwork, no food at any time. Member discounts of 25–50%. Firm, rule-based tone; no cancellation rules.
+16. Lokalee (east-coast tour) — https://www.lokalee.app/en/tours/east-coast-fujairah-and-khorfakkan-nature-and-heritage-view-tour — Dubai tour marketplace. Free cancellation up to 24 h. Its heritage text mixes in a Tajikistan waterfall and a mosque from Al Ain.
+
+Gulf and global booking, AI and planning:
+17. Glamera (App Store) — https://apps.apple.com/sa/app/glamera/id1475105196 — Egyptian/Saudi beauty booking at 2,000+ places, home service, AR/EN. Rated 2.8 from 12; latest review says it doesn't respond.
+18. Calendesk — https://calendesk.com/features — Session packages and memberships, a basket for booking several appointments at once, and AI paperwork the owner approves. English and Polish only.
+19. BookrHub (Capterra) — https://www.capterra.ae/software/1089116/BookrHub — Simple booking page builder, 16 languages and no Arabic; only email reminders.
+20. Numa — https://www.numa.com/blog/restaurants-digital-receptionist — Answers missed restaurant calls, offers the caller a text or voicemail with a transcript, and handles "I've arrived" pickup texts. AI disclosure not mentioned.
+21. Vapi rescheduling agent template — https://vapi.ai/custom-agents/appointment-rescheduling-agent — Template script: confirm the current slot first, then offer options, then more slots with empathy if none fit. No handoff or cancellation step.
+22. Edesy Arabic scheduler — https://edesy.in/ai-appointment-scheduler/languages/arabic — Claims Arabic dialect support but names no dialect. The FAQ on switching between Arabic and English has no answer, and the demos are in Indian languages.
+23. Vida AI receptionist — https://vida.io/land/ai-receptionist — Calls, SMS and email reminders, payment nudges, and CRM updates. Transfers, languages and AI disclosure not stated.
+24. Sameday (YC launch) — https://www.ycombinator.com/launches/HAQ-sameday-always-be-available — Home-services AI sales agent that calls leads back repeatedly until they book and "overcomes objections". The opposite of PHONIEX's manners.
+25. Superhuman Go — https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant — Proactive assistant across mail, docs and Fathom notes; "the user always decides". Mail Home will track promises in both directions.
+26. Morgen on Akiflow vs Motion — https://morgen.so/blog-posts/akiflow-vs-motion — From a competitor (it says it is biased). Users dislike Motion moving their plans unexpectedly and packing days with no breaks; Akiflow has duplicate tasks and slow support.
+
+### Unique ideas worth keeping
+
+1. **Promises both ways: what you owe, and what you're owed (اللي عليك واللي لك).** ⭐ Best idea of the day, source re-checked.
+   - From: https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant. Re-checked 2026-12-11: the page says Mail Home *will* track what the user promised others and what others promised the user, and show the three things that need attention most. It is the start screen of Superhuman Mail. The page doesn't say whether anything is sent automatically.
+   - Why unique: the log's minutes ideas (Fellow open items, "your part of the minutes") only track the user's own tasks. Nothing tracks what other people promised the user: the clinic that will "call you back", the contractor who will "send the quote Sunday", the cousin who will "book the hall".
+   - PHONIEX version: from minutes, notes and bookings, the assistant keeps two short lists: "عليك" (your promises) and "لك" (promised to you, with who and by when). When a "لك" item passes its date, the user is asked once, within the 3-alert limit, whether to send a polite nudge ("نذكّرهم بلطف؟"). It never chases on its own, the opposite of Sameday's repeat calls.
+2. **What I know about you (شو أعرف عنك).**
+   - From: https://www.thenationalnews.com/future/technology/2026/12/08/abu-dhabi-unveils-tamm-50-with-goviq-ai-assistant-that-can-anticipate-what-users-want/. Re-checked 2026-12-11: memory is opt-in and covers family, vehicles and preferences. The Tamm Intelligence page shows what GovIQ knows, what it can do and what it has done. The page doesn't say whether users can edit or delete remembered details.
+   - Why unique: no booking tool in the log shows the user its own memory and actions in one place. It fits PHONIEX's honesty promise.
+   - PHONIEX version: one page with three parts in Emirati Arabic: أعرف (saved family names, usual times, preferences), أقدر (what it may do without asking, e.g. book under AED X, and what always needs a yes), سوّيت (last 30 days of actions). Each line has a delete button; memory stays off until switched on.
+
+### Gaps seen in others
+
+- Planners that move your plans by themselves lose trust (Motion). PHONIEX can promise never to move a booking without asking first.
+- Pushy AI sales callers (Sameday) and silent receptionists (Numa, Vida: no AI disclosure stated) leave room for an assistant that is polite, honest and lets things go.
+- Arabic AI schedulers claim "dialect support" without naming any dialect (Edesy); Emirati-specific remains unclaimed.
+- Emirati heritage activities still have no simple sign-up: Turath schedule only in a PDF, the Ladies Club hike and Meylas by phone, Qasr Al Sarab experiences with no booking steps, festival crafts with nothing to book.
+- Wrong heritage facts on tour marketplaces (Lokalee) show why PHONIEX should only state place facts from official sources.
+- Formal hall policies (Sharjah Libraries) leave out cancellation rules. A ready-check could flag "the page doesn't say how to cancel" before the user pays.
