@@ -20,6 +20,8 @@ Mohammad asked for a second look across all 170 sites. These are the ideas that 
 6. **Ready-check before any registration (قبل لا نبدأ).** Confirmed: Ajman Museum's hall booking lists approval before documents, documents only for government bodies, AED 4,000 fee plus a AED 3,000 guarantee cheque. (Log 2026-12-03)
 7. **One evening message for tomorrow (باچر عندك).** Source is weak: Sunsama only shows a morning planning ritual, so this is mainly PHONIEX's own idea. Kept because it fits the 3-alert limit so well. (Log 2026-12-03)
 
+**Already done (Mohammad, 2026-12-11): a reminder in a family member's own recorded voice (تذكير بصوت عيالك). Do not suggest it again.**
+
 Not kept on the shortlist: the 2026-12-05 ideas (Mohammad did not like them) and the "always a person" idea (removed at his request).
 
 **Liked by Mohammad (2026-12-10), not yet built.** Do not suggest these again in later runs.
@@ -805,7 +807,7 @@ Gulf booking and invitations:
 24. Bedayat, Saudi (App Store) — https://apps.apple.com/ae/app/bedayat/id6451140940 — One nursery's parent app: paperless registration, daily updates, messages to the teacher. Privacy label lists tracking.
 
 Reminder calls, AI and notes:
-25. Zangy — https://zangy.io/use-cases/elderly-care — Reminder phone calls to elders in a family member's own recorded voice. Details under today's best idea.
+25. Zangy — https://zangy.io/use-cases/elderly-care — Reminder phone calls to elders in a family member's own recorded voice (a family voice reminder is already done for PHONIEX, so it is not logged as an idea).
 26. CareCalls — https://carecalls.io/us/ — Check-in and medicine calls to any phone; up to three people alerted if unanswered. The elder's consent is not mentioned.
 27. Diana — https://www.getdiana.com/reminders — Calls a parent, takes a spoken answer, sends the family one calm summary. Doesn't say whether it tells the parent it is an AI.
 28. Mnesya — https://www.mnesya.app/ — Elder needs no account; one full-screen question with three answers: done, later, I can't. Caregiver is alerted after three unanswered tries. French and English.
@@ -817,19 +819,15 @@ Reminder calls, AI and notes:
 
 ### Unique ideas worth keeping
 
-1. **A reminder in the voice of someone they love (تذكير بصوت عيالك).** ⭐ Best idea of the day, source re-checked.
-   - From: https://zangy.io/use-cases/elderly-care. Re-checked 2026-12-10: the caregiver records a message in their own voice (20–30 seconds suggested) or uploads an MP3, and the parent gets it as a normal phone call, including on a landline. A missed call only shows in the caregiver's dashboard; the page doesn't say whether Zangy calls again, whether the parent agrees first, or how the call introduces itself.
-   - Why unique: the trusted family helper manages an elder's bookings, but the reminder still comes from a machine. None of the tools in the log offers this in Arabic, and many elders answer a voice more readily than a text (our view, not from the page).
-   - PHONIEX version: the son or daughter records "يمّه، باچر موعدج الساعة ١٠، بمرّ عليج ٩ ونص". مساعد العنقاء says first that it is the assistant passing on a recording, then plays it. Only a real recording, never a copied voice. The parent agrees once beforehand, and it counts as one of the 3 alerts. They can answer "تم", "بعدين" or "ما أقدر" (three answers seen at https://www.mnesya.app/); "ما أقدر" goes to the family member, so nobody nags.
-2. **Each side of the family invites its own share (كل بيت ومعازيمه).**
-   - From: https://mwm.ai/apps/motanasb/6761024760 (a family helper gets part of the guest list with a clear quota, and the host still sees the whole list; the page doesn't say exactly who sets the quota).
-   - Why unique: the log has group timing and a shared home visit, but nothing for splitting invitations, which in Gulf families are done by several relatives.
-   - PHONIEX version: the host gives each relative a number ("أم سالم ٤٠، خالتي مريم ٣٠"). Each invites their own people; the host sees one total and who is left. Phone numbers stay with whoever added them, and guests aren't chased by two relatives.
-3. **When can I next? (متى أقدر مرة ثانية؟)**
+1. **Each side of the family invites its own share (كل بيت ومعازيمه).** ⭐ Best idea of the day, source re-checked.
+   - From: https://mwm.ai/apps/motanasb/6761024760. Re-checked 2026-12-11: the host can hand parts of the guest list to family helpers, each with a clear quota, and still sees the full list (name, phone number and reply status, filtered by reply). Guests get the invitation by SMS or WhatsApp, open a link and reply without installing anything, then receive an entry code. The page doesn't say how the quota is set or enforced.
+   - Why unique: the log has group timing and a shared home visit, but nothing for splitting invitations, which in Gulf families are sent by several relatives.
+   - PHONIEX version: the host gives each relative a number ("أم سالم ٤٠، خالتي مريم ٣٠"). Each invites their own people from a link; the host sees one total, who has replied and how much of each share is left. Unlike Motanasb, guests' phone numbers stay with the relative who added them (PHONIEX's own choice), and nobody is invited twice.
+2. **When can I next? (متى أقدر مرة ثانية؟)**
    - From: https://dubaihealth.ae/blood-donation-process (whole blood every 56 days, platelets every 2 weeks, double red cells every 16 weeks; no reminder mentioned).
    - Why unique: the renewal radar warns before something runs out. This is the opposite: the first day something is allowed again.
    - PHONIEX version: if the user asks, the assistant works out the earliest date from the provider's published rule, shows the rule with its "last checked" date, and sends one message when the day comes, with a booking offer. It never judges whether the person is fit to donate; the centre does.
-4. **Follow the meeting in your own language (كلٍ يقرا بلغته).**
+3. **Follow the meeting in your own language (كلٍ يقرا بلغته).**
    - From: https://www.wordly.ai/city-council-translation (scan a QR code, choose a language, no download or login, glossary for names; the page names no Arabic and says nothing about consent).
    - Why unique: the log's minutes ideas are all in one language, while UAE meetings often mix Emiratis and residents.
    - PHONIEX version: in المجلس, after everyone agrees, a QR code opens the live text in each person's language, with Emirati Arabic as the original. Words such as فوالة or ميلس stay as they are with a short explanation. The final minutes come in the language each person chose.
