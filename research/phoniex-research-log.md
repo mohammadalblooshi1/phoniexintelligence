@@ -898,3 +898,73 @@ Gulf and global booking, AI and planning:
 - Emirati heritage activities still have no simple sign-up: Turath schedule only in a PDF, the Ladies Club hike and Meylas by phone, Qasr Al Sarab experiences with no booking steps, festival crafts with nothing to book.
 - Wrong heritage facts on tour marketplaces (Lokalee) show why PHONIEX should only state place facts from official sources.
 - Formal hall policies (Sharjah Libraries) leave out cancellation rules. A ready-check could flag "the page doesn't say how to cancel" before the user pays.
+
+## 2026-12-12 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were not visible. Many entries are App Store, news or listing pages rather than the brand's own site, and vendor pages are the vendors' own claims. Not counted: Irthi, Saudi Sehhaty/Mawid, Vimcal, Fyxer AI, Gahwatna, Daan, the ServiceMarket henna page and the Airbnb UAQ tour (already in the log); hhc.gov.ae, warehouse421.ae, ductac.org, Bayt Al Wakeel and Seven Sands' own sites (did not load); zcal and Blockit on G2 (no reviews).
+
+### Sites checked today (30)
+
+UAE sites (look, feel, tone):
+1. Seven Sands (Eat App listing) — https://eatapp.co/seven-sands-seven-sands-restaurant — Emirati restaurant listing with an Arabic link and a book button. The listing's details (beach view at a Trade Centre address) look unreliable.
+2. 421 Arts Campus (Abu Dhabi Culture) — https://abudhabiculture.ae/en/cultural-sites/culture-centers/421-arts-campus — Formerly Warehouse421. Hours, phone and email only; mentions workshops for children and educators but has no way to sign up.
+3. Sougha (Visit Abu Dhabi) — https://visitabudhabi.ae/en/plan-your-trip/what-to-buy-and-souvenirs/sougha — Clean white page with a large photo. Explains the name (a traveller's gift) and the Khalifa Fund's support for women weavers. Nothing to book.
+4. Healthpoint Abu Dhabi — https://healthpoint.ae/en/book-appointment — English only. The form starts with who the visit is for. International patients get a personal ambassador who calls back and stays with them until they go home.
+5. Thumbay University Hospital, Ajman — https://thumbayuniversityhospital.com/request-an-appointment/ — English form: details, then one of 29 departments, then doctor, then date. WhatsApp and a 24/7 line, but two different phone numbers are listed.
+6. Emirati Coffee Co — https://emiraticoffee.com/pages/our-story — Story built on the founder's grandfather trading coffee across the Gulf in the 1930s. Some sentences are garbled. No gifting, subscription or majlis service.
+7. ADEK nursery registration — https://adek.gov.ae/Education-System/Nurseries/Registration-Requirements — Formal portal with an Arabic link, text-size and contrast controls and live chat. Registration is done at the nursery itself.
+8. ADEK school place from birth (Zawya, 2019) — https://www.zawya.com/en/press-release/adek-partners-with-adsssa-to-launch-new-service-aimed-at-enlisting-children-for-public-school-upon-birth-fxojaygj — After birth registration, TAMM suggests a school, and a place is reserved automatically at enrolment age (see idea 1).
+9. Al Jazeera Al Hamra Heritage Village — https://www.ajah.ae/visit-us — The village's own site (the log only had it through Visit RAK). EN/AR switch, closed Mondays, volunteer-guided tours of 1–2 hours, booking on a separate page.
+10. Majlis of Mohammed bin Hamad Al Sharqi, Fujairah — https://majlismhms.fujairah.ae/en/sessions/entrepreneurship-and-the-future-of-startups-session — Formal, bilingual majlis sessions page. No registration steps and no minutes or summary after sessions.
+11. Ajman Chamber Business Women Council — https://ajmanchamber.ae/en/services/ajman-business-women-council-services — Service cards list documents, fee and languages for the Bidayat home-business licence. E-services were under maintenance, so people must go in person.
+
+Gulf and global booking and AI:
+12. Bahrain Sehati evening slots (IGA) — https://www.iga.gov.bh/en/article/evening-appointment-booking-service-available-through-sehati-app — Sign in, patient data, check of the chosen-doctor registration, health centre picked for you, then time.
+13. Sehati (App Store) — https://apps.apple.com/us/app/sehati/id1271662173 — Book, move or cancel, prescriptions and lab status. Complaint: you can't book your usual centre when it's closed on weekends or holidays.
+14. Mawaeed Bahrain (App Store) — https://apps.apple.com/us/app/-/id6471046222 — Government centre bookings that list the documents needed, branch hours and location, and add to your calendar.
+15. Blockit (TechCrunch) — https://techcrunch.com/?p=3085412 — CC the agent or message it in Slack. You mark which meetings are fixed and which can move; two people's agents agree a time with each other.
+16. Dola (Fast Company) — https://www.fastcompany.com/91072265/ai-calendar-assistant-dola — Calendar assistant inside WhatsApp, Telegram, Line or iMessage. Remembers earlier messages and can attach AI-found info to an event.
+17. HUMAIN Chat (App Store SA) — https://apps.apple.com/sa/app/humain-chat/id6747641024 — Saudi chat on ALLaM. Arabic/English in one chat and voice input across Arabic dialects. Users say it feels dated.
+18. MoeGo — https://www.moego.pet/scheduling — Pet-grooming booking that limits slots by pet size, breed and service. Staff see unfinished bookings and can complete them in one click.
+19. QuranSheikh trial class — https://www.quransheikh.com/free-trial-class/ — Name, email, WhatsApp and an optional request for a female teacher. Staff promise a WhatsApp message within an hour to agree the time.
+20. Schedulicity (App Store) — https://apps.apple.com/us/app/schedulicity/id407295597 — Complaints: no warning when booking with an expired package, no calendar link in emails, and a flood of separate emails for many bookings.
+21. Picktime — https://www.picktime.com/features — Waitlist that fills a freed spot automatically, room booking with a free/busy screen at the door, and an AI phone receptionist. No Arabic.
+22. Meddy (App Store) — https://apps.apple.com/us/app/meddy/id1212102251 — Qatar/UAE doctor reviews, with filters by gender, clinic and country of training. Reminders and booking steps not shown.
+
+Family organisers and personal AI:
+23. Ohai (App Store) — https://apps.apple.com/us/app/id6477802468 — Turns emails, scans and voice notes into events. Texts the family member a task is assigned to. Users say they only see about a week ahead.
+24. Maple (App Store) — https://apps.apple.com/us/app/maple-family-organizer/id1551070188 — AI meal plans, school-email summaries and emails turned into tasks. Reminders not described.
+25. Martin (App Store) — https://apps.apple.com/us/app/martin/id6453473083 — Assistant by SMS, WhatsApp, phone or email; contacts you first. Reviews say features are half built and calling and texting were broken for months.
+26. TimeTree (App Store) — https://apps.apple.com/app/952578473 — Shared calendars with a chat inside each event and undated memos. Complaints: slow syncing; one user wants pets as members for vet visits.
+27. Hearth Display — https://www.hearthdisplay.com/pages/features — Photos become suggested events that go on the calendar only after approval. Children have their own profile without needing their own calendar.
+28. Saner.ai — https://saner.ai/?utm_id=zavreno — Dump, sort, plan, check in. "Replan" reshuffles the rest of the day but keeps fixed appointments in place.
+29. Cozi (Trustpilot CA) — https://ca.trustpilot.com/review/cozi.com — Anger at a sudden paywall: free users see only 30 days ahead, with about a week's notice to move their data.
+30. FamilyWall (App Store) — https://apps.apple.com/us/app/id496889629 — Shared calendar, lists with assignees, and arrival/leaving alerts. Users ask for clash alerts across groups and say too many alerts hide the important ones.
+
+### Unique ideas worth keeping
+
+1. **A registration that waits, then wakes at the right time (تسجيل ينتظر وقته).** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.zawya.com/en/press-release/adek-partners-with-adsssa-to-launch-new-service-aimed-at-enlisting-children-for-public-school-upon-birth-fxojaygj. Re-checked 2026-12-12: the parent registers the birth with the Department of Health, and the school service is then available through TAMM. TAMM recommends a public school from the family's registered home area. ADEK's eSIS gives the child a student number and notifies the parents of the registration and school name. At enrolment age, eSIS reserves a place automatically and sends a confirmation. If the family moves within four years, TAMM picks up the new area and sends a new school suggestion. The page doesn't say how a parent declines, or how many messages are sent. It is a 2019 press release with no exact date.
+   - Why unique: everything in the log books something for now or soon. This is a registration made years early that stays silent and acts on its own date, and is re-checked only when the person's details change.
+   - PHONIEX version: the user can "park" a registration for later (a nursery place, a Quran class when the child turns 5, the Bidayat licence renewal). مساعد العنقاء stays silent until the window opens, then sends one message with the ready-check: «حان وقت تسجيل يوما، نكمّل؟». It never books by itself. If the user changes something it depends on (moves area, changes the child's details), it asks once whether the plan still fits.
+2. **Hand a task to another adult by message (أرسلها لخالد).**
+   - From: https://apps.apple.com/us/app/id6477802468. The page says a task can be assigned to a family member, and O texts that person and sends the reminders to them, not to the account holder. The page doesn't say whether the person needs an account, or whether the sender hears back when it's done.
+   - Why unique: the log's family ideas cover a helper acting for a parent (with approval) and reminders for an elder (Mnesya). Nothing lets the user pass a task to another adult who doesn't use PHONIEX.
+   - PHONIEX version: "خلي خالد يجيب يوما من المجلس الساعة ٩". The assistant sends Khalid one WhatsApp that opens by saying it is an AI writing on the user's behalf, and one reminder. Khalid can reply "تم" or "ما أقدر". The user is told once either way. Khalid's number is never used for anything else.
+3. **Clash check across family and work, inside the evening message (تعارض في بالك).**
+   - From: https://apps.apple.com/us/app/id496889629 (users asking for double-booking alerts across different groups, and saying too many alerts bury the important ones).
+   - Why unique: tools in the log hide clashing slots on one calendar (Google). Here the clash is between two parts of life, e.g. a cousin's wedding and a work booking. Fitting it into the existing evening message adds no extra alert.
+   - PHONIEX version: the evening «باچر عندك» message adds one line when two plans overlap, with a choice of which one to move. Nothing moves without a yes.
+4. **"I'm late, sort the rest of my day" (تأخرت، رتب لي باقي اليوم).**
+   - From: https://saner.ai/?utm_id=zavreno. Asking it to replan reshuffles the day: fixed appointments stay, tasks with deadlines come first, and lower-priority tasks go to tomorrow.
+   - Why unique: the log only records complaints about planners moving things alone (Motion). This is replanning the user asks for, with appointments made with other people staying where they are.
+   - PHONIEX version: one suggested new order for the rest of the day. Bookings with other people are never touched. Personal tasks move only after the user says yes, and the user can ask it to tell someone politely that they're running late.
+
+### Gaps seen in others
+
+- Booking pages rarely say what happens after "submit": no confirmation, callback time or reminder (Healthpoint, Thumbay, Seven Sands, Al Jazeera Al Hamra). PHONIEX should always read back what was saved, when, and who was told. The Ohai and Skylight complaints show the same need.
+- UAE hospital forms are still English only (Healthpoint, Thumbay), and Gulf government apps list no Arabic in their store languages (Sehati, Mawaeed).
+- Heritage and culture places describe workshops and majlis sessions with no way to register interest and no summary afterwards (421, Sougha, Fujairah majlis). PHONIEX could take "let me know when the next one opens" and keep minutes for community sessions.
+- Booking your usual place when it's closed is broken (Sehati). PHONIEX could offer "the next day your centre is open".
+- Expired packages, surprise paywalls and half-built features (Schedulicity, Cozi, Martin) break trust. PHONIEX could warn before confirming, give notice before any change and say plainly what it can't do yet.
+- When e-services are down, people are sent to the office with nothing saved (Ajman Chamber). PHONIEX could keep the request ready and send one message when the service is back.
