@@ -968,3 +968,64 @@ Family organisers and personal AI:
 - Booking your usual place when it's closed is broken (Sehati). PHONIEX could offer "the next day your centre is open".
 - Expired packages, surprise paywalls and half-built features (Schedulicity, Cozi, Martin) break trust. PHONIEX could warn before confirming, give notice before any change and say plainly what it can't do yet.
 - When e-services are down, people are sent to the office with nothing saved (Ajman Chamber). PHONIEX could keep the request ready and send one message when the service is back.
+
+## 2026-12-13 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Several entries are listing, news, store or review pages rather than the brand's own site, and vendor pages are the vendors' own claims. Not counted: a WAM article on Al Dhafra's Razeen Mazayna (page held no article text), a Fever page that turned out to be Wild Wadi rather than Dubai Frame, Bait Elowal's own site (could not be fetched), and Mezlai (not listed on Emirates Palace's dining page).
+
+### Sites checked today (27)
+
+UAE sites (look, feel, tone):
+1. NMC Healthcare booking — https://nmc.ae/ar/book-an-appointment — Blue theme, EN/AR switch (the Arabic form has extra fields). Emirate, then hospital, specialty, doctor, gender. Says plainly that the form is only a request until the helpdesk calls (see idea 1).
+2. NMC MyHealth (App Store) — https://apps.apple.com/app/id6470435790 — Arabic and English, family bookings and reminders. Complaints: duplicate patient records, a dependent shown as the main account holder, no history after years as a patient.
+3. Ras Al Khor Wildlife Sanctuary (Dubai Municipality) — https://www.dm.gov.ae/ras-al-khor/book-a-visit/ — Rules differ by visitor type: families walk in and register; schools and tour firms pre-book on the portal; media and researchers need a permit. Arabic link says no translation yet.
+4. Emirates Palace Mandarin Oriental, dining — https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace/dine — 12 venues, none presented as Emirati. Booking only through one email, phone or live chat, with no Arabic.
+5. Anantara Al Sahel, Sir Bani Yas Island — https://www.anantara.com/en/al-sahel-sir-bani-yas/leisure?category=activities — Wildlife drives, nature walks, culture tour, stables. Every activity ends in an email "Enquire" link; seasonal timings only in a PDF.
+6. Bait Elowal, Sharjah (The National) — https://www.thenationalnews.com/lifestyle/food/2025/02/13/sharjah-restaurant-bait-elowal-review — A restored century-old coral-stone house; name refers to a traveller who comes home wiser; menu sections named as stages of a journey; majlis seating for group tea; crafts boutique and bookshop.
+7. Liwa Festival 2026 (Gulf News) — https://gulfnews.com/uae/liwa-festival-2026-launches-packed-winter-programme-from-dune-races-to-concerts-and-camping-1.500376627 — Free entry, but camping and races register in one app, souk vendors in another, volunteers on a third site.
+8. Al Dhafra Festival (Abu Dhabi Media Office) — https://www.mediaoffice.abudhabi/en/topic/al-dhafra-festival/ — Heritage camel festival held in stages across locations. No registration route, deadlines or alerts on the page.
+9. Arabia's Wildlife Centre, Sharjah Desert Park (Gulf News, 2023) — https://gulfnews.com/living-in-uae/ask-us/learn-about-wildlife-in-the-region-visit-arabias-wildlife-centre-where-children-enter-for-free-1.1689258281631 — Under-12s free, one ticket for the whole park, closed Tuesdays, and Friday opens only at 2pm.
+10. Tips and Toes, Dubai Mall (Fresha) — https://www.fresha.com/lvp/tips-and-toes-dubai-mall-dby-8JlP2L — Known UAE salon chain, but this listing is "call to book" only, with no cancellation policy shown.
+11. Salons in Fujairah (Bayut) — https://bayut.com/mybayut/salon-in-fujairah — Eight salons, all booked by phone. Several have different Friday hours (later opening), and some close on Sunday.
+12. Thumbay Clinic, Thumbay Medicity Ajman — https://www.thumbayclinic.com/thumbay-clinic-thumbay-medicity-ajman — Booking link, WhatsApp and three different phone numbers on one page; closed Sundays; promotional English tone.
+13. Doctify, Umm Al Quwain GPs — https://www.doctify.com/en-ae/find/general-practice/emirate-of-umm-al-quwain/practices — Verified-review stars and insurance filter, but most results are outside UAQ and there is no Arabic page.
+14. PartyPlatform (App Store) — https://apps.apple.com/app/partyplatform/id6503699255 — Dubai party/venue marketplace: an event brief (when, where, guests, budget, theme) then quotes. English only, no reviews yet.
+15. Osta Services (Product Hunt) — https://www.producthunt.com/p/osta-services-2/osta-services — UAE AC and home maintenance with a bilingual name. Users asked for a live slot calendar and a technician ETA; neither exists yet.
+
+Gulf and global booking and AI:
+16. Mawidi (G2) — https://www.g2.com/products/mawidi/reviews — Doha-based AI receptionist for GCC clinics, salons and restaurants on WhatsApp and voice, with staff handoff and deposit links. No reviews yet.
+17. SleekFlow UAE restaurant guide — https://sleekflow.io/blog/uae-restaurant-automation.md — Vendor guide: capture occasion and allergies and flag them to the floor team before arrival; "running late / adding people" updates the booking; complaints go to a manager.
+18. iQanAI (Zawya) — https://www.zawya.com/en/press-release/companies-news/iqanai-targets-gulf-smes-with-ai-sales-agent-platform-ahead-of-september-launch-fmwqy2hk — GCC AI sales agent across eight channels that books meetings "without human intervention". No handoff mentioned.
+19. Go4whatsup clinic agent (Saudi) — https://www.go4whatsup.com/saudi-arabia/ai-appointment-agent-for-clinics/ — WhatsApp plus phone; Saudi-dialect example; no medical advice; urgent questions go to staff with the chat. Number of reminders not stated.
+20. Labayh (App Store) — https://apps.apple.com/app/id1244654624 — Saudi therapy booking. Complaint: the therapist was swapped for another one a minute before the session; a refund took three weeks.
+21. Shezlong (App Store AE) — https://apps.apple.com/ae/app/shezlong/id1530680411 — Arabic/English therapy booking with preferred times and time-zone change alerts. Complaints: no calendar reminders, an expired bundle lost a session.
+22. Soniox (Arabic meeting notes) — https://soniox.com/soniox-app/for/startup-founders-board-meeting-notes-in-arabic — Names five Arabic dialect groups, speaker labels, decisions and action items; says audio is discarded after real-time processing. Consent not mentioned.
+23. Sembly — https://www.sembly.ai/ai-meeting-summary-tool/ — Action items list who assigned, who owns, deadline. Decisions and risks are tied to when they came up. Notes can be regenerated in another language, including Arabic.
+24. Howbout (App Store) — https://apps.apple.com/app/id1477248221 — Social calendar showing when friends are free. Complaint: changing an event's colour moved its time by 30 minutes and made the user late.
+25. Calendly Callie — https://calendly.com/help/how-to-schedule-with-callie — CC the assistant on an email; it offers up to 5 slots a day over 3 days; the invitee is told it is an AI; host must approve one-off changes.
+26. Retell AI reminder calls — https://www.retellai.com/use-cases/appointment-reminder-calls — Example: three call attempts over two days, voicemail only on the last tries, then a text; confirm, move or cancel on the call. AI disclosure not covered.
+27. Eventbrite (Capterra) — https://www.capterra.com/p/114949/Eventbrite/reviews/?page=2 — Praise for confirmations and waitlists. Complaints: fees, spam sign-ups, and availability only clear at the final step.
+
+### Unique ideas worth keeping
+
+1. **Say "request" until it really is a booking (طلب، مو موعد بعد).** ⭐ Best idea of the day, source re-checked.
+   - From: https://nmc.ae/ar/book-an-appointment. Re-checked 2026-12-13: the consent line says the form is only an appointment request, and it is scheduled only after a confirmation call from the NMC helpdesk to the patient. A section promises that call. The page doesn't say when the call comes, what happens if it never comes, or whether any reminder, SMS, email or WhatsApp follows.
+   - Why unique: the log's gaps note that sites don't say what happens after "submit". NMC is the one place that is honest that the submission is not yet an appointment, but then leaves the person waiting with no time frame. Nothing in the log separates "asked for" from "confirmed" as two named states.
+   - PHONIEX version: every booking shows one of two words: «طلب مرسل» (sent, waiting for the place) or «موعد مؤكد» (the place said yes). The assistant never says "booked" for a request. Reminders only start once it is confirmed. If no reply arrives by a time the user can see (e.g. "لو ما ردوا لين باچر الظهر أخبرك"), it sends one message offering to chase or pick another place. That message counts within the 3-alert limit.
+2. **Friday is a different day (الجمعة غير).**
+   - From: https://bayut.com/mybayut/salon-in-fujairah (several Fujairah salons open later on Friday and some close Sunday) and https://gulfnews.com/living-in-uae/ask-us/learn-about-wildlife-in-the-region-visit-arabias-wildlife-centre-where-children-enter-for-free-1.1689258281631 (closed Tuesday, Friday from 2pm only). Neither page links this to Friday prayer; that link is PHONIEX's own.
+   - Why unique: the log's time ideas cover Ramadan and Iftar. UAE places keep their own weekly pattern (late Friday opening, odd closed days), and booking tools treat every day the same.
+   - PHONIEX version: the assistant knows each saved place's Friday hours and closed day, never suggests a slot around Jumu'ah, and says "Friday they open at 2" before offering times instead of after a failed booking.
+3. **Travelling? Times shown in both places (مسافر؟).**
+   - From: https://apps.apple.com/ae/app/shezlong/id1530680411 (version note: alerts when the user's time zone changes). The page doesn't say what the alert says or does.
+   - Why unique: the log only has time-zone confusion as a complaint (Bookeo). Emirati families travel a lot in summer and still have bookings and reminders back home.
+   - PHONIEX version: when the user is abroad, each appointment shows UAE time and local time side by side, and reminders are timed by where the user is, so none arrive at 3am.
+
+### Gaps seen in others
+
+- The person you booked changes without asking you (Labayh therapist swapped a minute before). PHONIEX should ask before accepting a different doctor, stylist or teacher, never just tell the user.
+- Edits that quietly change something else (Howbout's colour change moved the time). PHONIEX should read back any change to time or place before saving it.
+- One event, three sign-up routes (Liwa Festival: two apps and a website). PHONIEX could keep one "my registrations" list across them.
+- Big UAE brands still end in "call to book" or an email enquiry (Tips and Toes listing, Emirates Palace, Anantara Sir Bani Yas, Fujairah salons). PHONIEX can turn "enquire" into a tracked request.
+- Clinic pages show several phone numbers and no Arabic (Thumbay, Doctify). PHONIEX can give one clear way in, in Arabic first.
+- Gulf AI agents and sales bots promise "no human needed" (iQanAI) or are silent on telling people they're an AI (Retell, Go4whatsup). PHONIEX's honesty and handoff are a real difference.
