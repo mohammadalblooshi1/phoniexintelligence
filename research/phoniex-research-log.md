@@ -1029,3 +1029,19 @@ Gulf and global booking and AI:
 - Big UAE brands still end in "call to book" or an email enquiry (Tips and Toes listing, Emirates Palace, Anantara Sir Bani Yas, Fujairah salons). PHONIEX can turn "enquire" into a tracked request.
 - Clinic pages show several phone numbers and no Arabic (Thumbay, Doctify). PHONIEX can give one clear way in, in Arabic first.
 - Gulf AI agents and sales bots promise "no human needed" (iQanAI) or are silent on telling people they're an AI (Retell, Go4whatsup). PHONIEX's honesty and handoff are a real difference.
+
+## Preview – week 2 (2026-12-13)
+
+A preview only, not applied to the website. File: `research/previews/week-2.html`, also published by updating the existing private artifact (now titled "PHONIEX – Week 2 preview"). Mohammad approves, rejects or marks each card for discussion inside the page; choices save to the artifact database (collection `decisions`, one document per card id, plus `decisions/_done` when he taps "I've finished reviewing"). Nothing goes on phoniexintelligence.com until then.
+
+Note: ideas 4–7 of the 2026-12-06 shortlist (your part of the minutes, trusted family helper, ready-check, evening message) were marked "already on the site", but on the live site they were only homepage text and did not work. They are rebuilt as working examples in this preview. Also found: the renewals card, read-aloud and one-question-at-a-time, the activity log (سجل العنقاء) and the owner-decides-the-fee screen from the approved week-1 preview are not working on the site either.
+
+Site check (2026-12-13, `main` built and run locally, 11 pages at 390px in Arabic and English): all 12 audit findings from 2026-12-11 confirmed. New: the not-found page is English only; the Builder shows an English "BUILDER" badge and its phone-preview button reads "رقم التيلفون"; the privacy page has no language switch and shows both languages at once; the meeting room (and "اللي فاتك") cannot open for anyone while SCRIPT_URL is empty. Missing: a customer contact route, "how it works", a section for businesses with an honest price line, and who is behind PHONIEX.
+
+Cards (id – title):
+- Agreed ideas: agreed-minutes-your-part – Your part of the minutes and open items before the next meeting; agreed-family-helper – Trusted family helper with the parent's approval; agreed-ready-check – Ready-check before any registration (قبل لا نبدأ); agreed-evening-message – One evening message for tomorrow (باچر عندك); agreed-auto-send – Automatic sending and the morning brief (needs Supabase accounts, WhatsApp Business API and an email key); agreed-renewals – Renewals inside the assistant; agreed-at-your-pace – Read aloud and one question at a time; agreed-activity-log – سجل العنقاء; agreed-fee-owner – A fee is decided by the owner.
+- New ideas: new-request-vs-confirmed – "طلب مرسل" until "موعد مؤكد" (NMC); new-what-i-know – شو أعرف عنك (TAMM 5.0); new-parked-registration – تسجيل ينتظر وقته (ADEK); new-friday-hours – الجمعة غير (Bayut Fujairah, Arabia's Wildlife Centre); new-hand-to-someone – أرسلها لخالد (Ohai).
+- Fixes: fix-booking-pages, fix-workforce-private, fix-followup-english, fix-example-numbers, fix-home-promises, fix-demo-arabic-digits, fix-privacy-page, fix-share-tags, fix-security-headers, fix-screen-reader-labels, fix-demo-tag, fix-rate-limits (note only, for later), fix-404-page (new), fix-builder-words (new).
+- Missing: missing-contact – a way for customers to reach him; missing-how-it-works – three steps; missing-for-business – Builder and follow-up agent for businesses, with a price line he chooses; missing-trust – who is behind PHONIEX.
+
+Two-week total: 410 sites logged (30 Nov – 13 Dec). Ideas kept for later: clash line in the evening message, done means quiet, one trip for several errands, travelling time zones, each side of the family invites its share, "I'm late, sort my day", what others owe you.

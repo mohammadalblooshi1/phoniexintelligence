@@ -1,0 +1,482 @@
+<title>PHONIEX – Week 2 preview</title>
+<meta name="claude:search" content="A bilingual Arabic and English review page for a website update. Each card shows a proposed idea, fix or addition with a small working example, and the reader approves, rejects or marks it for discussion, with an optional note. A running tally sits at the top and a finished-reviewing button at the bottom. Dark night-desert look with warm orange and gold, Sadu borders and wind towers.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, warm: a review sheet Mohammad signs off card by card, in an Emirati majlis at night
+   IDEA a majlis tray of proposals: each card is a small "دلة" served, he says موافق / لا / نناقشها
+   PICTURE night desert band (dunes, wind towers, ghaf, dalla) holding the live tally
+   COLOUR near-black ground, ember orange leads, gold supports, Sadu red and cream accents, green for yes
+   TYPE Reem Kufi headings + IBM Plex Sans Arabic text
+   LAYOUT phone: tally band, section chips, one column of cards; laptop: two card columns */
+:root{color-scheme:dark;--bg:#0B0806;--bg2:#120D0A;--card:#1A1411;--card2:#221A15;--line:#33281F;--ink:#F6EDE4;--mut:#C2AF9F;--dim:#9A8778;--or:#F26B1D;--or2:#FF9F43;--gold:#E2A64B;--cream:#EBD9BF;--sadu:#9B3A1F;--ok:#5FC28F;--no:#E2725B;--ds:#7FC4D8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'IBM Plex Sans Arabic',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--or2);overflow-wrap:anywhere}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--or2);outline-offset:2px}
+h1,h2,h3{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:600;line-height:1.2;margin:0}
+.g{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:auto}
+.sadu{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='18'%3E%3Crect width='48' height='18' fill='%239B3A1F'/%3E%3Crect width='48' height='3' fill='%230B0806'/%3E%3Crect y='15' width='48' height='3' fill='%230B0806'/%3E%3Cpath d='M0 15 L12 3 L24 15Z' fill='%23EBD9BF'/%3E%3Cpath d='M24 3 L36 15 L48 3Z' fill='%230B0806'/%3E%3Cpath d='M12 7 L15 9 L12 11 L9 9Z' fill='%239B3A1F'/%3E%3Cpath d='M36 7 L39 9 L36 11 L33 9Z' fill='%23E2A64B'/%3E%3C/svg%3E") repeat-x;background-size:37px 14px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(11,8,6,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:31}
+.top .in{display:flex;align-items:center;gap:8px;padding-block:8px;flex-wrap:wrap}
+.tag{background:var(--gold);color:#1A0E05;border-radius:6px;padding:0 8px;font-weight:700;font-size:13px}
+.top b{font-size:14px}
+.tl{display:flex;gap:6px;margin-inline-start:auto;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in{flex-wrap:nowrap}
+.tag,.lang,.tl span{flex:none}
+.tl{flex:1 1 auto}
+@media(max-width:640px){#tTitle{display:none}.tl span{font-size:12px;padding:2px 7px}}
+.card,.sec{scroll-margin-top:70px}
+.tl span{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:2px 10px;white-space:nowrap}
+.tl .a{color:var(--ok);border-color:#2F6B4D}.tl .d{color:var(--ds);border-color:#2A4D52}.tl .r{color:var(--no);border-color:#6B3328}
+.lang{background:var(--card);border:1px solid #5A3A28;border-radius:10px;min-height:36px;padding:0 12px;font-weight:700;color:var(--or2)}
+.hero{position:relative;background:linear-gradient(180deg,#140A06,#1F0E06 60%,#2C1307);overflow:hidden}
+.hero .in{position:relative;z-index:2;padding-block:26px 0}
+.hero h1{font-size:clamp(30px,6vw,50px);line-height:1.1}
+.hero p{color:var(--mut);margin:10px 0 0;max-width:62ch}
+.rule{display:grid;gap:6px;margin-top:14px;max-width:62ch}
+.rule div{display:flex;gap:8px;align-items:flex-start;color:var(--cream);font-size:15px}
+.rule i{flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9.5em),1fr));gap:8px;margin-top:18px;max-width:760px}
+.tally div{background:rgba(20,13,9,.9);border:1px solid #4A3326;border-radius:14px;padding:10px 12px}
+.tally b{display:block;font:700 28px/1.1 'Reem Kufi',sans-serif}
+.tally span{color:var(--mut);font-size:14px}
+.tally .a b{color:var(--ok)}.tally .d b{color:var(--ds)}.tally .r b{color:var(--no)}.tally .w b{color:var(--gold)}
+.dbnote{margin-top:10px;font-size:14px;color:var(--mut);max-width:62ch}
+.dbnote.bad{color:#FFD2C2}
+.scene{height:clamp(120px,22vw,200px);margin-top:-6px;margin-left:calc(-1*max(5vw,16px));margin-right:calc(-1*max(5vw,16px));position:relative}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.chipsnav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.chipsnav a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px;white-space:nowrap}
+.sec{padding-block:clamp(28px,5vw,56px);border-top:1px solid var(--line)}
+.sec>.in>h2{font-size:clamp(24px,4vw,34px)}
+.sec>.in>p{color:var(--mut);margin:8px 0 0;max-width:68ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:14px;margin-top:18px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;display:grid;gap:10px}
+.card.st-approve{border-color:#2F6B4D}.card.st-reject{border-color:#6B3328;opacity:.85}.card.st-discuss{border-color:#2A4D52}
+.ch{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.ch h3{font-size:20px;flex:1 1 14em}
+.kind{font-size:12px;border-radius:99px;padding:1px 9px;border:1px solid #5A3A28;color:var(--gold);white-space:nowrap}
+.cid{font:12px ui-monospace,monospace;color:var(--dim);direction:ltr}
+.what{margin:0;color:var(--mut)}
+.meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:14px;margin:0}
+.meta dt{color:var(--dim)}
+.meta dd{margin:0}
+.need{color:#FFD9A8}
+.ex{background:#120D0A;border:1px dashed #5A3A28;border-radius:16px;padding:12px}
+.exl{display:inline-block;background:#3A1E0E;color:var(--or2);border-radius:8px;padding:0 8px;font-size:13px;font-weight:600;margin-bottom:8px}
+.exl+span{display:block;color:var(--dim);font-size:13px;margin:-4px 0 8px}
+.ba{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13em),1fr));gap:8px}
+.ba>div{border-radius:14px;padding:10px 12px;font-size:14px}
+.ba .b4{background:#1E100C;border:1px solid #6B3328}
+.ba .af{background:#0F1A12;border:1px solid #2F6B4D}
+.ba h4{margin:0 0 4px;font-size:13px}
+.ba .b4 h4{color:var(--no)}.ba .af h4{color:var(--ok)}
+.ba code,.mono{font:12.5px ui-monospace,monospace;overflow-wrap:anywhere;direction:ltr;unicode-bidi:isolate}
+.dec{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:10px}
+.btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.btns button{min-height:44px;border-radius:12px;background:#16100C;border:1px solid var(--line);font-weight:600}
+.btns button[data-v=approve][aria-pressed=true]{background:var(--ok);color:#06140C;border-color:var(--ok)}
+.btns button[data-v=reject][aria-pressed=true]{background:var(--no);color:#1A0805;border-color:var(--no)}
+.btns button[data-v=discuss][aria-pressed=true]{background:var(--ds);color:#06100F;border-color:var(--ds)}
+.dec textarea{width:100%;min-height:44px;resize:vertical;background:#16100C;border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:16px}
+.saved{font-size:13px;color:var(--dim);min-height:1.2em}
+/* mini demos */
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.pill{background:#24180F;border:1px solid #4A3326;border-radius:99px;padding:5px 12px;min-height:36px;font-size:14px}
+.pill[aria-pressed=true]{border-color:var(--or);background:#3A1E0E;color:#fff}
+.go{background:var(--or);border:0;border-radius:10px;color:#fff;padding:7px 14px;font-weight:600;min-height:38px}
+.go:disabled{opacity:.4;cursor:default}
+.gh{background:none;border:1px solid #5A3A28;border-radius:10px;padding:6px 12px;min-height:38px}
+.li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;background:#1A1210;border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-top:6px;font-size:14px}
+.li .x{width:20px;height:20px;border:2px solid var(--gold);border-radius:6px;background:none;padding:0}
+.li .x[aria-pressed=true]{background:var(--gold)}
+.li.done span{text-decoration:line-through;color:var(--dim)}
+.li small{color:var(--dim);white-space:nowrap}
+.bub{background:var(--card2);border-radius:14px;padding:8px 12px;margin-top:8px;font-size:14px;max-width:94%}
+.bub.me{background:#5A2A10;color:#FFE8D6;margin-inline-start:auto}
+.ph2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12em),1fr));gap:8px}
+.phn{border:1px solid #3A2C22;border-radius:18px;padding:10px;background:var(--bg)}
+.phn>b{display:block;font-size:13px;color:var(--dim);border-bottom:1px solid var(--line);padding-bottom:6px}
+.out{margin-top:8px;font-size:14px;color:var(--cream)}
+.okc{color:var(--ok)}.bad{color:var(--no)}
+.lock{font-size:13px;color:var(--dim)}
+.big{font-size:19px}
+input[type=date],select{background:#16100C;border:1px solid var(--line);border-radius:10px;padding:6px 8px;font-size:16px}
+ul.ok{margin:14px 0 0;padding-inline-start:1.2em;display:grid;gap:6px;columns:1}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:12px;margin-top:16px}
+.sum>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.sum b.n{display:block;font:700 34px/1.1 'Reem Kufi',sans-serif;color:var(--gold)}
+.sum ul{margin:6px 0 0;padding-inline-start:1.1em;display:grid;gap:4px;font-size:15px;color:var(--mut)}
+.finish{text-align:center;background:radial-gradient(90% 120% at 50% 100%,#4A1E0A,var(--bg) 70%)}
+.finish .go{font-size:18px;padding:14px 26px;border-radius:14px;margin-top:14px}
+.foot{padding-block:18px;color:var(--dim);font-size:13px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="sadu"></div>
+<header class="top g"><div class="in">
+  <span class="tag" id="tTag"></span><b id="tTitle"></b>
+  <div class="tl" id="tl"></div>
+  <button class="lang" id="lang" type="button"></button>
+</div></header>
+
+<section class="hero g"><div class="in">
+  <h1 id="h1"></h1>
+  <p id="lead"></p>
+  <div class="rule" id="rule"></div>
+  <div class="tally" id="tally"></div>
+  <p class="dbnote" id="dbnote"></p>
+</div>
+<div class="scene" aria-hidden="true"><svg viewBox="0 0 800 200" preserveAspectRatio="xMidYMax slice">
+  <defs><radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFC56B"/><stop offset=".55" stop-color="#F26B1D" stop-opacity=".5"/><stop offset="1" stop-color="#F26B1D" stop-opacity="0"/></radialGradient>
+  <pattern id="lat" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M15 2 L28 15 L15 28 L2 15Z M7 7 H23 V23 H7Z" fill="none" stroke="#E2A64B" stroke-width="1"/></pattern></defs>
+  <rect width="800" height="150" fill="url(#lat)" opacity=".07"/>
+  <circle cx="560" cy="150" r="100" fill="url(#sun)"/><circle cx="560" cy="150" r="34" fill="#FFB347" opacity=".85"/>
+  <path d="M0 150 C120 120 240 146 340 136 C450 124 540 150 660 132 C730 124 770 132 800 128 V200 H0Z" fill="#3A1A0B"/>
+  <g fill="#1C0D06"><rect x="70" y="140" width="120" height="40"/><rect x="104" y="92" width="30" height="62"/><rect x="100" y="88" width="38" height="8"/><rect x="220" y="146" width="140" height="34"/><rect x="258" y="106" width="26" height="52"/><rect x="254" y="102" width="34" height="7"/><rect x="420" y="150" width="90" height="30"/><rect x="446" y="112" width="26" height="50"/><rect x="442" y="108" width="34" height="7"/></g>
+  <g fill="#4A220D"><rect x="110" y="98" width="4" height="20"/><rect x="118" y="98" width="4" height="20"/><rect x="126" y="98" width="4" height="20"/><rect x="263" y="112" width="4" height="16"/><rect x="270" y="112" width="4" height="16"/><rect x="451" y="118" width="4" height="16"/><rect x="458" y="118" width="4" height="16"/></g>
+  <g fill="#140904"><path d="M676 182 C678 158 672 142 662 128 L668 126 C676 136 682 150 684 164 C690 148 700 138 712 130 L716 134 C702 144 692 160 690 182Z"/><ellipse cx="640" cy="128" rx="44" ry="13"/><ellipse cx="690" cy="118" rx="56" ry="17"/><ellipse cx="736" cy="130" rx="40" ry="12"/></g>
+  <path d="M0 182 C150 160 300 196 450 176 C560 162 680 190 800 172 V200 H0Z" fill="#0E0705"/>
+  <path d="M0 182 C150 160 300 196 450 176 C560 162 680 190 800 172" fill="none" stroke="#F26B1D" stroke-width="2" opacity=".5"/>
+  <g transform="translate(200 182) scale(.6)" fill="#E2A64B"><path d="M-6 -56 Q0 -72 6 -56Z"/><circle cy="-80" r="3"/><path d="M-16 0 C-21 -18 -12 -30 -6 -34 L-5 -44 C-10 -48 -10 -54 -4 -56 L4 -56 C10 -54 10 -48 5 -44 L6 -34 C12 -30 21 -18 16 0Z"/><path d="M12 -22 C26 -26 30 -48 42 -62 L45 -59 C34 -44 31 -20 15 -12Z"/><path d="M-14 -8 C-32 -14 -30 -40 -6 -46" fill="none" stroke="#E2A64B" stroke-width="3"/></g>
+</svg></div>
+</section>
+<div class="sadu"></div>
+<nav class="g" aria-label="Sections" id="navWrap"><div class="in chipsnav" id="nav"></div></nav>
+
+<main id="main"></main>
+
+<section class="sec finish g" id="finish"><div class="in">
+  <h2 id="fH"></h2>
+  <p id="fP" style="color:var(--mut);margin:8px auto 0;max-width:60ch"></p>
+  <button class="go" id="doneBtn" type="button"></button>
+  <p class="saved" id="doneMsg" style="margin-top:10px"></p>
+</div></section>
+<div class="foot g"><div class="in" id="foot"></div></div>
+
+<script>
+{
+let en=false;
+const T=a=>Array.isArray(a)?(en?a[1]:a[0]):a;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const EX=(what)=>`<span class="exl">${T(['مثال','Example'])}</span><span>${T(what)}</span>`;
+
+/* ---------------- demo state + renderers ---------------- */
+const S={
+ min:{who:0,before:false,done:[false,true,false,false,true]},
+ fam:{step:0,comp:null,ans:null},
+ rc:{task:'id',ticks:{}},
+ eve:{mode:'eve',time:'8:30'},
+ auto:{mode:'now',brief:false},
+ ren:{type:0,date:null},
+ ease:{big:false,one:true,q:0,spoke:''},
+ log:{undone:{}},
+ fee:{d:null},
+ req:{st:'sent'},
+ mem:{on:true,tab:0,gone:{}},
+ park:{woke:false,moved:false},
+ fri:{day:4},
+ hand:{to:0,rep:null}
+};
+const D={};/* demo renderers by id */
+
+D.min=()=>{const s=S.min,P=[['خالد','Khalid'],['حصة','Hessa'],['سالم','Salem']];
+ const I=[[0,['ترسل عرض سعر القاعة للجنة','Send the hall quote to the committee'],['الأربعاء','Wed']],[0,['تأكد قائمة الضيوف ويّا حصة','Confirm the guest list with Hessa'],['الأحد','Sun']],[1,['تحجز الضيافة: قهوة وتمر','Book the coffee and dates'],['الخميس','Thu']],[2,['يكلم المصوّر','Call the photographer'],['السبت','Sat']],[1,['ترسل الدعوات','Send the invitations'],['أمس','Yesterday']]];
+ const list=I.map((x,i)=>({x,i})).filter(o=>o.x[0]===s.who&&(!s.before||!s.done[o.i]));
+ return EX(['محضر اجتماع لجنة العرس. اختر شخص، وشوف شو يوصله هو بس.','Minutes of a wedding committee. Pick a person and see only what reaches them.'])+
+ `<div class="row">${P.map((p,i)=>`<button class="pill" data-a="min.who" data-v="${i}" aria-pressed="${i===s.who}">${T(p)}</button>`).join('')}</div>
+ <div class="row" style="margin-top:6px"><button class="pill" data-a="min.before" data-v="0" aria-pressed="${!s.before}">${T(['بعد الاجتماع','After the meeting'])}</button><button class="pill" data-a="min.before" data-v="1" aria-pressed="${s.before}">${T(['قبل الاجتماع الياي','Before the next meeting'])}</button></div>
+ <div class="out"><b>${T(['نصيبك يا ','Your part, '])}${T(P[s.who])}:</b></div>
+ ${list.length?list.map(o=>`<div class="li ${s.done[o.i]?'done':''}"><button class="x" data-a="min.tick" data-v="${o.i}" aria-pressed="${s.done[o.i]}" aria-label="${T(['خلصت','Done'])}"></button><span>${T(o.x[1])}</span><small>${T(o.x[2])}</small></div>`).join(''):`<p class="out okc">${T(['ما عليك شي مفتوح. ما بيوصلك تذكير.','Nothing open. No reminder will be sent.'])}</p>`}
+ <p class="lock">${s.before?T(['هالرسالة توصله مرة وحدة قبل الاجتماع الياي، وفيها اللي باقي بس.','Sent once before the next meeting, with only what is still open.']):T(['كل واحد يشوف بنوده بس. ما يشوف بنود غيره.','Each person sees only their own items.'])}</p>`;};
+
+D.fam=()=>{const s=S.fam;let son='',dad='';
+ son=`<div class="bub me">${T(['احجز للوالد موعد العيون، الأحد 10 الصبح','Book Dad\'s eye appointment, Sunday 10 am'])}</div>`;
+ if(s.step===0)son+=`<div class="bub">${T(['بيروح أحد ويّاه؟ (أسأل مرة وحدة)','Is someone going with him? (asked once)'])}</div><div class="row" style="margin-top:6px"><button class="pill" data-a="fam.comp" data-v="1">${T(['إي، أنا','Yes, me'])}</button><button class="pill" data-a="fam.comp" data-v="0">${T(['لا','No'])}</button></div>`;
+ if(s.step>=1)son+=`<div class="bub">${T([s.comp?'زين، ضفت مكان المرافق. ':'تمام. ','Done'+(s.comp?', companion added. ':'. ')])}${T(['أرسلت للوالد يوافق من تيلفونه. ما حجزت شي للحين.','I sent it to your father to approve on his phone. Nothing is booked yet.'])}</div>`;
+ if(s.step===2)son+=`<div class="bub ${s.ans?'okc':'bad'}">${s.ans?T(['الوالد وافق. انرسل طلب الحجز.','Your father approved. The booking request is sent.']):T(['الوالد قال مب الحين. ما حجزت شي.','Your father said not now. Nothing was booked.'])}</div>`;
+ dad=s.step===0?`<p class="lock">${T(['ما وصله شي للحين.','Nothing yet.'])}</p>`:`<div class="bub">${T(['سالم ولدك يبا يحجز لك: عيادة العيون، الأحد 10 الصبح','Your son Salem wants to book for you: eye clinic, Sunday 10 am'])}${s.comp?T([' · ويّاك مرافق',' · with a companion']):''}</div>`+(s.step===1?`<div class="row" style="margin-top:6px"><button class="go" data-a="fam.ans" data-v="1">${T(['أوافق','I agree'])}</button><button class="gh" data-a="fam.ans" data-v="0">${T(['لا، مب الحين','Not now'])}</button></div>`:`<p class="out">${s.ans?T(['وافقت.','You agreed.']):T(['ما وافقت.','You declined.'])}</p>`);
+ return EX(['ولد يحجز لأبوه، والأب يوافق من تيلفونه قبل أي حجز.','A son books for his father; the father approves on his own phone first.'])+
+ `<div class="ph2"><div class="phn"><b>${T(['تيلفون سالم (الولد)','Salem\'s phone (son)'])}</b>${son}</div><div class="phn"><b>${T(['تيلفون الوالد','Father\'s phone'])}</b>${dad}</div></div><div class="row" style="margin-top:8px"><button class="gh" data-a="fam.reset">${T(['من الأول','Start again'])}</button></div>`;};
+
+const RC={
+ id:{n:['تجديد الهوية الإماراتية','Emirates ID renewal'],items:[[['الهوية الحالية','Current ID'],['مستند','Document']],[['صورة شخصية بخلفية بيضا','Photo with white background'],['مستند','Document']],[['تجديد الإقامة إذا مب مواطن','Residence renewal if not a citizen'],['موافقة','Approval']],[['الرسوم','The fee'],['رسوم','Fee']],[['مركز طباعة أو التطبيق الرسمي','Typing centre or the official app'],['طباعة','Typing']],[['البصمة إذا طلبوها','Biometrics if asked'],['بصمة','Biometrics']]],end:['جاهز. موعد البصمة أنت تحجزه من القناة الرسمية. أنا أعطيك الرابط وأذكّرك، بس ما أحجزه عنك.','Ready. You book the biometrics slot on the official channel. I give you the link and remind you, but I can\'t book it for you.']},
+ hall:{n:['حجز قاعة متحف عجمان','Ajman Museum hall booking'],items:[[['موافقة المتحف أول','Museum approval first'],['موافقة','Approval']],[['مستندات (للجهات الحكومية بس)','Documents (government bodies only)'],['مستند','Document']],[['الرسوم: 4,000 درهم','Fee: AED 4,000'],['رسوم','Fee']],[['شيك ضمان 3,000 درهم','AED 3,000 guarantee cheque'],['رسوم','Fee']]],end:['جاهز. الحين نرسل طلب الحجز.','Ready. Now we send the booking request.']},
+ car:{n:['تجديد ملكية السيارة','Car registration renewal'],items:[[['تأمين ساري','Valid insurance'],['مستند','Document']],[['المخالفات مدفوعة','Fines paid'],['رسوم','Fee']],[['فحص السيارة إذا عمرها يطلبه','Vehicle test if its age needs it'],['فحص','Test']],[['رسوم التجديد','Renewal fee'],['رسوم','Fee']]],end:['جاهز. موعد الفحص تحجزه من مركز الفحص. أنا أذكّرك وأعطيك الرابط.','Ready. You book the test at the test centre. I remind you and give you the link.']}
+};
+D.rc=()=>{const s=S.rc,t=RC[s.task],tk=s.ticks[s.task]||{};const all=t.items.every((_,i)=>tk[i]);
+ return EX(['قبل أي تسجيل: شو تحتاج أول. علّم اللي عندك، والحجز ينفتح لين تكمل.','Before any registration: what you need first. Tick what you have; booking opens when all are ready.'])+
+ `<div class="row">${Object.keys(RC).map(k=>`<button class="pill" data-a="rc.task" data-v="${k}" aria-pressed="${k===s.task}">${T(RC[k].n)}</button>`).join('')}</div>
+ <p class="out"><b>${T(['قبل لا نبدأ:','Before we start:'])}</b></p>
+ ${t.items.map((it,i)=>`<div class="li ${tk[i]?'done':''}"><button class="x" data-a="rc.tick" data-v="${i}" aria-pressed="${!!tk[i]}" aria-label="${T(['عندي','I have it'])}"></button><span>${T(it[0])}</span><small>${T(it[1])}</small></div>`).join('')}
+ <p class="out ${all?'okc':''}">${all?T(t.end):T(['باقي ','Still needed: '])+(all?'':t.items.filter((_,i)=>!tk[i]).length)}</p>
+ <p class="lock">${s.task==='hall'?T(['من صفحة بلدية عجمان (سجل البحث 3 ديسمبر).','From the Ajman Municipality page (research log, 3 Dec).']):T(['القائمة مثال. القائمة الحقيقية تنقرا من الصفحة الرسمية، ويبين تاريخ آخر فحص.','Sample list. The real one is read from the official page, with a last-checked date.'])}</p>`;};
+
+D.eve=()=>{const s=S.eve,I=[['عيادة الأسنان','Dental clinic','9:00 ص','9:00 am'],['استلام يوما من المدرسة','Pick up Yuma from school','1:30 م','1:30 pm'],['فوالة عند أم سالم','Fuala at Umm Salem\'s','4:30 م','4:30 pm']];
+ const msg=T(['باچر عندك:','Tomorrow you have:'])+'<br>'+I.map(x=>'• '+(en?x[3]+' '+x[1]:x[2]+' '+x[0])).join('<br>')+'<br>'+T(['تصبح على خير.','Good night.']);
+ return EX(['ثلاث مواعيد باچر. قارن ثلاث تنبيهات برسالة وحدة في الليل.','Three plans tomorrow. Compare three alerts with one evening message.'])+
+ `<div class="row"><button class="pill" data-a="eve.mode" data-v="sep" aria-pressed="${s.mode==='sep'}">${T(['تنبيه لكل موعد','One alert per plan'])}</button><button class="pill" data-a="eve.mode" data-v="eve" aria-pressed="${s.mode==='eve'}">${T(['رسالة وحدة في الليل','One evening message'])}</button></div>
+ ${s.mode==='eve'?`<div class="row" style="margin-top:6px">${['8:00','8:30','9:00'].map(t=>`<button class="pill" data-a="eve.time" data-v="${t}" aria-pressed="${t===s.time}">${t} ${T(['م','pm'])}</button>`).join('')}</div><div class="bub" style="margin-top:8px"><small class="lock">${T(['اليوم ','Today '])}${s.time} ${T(['م','pm'])}</small><br>${msg}</div>`:
+ I.map(x=>`<div class="bub">${T(['تذكير: ','Reminder: '])}${en?x[1]+' · '+x[3]:x[0]+' · '+x[2]}</div>`).join('')}
+ <p class="out">${s.mode==='eve'?T(['تنبيهات باچر: واحد بس. باقي لكل موعد تذكيرين من الثلاث.','Alerts for tomorrow: just one. Each plan keeps two of its three.']):T(['تنبيهات باچر: ثلاثة.','Alerts for tomorrow: three.'])}</p>`;};
+
+D.auto=()=>{const s=S.auto,P=[['تأكيد الحجز','Booking confirmed','الحين','now'],['تذكير قبل بيوم','Reminder the day before','الأربعاء 4 م','Wed 4 pm'],['تذكير قبل بساعة','Reminder 1 hour before','الخميس 3 م','Thu 3 pm'],['شكر بعد الموعد','Thank you after','الخميس 6 م','Thu 6 pm'],['متابعة بعدين','Follow-up later','الأحد 10 ص','Sun 10 am']];
+ return EX(['حجز عميلة اسمها ميثاء: قص شعر الخميس 4 العصر. شوف شو ينرسل، ومتى، ومنو يوافق.','A client named Maitha books a haircut, Thursday 4 pm. See what is sent, when, and who approves.'])+
+ `<div class="row"><button class="pill" data-a="auto.mode" data-v="now" aria-pressed="${s.mode==='now'}">${T(['الحين: تضغط إرسال بنفسك','Now: you tap send'])}</button><button class="pill" data-a="auto.mode" data-v="auto" aria-pressed="${s.mode==='auto'}">${T(['بعد الحسابات: توافق مرة وينرسل','With accounts: approve once, it sends'])}</button></div>
+ ${P.map(p=>`<div class="li"><span class="lock">${T([p[2],p[3]])}</span><span>${T([p[0],p[1]])} · WhatsApp</span><small>${s.mode==='now'?T(['ينتظرك','Waiting for you']):T(['ينرسل لحاله','Sends itself'])}</small></div>`).join('')}
+ <p class="out">${s.mode==='now'?T(['ولا رسالة تطلع بدون ضغطتك.','No message leaves without your tap.']):T(['توافق على القالب مرة وحدة. تقدر توقف أي رسالة قبل وقتها، وكل رسالة تقول إنها من مساعد ذكي.','You approve the template once. You can stop any message before it goes, and each one says it is from an AI assistant.'])}</p>
+ <div class="row" style="margin-top:6px"><button class="gh" data-a="auto.brief">${T(['شو يوصلك الساعة 7:30 الصبح؟','What reaches you at 7:30 am?'])}</button></div>
+ ${s.brief?`<div class="bub">${T(['صباح الخير. اليوم: 3 مواعيد. رسالتين تنتظر موافقتك. متابعة وحدة متأخرة (سارة). كل شي ثاني ماشي.','Good morning. Today: 3 bookings. 2 messages wait for your OK. 1 follow-up is overdue (Sara). Everything else is on track.'])}</div>`:''}
+ <p class="lock">${T(['مثال بس. ما انرسل شي.','Example only. Nothing was sent.'])}</p>`;};
+
+const RT=[['الهوية الإماراتية','Emirates ID'],['ملكية السيارة','Car registration'],['الإيجار (إيجاري)','Tenancy (Ejari)'],['جواز ولدي','My son\'s passport']];
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fmt=d=>d.toLocaleDateString(en?'en-GB':'ar-AE-u-nu-latn',{day:'numeric',month:'long',year:'numeric'});
+D.ren=()=>{const s=S.ren;if(!s.date){const d=today();d.setDate(d.getDate()+28);s.date=ymd(d);}
+ const [y,m,dd]=s.date.split('-').map(Number),ex=new Date(y,m-1,dd),left=Math.round((ex-today())/864e5);
+ const rs=[90,30,7].map(n=>{const d=new Date(ex);d.setDate(d.getDate()-n);return {n,d,past:d<today()};});
+ return EX(['اختر الوثيقة وتاريخ الانتهاء. أحسب الباقي والتذكيرات الثلاث. ما أطلب الرقم أبداً.','Pick a document and its expiry date. I work out the days left and the three reminders. I never ask for the number.'])+
+ `<div class="row"><select id="renT" aria-label="${T(['نوع الوثيقة','Document type'])}">${RT.map((r,i)=>`<option value="${i}" ${i===s.type?'selected':''}>${T(r)}</option>`).join('')}</select><input type="date" id="renD" value="${s.date}" aria-label="${T(['تاريخ الانتهاء','Expiry date'])}"></div>
+ <p class="out"><b>${T(RT[s.type])}</b>: ${left<0?T(['انتهت من ','expired ']) +(-left)+T([' يوم',' days ago']):T(['باقي ','']) +left+T([' يوم',' days left'])}</p>
+ ${rs.map(r=>`<div class="li ${r.past?'done':''}"><span class="lock">${T(['قبل ','']) +r.n+T([' يوم',' days before'])}</span><span>${fmt(r.d)}</span><small>${r.past?T(['فات','passed']):T(['بيوصلك','will reach you'])}</small></div>`).join('')}
+ <p class="out">${T(['كل تذكير يفتح «قبل لا نبدأ» لهالوثيقة.','Each reminder opens the ready-check for this document.'])}</p>
+ <p class="lock">${T(['أحفظ النوع والتاريخ بس.','Only the type and date are kept.'])}</p>`;};
+
+D.ease=()=>{const s=S.ease,Q=[['شو تبا تحجز؟','What would you like to book?','موعد عيادة','A clinic visit'],['أي يوم؟','Which day?','الأحد','Sunday'],['الصبح ولا العصر؟','Morning or afternoon?','الصبح','Morning']];
+ const body=s.one?`<p class="out"><b>${T(['سؤال ','Question '])}${s.q+1} ${T(['من','of'])} 3</b></p><div class="bub">${T([Q[s.q][0],Q[s.q][1]])}</div><div class="bub me">${T([Q[s.q][2],Q[s.q][3]])}</div><div class="row" style="margin-top:6px"><button class="go" data-a="ease.next">${s.q<2?T(['التالي','Next']):T(['من الأول','Start again'])}</button></div>`:Q.map(q=>`<div class="bub">${T([q[0],q[1]])} <b>${T([q[2],q[3]])}</b></div>`).join('');
+ return EX(['نفس الحجز، بخط أكبر وسؤال واحد كل مرة، والمساعد يقرا الرد بصوت.','The same booking, with larger text, one question at a time, and replies read aloud.'])+
+ `<div class="row"><button class="pill" data-a="ease.big" aria-pressed="${s.big}">${T(['خط أكبر','Larger text'])}</button><button class="pill" data-a="ease.one" aria-pressed="${s.one}">${T(['سؤال واحد كل مرة','One question at a time'])}</button><button class="pill" data-a="ease.say">${T(['اقرا لي','Read it to me'])}</button></div>
+ <div class="${s.big?'big':''}">${body}</div><p class="lock">${esc(s.spoke)}</p>`;};
+
+const LG=[['الأحد','Sun',['حجزت فوالة لـ 4، الاثنين 4:30 م','Booked fuala for 4, Monday 4:30 pm'],['طلبتها في الشات','You asked in chat'],1],['الأحد','Sun',['تذكير 2 من 3 للهوية','Reminder 2 of 3 for Emirates ID'],['باقي 28 يوم','28 days left'],0],['السبت','Sat',['أرسلت المحضر لـ 5، كل واحد نصيبه','Sent minutes to 5, each their own part'],['بموافقة الكل','With everyone\'s consent'],0],['الجمعة','Fri',['ضفت مرافق لموعد الوالد','Added a companion to Dad\'s visit'],['جاوبت «إي»','You answered "yes"'],1]];
+D.log=()=>{const s=S.log;return EX(['سجل الأسبوع: كل شي سويته، وليش، وتراجع لين يصير.','This week\'s log: everything I did, why, and undo where possible.'])+
+ LG.map((l,i)=>`<div class="li ${s.undone[i]?'done':''}"><small>${T([l[0],l[1]])}</small><span>${T(l[2])}<br><small>${T(l[3])}</small></span>${l[4]?(s.undone[i]?`<small class="okc">${T(['تراجعت','Undone'])}</small>`:`<button class="gh" data-a="log.undo" data-v="${i}">${T(['تراجع','Undo'])}</button>`):`<small>${T(['انرسل','Sent'])}</small>`}</div>`).join('')+
+ `<p class="lock">${T(['الرسايل اللي انرسلت ما تنسحب، وأقول هالشي بوضوح.','Sent messages can\'t be pulled back, and the log says so.'])}</p>`;};
+
+D.fee=()=>{const s=S.fee;return EX(['عميل يلغي قبل الموعد بـ 5 ساعات. المساعد ما يقرر الرسوم. صاحبة الصالون تقرر.','A client cancels 5 hours before. The assistant doesn\'t decide the fee; the salon owner does.'])+
+ `<div class="ph2"><div class="phn"><b>${T(['العميل','Client'])}</b><div class="bub me">${T(['ألغِ موعد اليوم، طرا علي شي','Cancel today\'s visit, something came up'])}</div><div class="bub">${s.d===null?T(['تم، انلغى. ممكن في رسوم لأن الإلغاء متأخر. هالشي مب أنا أقرره، حوّلته لصاحبة الصالون.','Done, cancelled. A fee may apply because it is late. I don\'t decide that; I passed it to the owner.']):s.d?T(['صاحبة الصالون أعفتك من الرسوم.','The owner waived the fee.']):T(['صاحبة الصالون قررت رسوم 50 درهم. تقدر ترد عليها مباشرة.','The owner set a AED 50 fee. You can reply to her directly.'])}</div></div>
+ <div class="phn"><b>${T(['صاحبة الصالون','Salon owner'])}</b><div class="bub">${T(['إلغاء متأخر: موعد 4 العصر. تبين رسوم؟','Late cancellation: 4 pm visit. Charge a fee?'])}</div><div class="row" style="margin-top:6px"><button class="pill" data-a="fee.d" data-v="1" aria-pressed="${s.d===true}">${T(['إعفاء','Waive'])}</button><button class="pill" data-a="fee.d" data-v="0" aria-pressed="${s.d===false}">${T(['تطبيق الرسوم','Apply fee'])}</button></div></div></div>`;};
+
+D.req=()=>{const s=S.req;const pill=s.st==='ok'?`<span class="kind" style="color:var(--ok);border-color:#2F6B4D">${T(['موعد مؤكد','Confirmed'])}</span>`:`<span class="kind">${T(['طلب مرسل','Request sent'])}</span>`;
+ return EX(['طلب عند عيادة. ما يصير «موعد» إلا لين العيادة تقول إي.','A request at a clinic. It only becomes an "appointment" when the clinic says yes.'])+
+ `<div class="li"><span class="lock">${T(['الأحد 10 ص','Sun 10 am'])}</span><span>${T(['عيادة الجلدية (مثال)','Skin clinic (sample)'])}</span>${pill}</div>
+ ${s.st==='sent'?`<p class="out">${T(['لو ما ردوا لين باچر الظهر، أخبرك مرة وحدة.','If they don\'t reply by tomorrow noon, I\'ll tell you once.'])}</p><p class="lock">${T(['التذكيرات ما تبدا إلا بعد التأكيد.','Reminders start only after confirmation.'])}</p><div class="row"><button class="go" data-a="req.st" data-v="ok">${T(['العيادة أكدت','The clinic confirmed'])}</button><button class="gh" data-a="req.st" data-v="late">${T(['فات الظهر وما ردوا','Noon passed, no reply'])}</button></div>`:''}
+ ${s.st==='ok'?`<p class="out okc">${T(['صار موعد مؤكد. التذكيرات: ليلة قبل، وساعة قبل.','Now confirmed. Reminders: night before, 1 hour before.'])}</p>`:''}
+ ${s.st==='late'?`<div class="bub">${T(['العيادة ما ردت على طلبك. أتابع معاهم، ولا ندور مكان ثاني؟','The clinic hasn\'t replied. Shall I chase them, or find another place?'])}</div><p class="lock">${T(['هالرسالة من ضمن الثلاث تنبيهات.','This message counts within the 3 alerts.'])}</p>`:''}
+ ${s.st!=='sent'?`<button class="gh" data-a="req.st" data-v="sent" style="margin-top:6px">${T(['من الأول','Start again'])}</button>`:''}`;};
+
+const MEM=[[['العيلة: الوالد، أم سالم، يوما','Family: Dad, Umm Salem, Yuma'],['الفوالة عادةً 4:30','Fuala is usually 4:30'],['تحب العيادة الصبح','Prefers morning clinic visits']],[['أحجز فوالة بدون ما أسأل إذا أقل من 200 درهم','Book fuala without asking if under AED 200'],['أي شي فيه رسوم أكبر: أسألك أول','Anything with a bigger fee: I ask first'],['ما أرسل لأحد غيرك إلا بإذنك','I never message anyone but you without your OK']],[['حجزت فوالة الاثنين','Booked fuala on Monday'],['أرسلت تذكير الهوية','Sent the ID reminder'],['ضفت مرافق لموعد الوالد','Added a companion to Dad\'s visit']]];
+D.mem=()=>{const s=S.mem,tabs=[['أعرف','I know'],['أقدر','I can'],['سوّيت','I did']];
+ return EX(['صفحة وحدة تبين شو يعرف المساعد عنك، وشو يقدر يسوي، وشو سوّا. امسح أي سطر.','One page that shows what the assistant knows, what it may do, and what it did. Delete any line.'])+
+ `<div class="row"><button class="pill" data-a="mem.on" aria-pressed="${s.on}">${s.on?T(['الذاكرة شغالة','Memory on']):T(['الذاكرة طافية','Memory off'])}</button></div>
+ ${s.on?`<div class="row" style="margin-top:6px">${tabs.map((t,i)=>`<button class="pill" data-a="mem.tab" data-v="${i}" aria-pressed="${i===s.tab}">${T(t)}</button>`).join('')}</div>`+
+ MEM[s.tab].map((m,i)=>s.gone[s.tab+'-'+i]?'':`<div class="li"><span></span><span>${T(m)}</span><button class="gh" data-a="mem.del" data-v="${s.tab}-${i}">${T(['امسح','Delete'])}</button></div>`).join(''):`<p class="out">${T(['ما أحفظ شي عنك. كل مرة نبدا من الصفر.','Nothing is kept. Every chat starts fresh.'])}</p>`}`;};
+
+D.park=()=>{const s=S.park;return EX(['تسجيل يوما في حلقة تحفيظ لين تكمل 5 سنين. المساعد ساكت لين يجي الوقت.','Yuma\'s Quran class registration, parked until she turns 5. The assistant stays silent until then.'])+
+ `<div class="li"><span class="lock">${T(['ينتظر','Parked'])}</span><span>${T(['حلقة تحفيظ ليوما','Quran class for Yuma'])}</span><small>${T(['يصحى سبتمبر 2027','Wakes Sep 2027'])}</small></div>
+ <div class="row" style="margin-top:6px"><button class="gh" data-a="park.woke">${T(['شوف شو يصير يوم يجي الوقت','See what happens when the time comes'])}</button><button class="gh" data-a="park.moved">${T(['انتقلنا لمنطقة ثانية','We moved area'])}</button></div>
+ ${s.woke?`<div class="bub">${T(['حان وقت تسجيل يوما في الحلقة. هذي قائمة «قبل لا نبدأ». نكمّل؟','Time to register Yuma for the class. Here is the ready-check. Shall we go on?'])}</div><p class="lock">${T(['رسالة وحدة. ما يسجل بروحه.','One message. It never registers on its own.'])}</p>`:''}
+ ${s.moved?`<div class="bub">${T(['شفت إنكم انتقلتوا. الحلقة اللي اخترناها بعيدة الحين. نغيرها؟','I see you moved. The class we picked is far now. Change it?'])}</div>`:''}`;};
+
+D.fri=()=>{const s=S.fri,days=[['الأحد','Sun'],['الاثنين','Mon'],['الثلاثاء','Tue'],['الأربعاء','Wed'],['الخميس','Thu'],['الجمعة','Fri'],['السبت','Sat']];
+ let slots,note='';
+ if(s.day===0){slots=[];note=T(['الصالون مسكّر يوم الأحد.','The salon is closed on Sunday.']);}
+ else if(s.day===5){slots=['2:00','3:00','4:30','6:00'];note=T(['الجمعة يفتحون الساعة 2 الظهر. ما أقترح شي وقت صلاة الجمعة.','On Friday they open at 2 pm. I never suggest a time around Jumu\'ah.']);}
+ else slots=['10:00','11:30','2:00','4:30','6:00'];
+ return EX(['صالون في الفجيرة (مثال). الجمعة يفتح متأخر، والأحد مسكّر. المساعد يقولها قبل لا تختار.','A salon in Fujairah (sample). Late opening on Friday, closed Sunday. The assistant says so before you choose.'])+
+ `<div class="row">${days.map((d,i)=>`<button class="pill" data-a="fri.day" data-v="${i}" aria-pressed="${i===s.day}">${T(d)}</button>`).join('')}</div>
+ ${note?`<p class="out">${note}</p>`:''}<div class="row" style="margin-top:6px">${slots.map(t=>`<span class="pill">${t}</span>`).join('')||''}</div>`;};
+
+const PPL=[['خالد','Khalid'],['أم سالم','Umm Salem']];
+D.hand=()=>{const s=S.hand,p=PPL[s.to];return EX(['تعطي مهمة لشخص ما يستخدم PHONIEX. يوصله واتساب واحد يقول إنه من مساعد ذكي.','Hand a task to someone who doesn\'t use PHONIEX. They get one WhatsApp that says it is from an AI assistant.'])+
+ `<div class="row">${PPL.map((x,i)=>`<button class="pill" data-a="hand.to" data-v="${i}" aria-pressed="${i===s.to}">${T(x)}</button>`).join('')}</div>
+ <div class="bub me">${T(['خلي ','Have '])}${T(p)}${T([' يجيب يوما من المجلس الساعة 9',' pick up Yuma from the majlis at 9'])}</div>
+ <div class="bub">${T(['واتساب لـ','WhatsApp to '])}${T(p)}: «${T(['السلام عليكم. أنا مساعد ذكي أكتب عن محمد. يطلب منك تجيب يوما من المجلس الساعة 9. ترد «تم» أو «ما أقدر».','Hello. I am an AI assistant writing for Mohammad. He asks you to pick up Yuma from the majlis at 9. Reply "done" or "can\'t".'])}»</div>
+ <div class="row" style="margin-top:6px"><button class="pill" data-a="hand.rep" data-v="1" aria-pressed="${s.rep===true}">${T(['رد: تم','Reply: done'])}</button><button class="pill" data-a="hand.rep" data-v="0" aria-pressed="${s.rep===false}">${T(['رد: ما أقدر','Reply: can\'t'])}</button></div>
+ ${s.rep!==null?`<p class="out ${s.rep?'okc':'bad'}">${T(['وصلك: ','You get: '])}${T(p)} ${s.rep?T(['قال تم.','said done.']):T(['ما يقدر. نسأل أحد ثاني؟','can\'t. Ask someone else?'])}</p>`:''}
+ <p class="lock">${T(['رقمه ما يُستخدم لشي ثاني أبداً.','Their number is never used for anything else.'])}</p>`;};
+
+/* ---------------- cards ---------------- */
+const P=(p)=>`<span class="mono">${p}</span>`;
+const CARDS=[
+/* a) agreed */
+{s:'a',id:'agreed-minutes-your-part',t:['نصيبك من المحضر، واللي باقي قبل الاجتماع الياي','Your part of the minutes, and open items before the next meeting'],w:['كل حاضر يوصله بنوده بس. وقبل الاجتماع الياي يوصله اللي ما خلص بس. الحين هالشي نص في الرئيسية، مب شغال.','Each attendee gets only their own tasks. Before the next meeting, only what is still open. Today this is homepage text only.'],pg:'room.html · assistant.html',src:[['https://fellow.ai/features/action-items','Fellow']],need:['يشتغل على المحضر الحالي. غرفة الاجتماعات تحتاج رابط Apps Script (شوف الإصلاح الأول).','Works on today\'s minutes. The meeting room needs your Apps Script link (see the first fix).'],d:'min'},
+{s:'a',id:'agreed-family-helper',t:['وكيل العيلة، بموافقة الوالد','Trusted family helper, with the parent\'s approval'],w:['الولد أو البنت يحجز للوالد، والوالد يوافق من تيلفونه أول. وسؤال المرافق مرة وحدة.','A son or daughter books for a parent; the parent approves on their own phone first. The companion question is asked once.'],pg:'assistant.html',src:[['https://clevelandclinicabudhabi.ae/en/my-portal','Cleveland Clinic Abu Dhabi']],need:['الموافقة من تيلفون ثاني تحتاج حسابات (Supabase). بدونها نعرضه كرابط موافقة يرسله الولد للوالد.','Approval from a second phone needs accounts (Supabase). Without them it works as an approval link the son sends.'],d:'fam'},
+{s:'a',id:'agreed-ready-check',t:['قبل لا نبدأ: شو تحتاج قبل أي تسجيل','Ready-check before any registration or booking'],w:['مستندات، موافقات، رسوم، فحص، طباعة، بصمة: نشوفها أول، وبعدين نحجز. ويحل محل «أحجز لك موعد البصمة؟» اللي ما نقدر نسويه.','Documents, approvals, fees, tests, typing, biometrics: check first, then book. It replaces "book the biometrics visit for you", which we can\'t do.'],pg:'assistant.html · home.html (تجديداتك)',src:[['https://www.ajman.ae/en/servicecatalog/services/2901','Ajman Municipality, museum hall']],need:['ولا شي.','Nothing.'],d:'rc'},
+{s:'a',id:'agreed-evening-message',t:['رسالة وحدة في الليل عن باچر (باچر عندك)','One evening message for tomorrow'],w:['بدال كذا تنبيه، رسالة وحدة الليلة اللي قبل. داخل حد الثلاث تنبيهات.','One message the night before instead of several alerts, inside the 3-alert limit.'],pg:'assistant.html · followup.html',src:[['https://www.sunsama.com/features/daily-planning-and-shutdown','Sunsama (weak source; mostly our idea)']],need:['على نفس الجهاز يشتغل الحين. توصيله وإنت مسكّر الموقع يحتاج حسابات وإشعارات.','Works on the same device now. Delivery with the site closed needs accounts and notifications.'],d:'eve'},
+{s:'a',id:'agreed-auto-send',t:['الإرسال التلقائي وملخص الصبح (المهمة الثانية)','Automatic sending and the morning brief (the second task)'],w:['واتساب وإيميل بعد الحجز، متابعة بعد الاجتماع، والملخص اليومي. الحين الوكيل يكتب بس، وإنت ترسل. هنا كيف يشتغل بعد الحسابات، وموافقتك باقية.','WhatsApp and email after booking, follow-up after meetings, the daily brief. Today the agent drafts and you send. Here is how it works once accounts exist, with your approval kept.'],pg:'followup.html',src:[],need:['يحتاج: حسابات (Supabase)، رقم WhatsApp Business API، مفتاح خدمة إيميل، ووقت ثابت للملخص. هذي مفاتيحك.','Needs: accounts (Supabase), a WhatsApp Business API number, an email-service key, and a fixed brief time. These are your keys.'],d:'auto'},
+{s:'a',id:'agreed-renewals',t:['تجديداتك داخل المساعد','Your renewals, inside the assistant'],w:['وافقت عليها في الأسبوع الأول. في الرئيسية بطاقات بس، والمساعد ما عنده بطاقة تجديد. هنا تشتغل: نوع وتاريخ، ثلاث تذكيرات، بدون رقم.','Approved in week 1. The homepage shows cards, but the assistant has no renewal card. Here it works: type and date, three reminders, no number.'],pg:'assistant.html · home.html',src:[['https://apps.apple.com/us/app/-/id6756177345','Dubai Reminder']],need:['ولا شي.','Nothing.'],d:'ren'},
+{s:'a',id:'agreed-at-your-pace',t:['على راحتك: اقرا لي، وسؤال واحد كل مرة','At your pace: read aloud, one question at a time'],w:['الرئيسية تقول «الياي قريب». هنا يشتغلون. «أعرض عليك شخص أسرع» خليناه برا لأنه قريب من فكرة «دايماً شخص» اللي شلتها.','The homepage says "coming soon". Here they work. "Offer a person sooner" is left out because it is close to the removed "always a person" idea.'],pg:'assistant.html · home.html',src:[['https://icp.gov.ae/en/services/services-for-people-of-determination-and-the-elderly/','ICP, People of Determination and seniors']],need:['القراءة بصوت تعتمد على صوت عربي في جهاز المستخدم.','Read-aloud depends on an Arabic voice on the user\'s device.'],d:'ease'},
+{s:'a',id:'agreed-activity-log',t:['سجل العنقاء: شو سويت لك','Activity log: what I did for you'],w:['كان في شاشات الأسبوع الأول اللي وافقت عليها، بس مب في الموقع.','It was in the week-1 screens you approved, but it is not on the site.'],pg:'assistant.html',src:[['https://www.unifonic.com/en/agentic/customer-care','Unifonic']],need:['ولا شي.','Nothing.'],d:'log'},
+{s:'a',id:'agreed-fee-owner',t:['غرامة؟ يقررها صاحب المكان','A fee? The owner decides'],w:['من شاشات الأسبوع الأول. المساعد يقول السياسة ويحوّلها لصاحب المكان. ما يخصم أبداً.','From the week-1 screens. The assistant states the policy and passes it on. It never charges.'],pg:'followup.html · builder.html',src:[['https://glossgenius.com/reception','GlossGenius']],need:['بطاقة المالك توصل لتيلفونه يحتاج حسابات.','Sending the owner card to their phone needs accounts.'],d:'fee'},
+/* b) new */
+{s:'b',id:'new-request-vs-confirmed',t:['«طلب مرسل» لين يصير «موعد مؤكد»','"Request sent" until it is "confirmed"'],w:['كل حجز يبين كلمة من ثنتين. المساعد ما يقول «انحجز» لطلب. والتذكيرات تبدا بعد التأكيد.','Each booking shows one of two words. The assistant never says "booked" for a request. Reminders start after confirmation.'],pg:'assistant.html · followup.html',src:[['https://nmc.ae/ar/book-an-appointment','NMC Healthcare']],miss:['NMC تقول إن النموذج طلب بس، بس ما تقول متى يتصلون. ومواقع ثانية تقول «تم» وهو مب مؤكد.','NMC admits the form is only a request but gives no time frame. Others say "done" when nothing is confirmed.'],d:'req'},
+{s:'b',id:'new-what-i-know',t:['شو أعرف عنك','What I know about you'],w:['صفحة وحدة: أعرف، أقدر، سوّيت. كل سطر تقدر تمسحه، والذاكرة طافية لين تشغلها.','One page: I know, I can, I did. Every line can be deleted; memory is off until you turn it on.'],pg:'assistant.html',src:[['https://www.thenationalnews.com/future/technology/2026/12/08/abu-dhabi-unveils-tamm-50-with-goviq-ai-assistant-that-can-anticipate-what-users-want/','TAMM 5.0 GovIQ (The National)']],miss:['TAMM يبين شو يعرف، بس ما يقول إذا تقدر تمسح. ولا أداة حجز تبين ذاكرتها.','TAMM shows what it knows but doesn\'t say you can delete it. No booking tool shows its memory.'],d:'mem'},
+{s:'b',id:'new-parked-registration',t:['تسجيل ينتظر وقته','A registration that waits for its time'],w:['تحط التسجيل الحين، والمساعد ساكت لين يفتح الباب، وبعدين رسالة وحدة. ما يسجل بروحه.','Park a registration now; the assistant stays quiet until the window opens, then sends one message. It never registers by itself.'],pg:'assistant.html',src:[['https://www.zawya.com/en/press-release/adek-partners-with-adsssa-to-launch-new-service-aimed-at-enlisting-children-for-public-school-upon-birth-fxojaygj','ADEK school place from birth (Zawya)']],miss:['ADEK يسويها للمدارس بس. كل أدوات الحجز للحين أو القريب.','ADEK does it for schools only. Every booking tool handles now or soon.'],d:'park'},
+{s:'b',id:'new-friday-hours',t:['الجمعة غير','Friday is a different day'],w:['المساعد يعرف دوام كل مكان يوم الجمعة ويوم الإغلاق، ويقولها قبل لا تختار.','The assistant knows each place\'s Friday hours and closed day, and says so before you choose.'],pg:'assistant.html · builder.html',src:[['https://bayut.com/mybayut/salon-in-fujairah','Bayut, Fujairah salons'],['https://gulfnews.com/living-in-uae/ask-us/learn-about-wildlife-in-the-region-visit-arabias-wildlife-centre-where-children-enter-for-free-1.1689258281631','Arabia\'s Wildlife Centre (Gulf News)']],miss:['أدوات الحجز تعامل كل الأيام نفس الشي. تعرف بعد ما يفشل الحجز.','Booking tools treat every day the same. You find out after a failed booking.'],d:'fri'},
+{s:'b',id:'new-hand-to-someone',t:['أرسلها لخالد','Hand a task to someone else'],w:['تعطي مهمة لشخص ما يستخدم PHONIEX. واتساب واحد يقول إنه مساعد ذكي، وتذكير واحد، ويوصلك الرد مرة.','Give a task to someone who doesn\'t use PHONIEX: one WhatsApp that says it is an AI, one reminder, and you hear back once.'],pg:'assistant.html',src:[['https://apps.apple.com/us/app/id6477802468','Ohai']],miss:['Ohai ما يقول إذا الشخص يحتاج حساب، ولا إذا يوصلك الرد.','Ohai doesn\'t say whether the person needs an account, or if you hear back.'],need:['الإرسال التلقائي يحتاج مفتاح WhatsApp. بدونه: رابط واتساب جاهز تضغطه.','Automatic sending needs a WhatsApp key. Without it: a ready WhatsApp link you tap.'],d:'hand'},
+/* c) fixes */
+{s:'c',id:'fix-booking-pages',t:['صفحات الحجز تبين رسالة إعداد للعملاء','Booking pages show a setup message to customers'],pg:'index.html · room.html · forms.html · form.html · inbox.html',b4:['<b>هالصفحة مب مربوطة للحين. الصق رابط Apps Script في SCRIPT_URL.</b><br>وغرفة الاجتماعات (واللي فاتك) ما تفتح أبداً.','<b>This page isn\'t connected yet. Paste your Apps Script link into SCRIPT_URL.</b><br>The meeting room (and "what I missed") never opens.'],af:['<b>الحجز يفتح قريب.</b> لين ذاك الوقت: «كلّم المساعد» و«تواصل ويانا على الواتساب». ورسالة الإعداد تبين لك بس، مب للعملاء.','<b>Booking opens soon.</b> Until then: "Talk to the assistant" and "Contact us on WhatsApp". The setup note shows only to you.'],need:['الإصلاح الكامل يحتاج رابط Apps Script حقك.','The full fix needs your Apps Script link.']},
+{s:'c',id:'fix-workforce-private',t:['صفحة فريق الذكاء الاصطناعي خاصة، بس مربوطة للعامة','The AI workforce page is private but linked publicly'],pg:'workforce.html · home.html · assistant.html',b4:['رابط في فوتر الرئيسية وقائمة المساعد. فيها قوانين الوكلاء، اسمك، وإعداد جهازك. وأغلبها إنجليزي.','Linked in the homepage footer and the assistant menu. It shows your agent rules, your name and your PC setup, mostly in English.'],af:['نشيل الرابطين، ونضيف <code>noindex</code>. الصفحة تبقى لك على رابطها.','Remove both links and add <code>noindex</code>. The page stays at its address for you.']},
+{s:'c',id:'fix-followup-english',t:['إنجليزي باقي في وكيل المتابعة بالعربي','Leftover English in the follow-up agent'],pg:'followup.html',b4:['<span class="mono">3 bookings. The examples show how it works.</span> · <span class="mono">Sara Khalid</span> · <span class="mono">Site visit · 60 min · Dubai Marina office</span>','<span class="mono">3 bookings. The examples show how it works.</span> · <span class="mono">Sara Khalid</span> · <span class="mono">Site visit · 60 min · Dubai Marina office</span>'],af:['«٣ حجوزات. الأمثلة توضح كيف يشتغل.» · سارة خالد · زيارة موقع · ٦٠ دقيقة · مكتب دبي مارينا. والأرقام بنفس الشكل في كل الصفحة.','"3 bookings. The examples show how it works." in Arabic, names in Arabic letters (سارة خالد), Arabic service and place, and one digit style across the page.']},
+{s:'c',id:'fix-example-numbers',t:['أرقام الأمثلة شكلها حقيقي','Example bookings use real-looking numbers'],pg:'followup.html',b4:['زر واتساب على المثال يفتح <code>wa.me/971524445566</code>. ممكن يوصل لشخص غريب.','The WhatsApp button on an example opens <code>wa.me/971524445566</code>. It could reach a stranger.'],af:['الأمثلة ما فيها رقم. زر الإرسال يقول «مثال: ما ينرسل» وما يفتح واتساب.','Examples carry no number. The send button says "Example: not sent" and never opens WhatsApp.']},
+{s:'c',id:'fix-home-promises',t:['الرئيسية توعد بأشياء مب شغالة','The homepage promises things that don\'t work yet'],pg:'home.html',b4:['«أحجز لك موعد البصمة؟» و«أحجز لك الفحص؟». ونصيبك من المحضر، ووكيل العيلة، والرسالة الليلية: نص بس.','"Book the biometrics visit for you?" and "Book the vehicle test?". Minutes-your-part, family helper and evening message are text only.'],af:['«نجهز اللي تحتاجه للبصمة؟» و«نجهز للفحص؟» يفتحون «قبل لا نبدأ». والأفكار المتفق عليها تشتغل (القسم الأول).','"Get ready for biometrics?" and "Get ready for the test?" open the ready-check. The agreed ideas work (first section).']},
+{s:'c',id:'fix-demo-arabic-digits',t:['المساعد التجريبي ما يفهم الشدة والأرقام العربية','Demo assistant misses shadda and Arabic digits'],pg:'assistant.html',b4:['«ذكّرني أتصل بالعميل باچر الساعة ١٠ الصبح» ← رد عام بالإنجليزي: <span class="mono">I can help with that…</span>','"ذكّرني أتصل بالعميل باچر الساعة ١٠ الصبح" → a generic English reply: <span class="mono">I can help with that…</span>'],af:['نشيل التشكيل ونحوّل ١٠ إلى 10 قبل الفهم ← بطاقة تذكير: باچر 10:00 الصبح، «أتصل بالعميل».','Strip diacritics and turn ١٠ into 10 first → a reminder card: tomorrow 10:00 am, "call the client".']},
+{s:'c',id:'fix-privacy-page',t:['صفحة الخصوصية قديمة','The privacy page is out of date'],pg:'privacy.html',b4:['تقول «تطبيق مساعد العنقاء على الآيفون». ما تذكر وكيل المتابعة ولا تنظيف الصوت ولا الصانع. واللغتين ظاهرين مع بعض بدون زر EN.','Mentions "the iPhone app". Doesn\'t mention the follow-up agent, voice cleanup or the Builder. Both languages show at once, with no EN switch.'],af:['«الموقع ومساعد العنقاء» بدون تطبيق. فقرة لكل من: وكيل المتابعة، تنظيف الصوت (<code>/api/voice</code>)، صانع الصفحة. وزر EN مثل باقي الصفحات.','"The website and the assistant", no app. A paragraph each for the follow-up agent, voice cleanup (<code>/api/voice</code>) and the Builder. An EN switch like every page.']},
+{s:'c',id:'fix-share-tags',t:['ما في معاينة للرابط ولا robots ولا sitemap','No link preview, robots.txt or sitemap'],pg:'home.html · كل الصفحات · public/',b4:['لين ترسل الرابط في الواتساب: بدون صورة ولا عنوان واضح. ووصف index.html إنجليزي في العربي. <code>robots.txt</code> و<code>sitemap.xml</code>: 404.','A shared link shows no image or clear title. index.html\'s description is English in Arabic mode. <code>robots.txt</code> and <code>sitemap.xml</code>: 404.'],af:['<code>og:title</code> «مساعد العنقاء: مواعيدك بلهجتك»، <code>og:description</code>، و<code>og:image</code> فيها الدلة والبراجيل. وملفين robots وsitemap.','<code>og:title</code> "PHONIEX assistant: your bookings in your dialect", <code>og:description</code>, and an <code>og:image</code> with the dalla and wind towers. Plus robots and sitemap files.']},
+{s:'c',id:'fix-security-headers',t:['ما في رؤوس أمان','No security headers'],pg:'next.config.ts',b4:['ولا واحد من: <code>X-Frame-Options</code> أو <code>frame-ancestors</code>، <code>Referrer-Policy</code>، <code>X-Content-Type-Options</code>، <code>HSTS</code>.','None of: <code>X-Frame-Options</code> or <code>frame-ancestors</code>, <code>Referrer-Policy</code>, <code>X-Content-Type-Options</code>, <code>HSTS</code>.'],af:['نضيفهم في <code>headers()</code>. الصانع يبقى يشتغل لأن الصفحة ما تنحط داخل موقع ثاني.','Add them in <code>headers()</code>. The Builder keeps working because nothing else frames the site.']},
+{s:'c',id:'fix-screen-reader-labels',t:['أسماء قارئ الشاشة بلغة غلط أو ناقصة','Screen-reader labels in the wrong language or missing'],pg:'home.html · builder.html · workforce.html',b4:['«sections» و«progress» في العربي، «خط أكبر» في الإنجليزي، زرين بدون اسم في الصانع، و11 في workforce.','"sections" and "progress" in Arabic mode, "خط أكبر" in English mode, 2 unnamed buttons in the Builder and 11 in workforce.'],af:['«الأقسام» و«خطوات الحجز» بالعربي، «Larger text» بالإنجليزي، والأزرار: «المساعد» و«صفحة جديدة».','"الأقسام" and "خطوات الحجز" in Arabic, "Larger text" in English, and the buttons named "Assistant" and "New page".']},
+{s:'c',id:'fix-demo-tag',t:['علامة «تجريبي» تبين كل مرة','The DEMO tag shows on every visit'],pg:'assistant.html',b4:['«تجريبي» فوق دايماً، حتى لين الذكاء الاصطناعي شغال.','"DEMO" always shows, even when the AI is on.'],af:['تبين بس لين الذكاء الاصطناعي طافي، مع سطر: «جواب تجريبي بسيط».','Shows only when the AI is off, with the line "simple demo answer".']},
+{s:'c',id:'fix-rate-limits',t:['حدود الطلبات في الذاكرة بس (للمستقبل)','API rate limits live in memory only (later)'],pg:'src/app/api/*',b4:['الحد يرجع صفر كل ما Vercel يشغل نسخة جديدة.','The limit resets whenever Vercel starts a new instance.'],af:['مع الحسابات: الحد ينحفظ في Supabase. الحين ملاحظة بس، ما نغير شي.','With accounts: keep the limit in Supabase. A note only for now; no change.']},
+{s:'c',id:'fix-404-page',t:['جديد: صفحة «مب موجودة» إنجليزي بس','New: the not-found page is English only'],pg:'src/app/not-found',b4:['<span class="mono">Page not found · Go to PHONIEX Intelligence</span> حتى للي يتصفح بالعربي.','<span class="mono">Page not found · Go to PHONIEX Intelligence</span> even for Arabic visitors.'],af:['«ما لقينا هالصفحة» + «ارجع للبيت» + «كلّم المساعد»، والإنجليزي تحتها.','"We couldn\'t find this page" + "Back home" + "Talk to the assistant", with English below.']},
+{s:'c',id:'fix-builder-words',t:['جديد: كلمات غلط في الصانع','New: wrong words in the Builder'],pg:'builder.html',b4:['شارة <span class="mono">BUILDER</span> بالإنجليزي، وزر معاينة الجوال مكتوب «رقم التيلفون».','A <span class="mono">BUILDER</span> badge in English, and the phone-preview button reads "phone number".'],af:['شارة «الصانع»، والزرين «كمبيوتر» و«تيلفون».','A "الصانع" badge, and the buttons "Computer" and "Phone".']},
+/* d) missing */
+{s:'d',id:'missing-contact',t:['طريقة يتواصل فيها العميل ويّاك','A way for customers to reach you'],w:['الحين ما في رقم ولا إيميل ولا واتساب. «احجز اجتماع» يودي لصفحة مب مربوطة، والخصوصية تقول «تواصل من الموقع».','Today there is no number, email or WhatsApp. "Book a meeting" leads to an unconnected page, and privacy says "contact us via the website".'],pg:'home.html · privacy.html',need:['رقم واتساب وإيميل وأوقات الرد. هذي منك.','Your WhatsApp number, email and reply hours.'],x:['<b>تواصل ويانا</b><br>واتساب: 05x xxx xxxx · الإيميل: hello@… · نرد من الأحد للخميس، 9 الصبح لين 6. ونقول لك إذا اللي يرد مساعد ذكي.','<b>Contact us</b><br>WhatsApp: 05x xxx xxxx · Email: hello@… · We reply Sun–Thu, 9 am to 6 pm, and we tell you when the reply is from the AI.'],xl:['قسم صغير في آخر الرئيسية. الرقم والإيميل نماذج.','A small block at the end of the homepage. Number and email are placeholders.']},
+{s:'d',id:'missing-how-it-works',t:['«كيف يشتغل» في ثلاث خطوات','"How it works" in three steps'],w:['الزوار ما يعرفون شو يصير بعد ما يكتبون. ثلاث خطوات قصيرة، ويبين الفرق بين «طلب» و«موعد».','Visitors can\'t tell what happens after they type. Three short steps, including the difference between a request and a confirmed booking.'],pg:'home.html',x:['<b>1. قول لي</b> بلهجتك أو صوّر الورقة.<br><b>2. أجهز</b> «قبل لا نبدأ» وأرسل الطلب.<br><b>3. أتأكد</b> من المكان، وبعدين أذكّرك 3 مرات بالكثير.','<b>1. Tell me</b> in your words or send a photo.<br><b>2. I prepare</b> the ready-check and send the request.<br><b>3. I confirm</b> with the place, then remind you at most 3 times.'],xl:['ثلاث خطوات تحت الترحيب.','Three steps under the welcome.']},
+{s:'d',id:'missing-for-business',t:['قسم للمحلات: الصانع ووكيل المتابعة، وسطر صريح عن السعر','A section for businesses, with an honest price line'],w:['الصانع ووكيل المتابعة مدفونين في الفوتر تحت «صفحات». صاحب المحل ما يعرف إنهم له. وما في أي كلمة عن السعر.','The Builder and the follow-up agent are buried in the footer. Owners don\'t know they exist, and nothing mentions price.'],pg:'home.html',need:['تختار سطر السعر: «مجاني وقت التجربة» أو غيره. ما نكتب أسعار من عندنا.','You choose the price line, e.g. "free during the preview". We won\'t invent prices.'],x:['<b>عندك محل؟</b><br>سوّ صفحة حجز بالدردشة (الصانع)، والوكيل يكتب تذكيراتك. <i>مجاني وقت التجربة.</i>','<b>Run a business?</b><br>Build a booking page by chatting (Builder); the agent drafts your reminders. <i>Free during the preview.</i>'],xl:['قسم بزرين. سطر السعر ينتظر قرارك.','A section with two buttons. The price line waits for your decision.']},
+{s:'d',id:'missing-trust',t:['منو ورا PHONIEX','Who is behind PHONIEX'],w:['ما في اسم شركة ولا مدينة ولا من يرد. سطرين صادقين يبنون ثقة. بدون شهادات عملاء مخترعة.','No company name, city or who answers. Two honest lines build trust. No invented testimonials.'],pg:'home.html · privacy.html',need:['اسم الشركة والإمارة، ورقم الرخصة إذا تبا.','Company name, emirate, and licence number if you want.'],x:['<b>PHONIEX Intelligence</b> · من الإمارات · يديرها محمد البلوشي. بياناتك ما تنباع ولا تنستخدم لإعلانات.','<b>PHONIEX Intelligence</b> · from the UAE · run by Mohammad Alblooshi. Your data is never sold or used for ads.'],xl:['سطرين فوق الفوتر.','Two lines above the footer.']}
+];
+
+const SEC=[
+ ['a',['أفكار وافقت عليها','Ideas you already agreed to'],['وافقت عليها قبل، بس في الموقع هي نص بس أو مب موجودة. كل بطاقة فيها مثال يشتغل.','You agreed to these before, but on the site they are only text or missing. Each card has a working example.']],
+ ['b',['أفكار جديدة (الأسبوع 2)','New ideas (week 2)'],['من بحث 7 لين 13 ديسمبر. بس اللي فريد، وأحسن من المنافسين، ومب موجود.','From the 7 to 13 Dec research. Only ideas that are unique, better than competitors, and not live.']],
+ ['c',['إصلاحات','Fixes'],['كل ملاحظة من مراجعة 11 ديسمبر، وجديدين لقيتهم اليوم. «قبل» هو الموقع الحين، و«بعد» هو المقترح.','Each finding from the 11 Dec audit, plus two new ones found today. "Before" is the site now; "After" is the proposal.']],
+ ['d',['الناقص (عشان يصير أقوى)','What\'s missing (to make it stronger)'],['أشياء أي موقع حجز إماراتي قوي عنده، وPHONIEX ما عنده.','Things a strong UAE booking site has and PHONIEX doesn\'t.']]
+];
+
+/* decisions */
+const DEC={};/* id -> {decision,note,at} */
+let db=null,dbState='wait',doneAt=null;
+const LBL={approve:['موافق','Approve'],reject:['لا','Reject'],discuss:['نناقشها','Discuss']};
+
+function cardHTML(c){
+ const dc=DEC[c.id]||{};
+ const kind={a:['فكرة متفق عليها','Agreed idea'],b:['فكرة جديدة','New idea'],c:['إصلاح','Fix'],d:['ناقص','Missing']}[c.s];
+ let body='';
+ if(c.w)body+=`<p class="what">${T(c.w)}</p>`;
+ body+=`<dl class="meta"><dt>${T(['الصفحة','Page'])}</dt><dd>${P(c.pg)}</dd>`;
+ if(c.src&&c.src.length)body+=`<dt>${T(['المصدر','Source'])}</dt><dd>${c.src.map(s=>`<a href="${s[0]}" target="_blank" rel="noopener">${esc(s[1])}</a>`).join(' · ')}</dd>`;
+ if(c.miss)body+=`<dt>${T(['المنافسين ناقصهم','Competitors miss'])}</dt><dd>${T(c.miss)}</dd>`;
+ body+=`<dt>${T(['يحتاج منك','Needs from you'])}</dt><dd class="need">${c.need?T(c.need):T(['ولا شي.','Nothing.'])}</dd></dl>`;
+ if(c.d)body+=`<div class="ex" id="ex-${c.d}">${D[c.d]()}</div>`;
+ if(c.b4)body+=`<div class="ex">${EX(['قبل وبعد، على نفس الصفحة.','Before and after, on the same page.'])}<div class="ba"><div class="b4"><h4>${T(['قبل (الحين)','Before (now)'])}</h4>${T(c.b4)}</div><div class="af"><h4>${T(['بعد','After'])}</h4>${T(c.af)}</div></div></div>`;
+ if(c.x)body+=`<div class="ex">${EX(c.xl)}<div class="ba"><div class="af"><h4>${T(['شكله','How it looks'])}</h4>${T(c.x)}</div></div></div>`;
+ return `<article class="card ${dc.decision?'st-'+dc.decision:''}" id="${c.id}" data-id="${c.id}">
+ <div class="ch"><h3>${T(c.t)}</h3><span class="kind">${T(kind)}</span></div><span class="cid">${c.id}</span>${body}
+ <div class="dec"><div class="btns" role="group" aria-label="${T(['قرارك','Your decision'])}">${['approve','reject','discuss'].map(v=>`<button type="button" data-dec="${v}" data-v="${v}" aria-pressed="${dc.decision===v}">${T(LBL[v])}</button>`).join('')}</div>
+ <textarea id="note-${c.id}" data-note="${c.id}" placeholder="${T(['ملاحظة (اختياري)','Note (optional)'])}" aria-label="${T(['ملاحظة','Note'])}"></textarea><div class="saved" id="sv-${c.id}"></div></div></article>`;
+}
+
+function render(){
+ document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';
+ $('#tTag').textContent=T(['معاينة','Preview']);$('#tTitle').textContent=T(['الأسبوع 2 · مب على الموقع','Week 2 · not on the website']);
+ $('#lang').textContent=en?'عربي':'EN';$('#lang').setAttribute('aria-label',en?'التحويل للعربي':'Switch to English');
+ $('#h1').textContent=T(['العنقاء · معاينة الأسبوع الثاني','PHONIEX · Week 2 preview']);
+ $('#lead').textContent=T(['هني كل شي مقترح لهالأسبوع. ولا شي منه على phoniexintelligence.com. اختر لكل بطاقة: موافق، لا، أو نناقشها.','Everything proposed this week is here. None of it is on phoniexintelligence.com. For each card choose: approve, reject or discuss.']);
+ $('#rule').innerHTML=[['كل مثال مكتوب عليه «مثال» ويقول شو يبين.','Every example is labelled "Example" and says what it shows.'],['الأسماء والتواريخ والأماكن أمثلة.','Names, dates and places are samples.'],['اللي توافق عليه بس ينزل على الموقع، وبعدها تسوي مراجعتك قسم قسم.','Only what you approve goes live. Then you do your own section-by-section review.']].map(r=>`<div><i></i><span>${T(r)}</span></div>`).join('');
+ $('#nav').innerHTML=SEC.map(s=>`<a href="#sec-${s[0]}">${T(s[1])}</a>`).join('')+`<a href="#sec-e">${T(['تم الفحص وسليم','Checked and OK'])}</a><a href="#sec-f">${T(['ملخص الأسبوعين','Two-week summary'])}</a><a href="#finish">${T(['خلصت المراجعة','Finish'])}</a>`;
+ $('#navWrap').setAttribute('aria-label',T(['الأقسام','Sections']));
+ let h=SEC.map(s=>`<section class="sec g" id="sec-${s[0]}"><div class="in"><h2>${T(s[1])}</h2><p>${T(s[2])}</p><div class="grid">${CARDS.filter(c=>c.s===s[0]).map(cardHTML).join('')}</div></div></section>`).join('');
+ h+=`<section class="sec g" id="sec-e"><div class="in"><h2>${T(['تم الفحص وسليم','Checked and OK'])}</h2><p>${T(['فحصت 11 صفحة على عرض 390، بالعربي والإنجليزي، يوم 13 ديسمبر.','I checked 11 pages at 390px wide, in Arabic and English, on 13 Dec.'])}</p><ul class="ok">${[
+ ['ما في أخطاء في الصفحات، وما في سحب جانبي على 390.','No page errors, and no sideways scroll at 390px.'],
+ ['ما في روابط داخلية مكسورة، وما في مفاتيح سرية ظاهرة.','No broken internal links and no exposed secrets.'],
+ ['npm: صفر ثغرات. والبناء ينجح.','npm: 0 vulnerabilities. The build passes.'],
+ ['كلام المستخدم ينعرض كنص، وإطار الصانع معزول.','User text is escaped, and the Builder frame is sandboxed.'],
+ ['حد الثلاث تنبيهات شغال.','The 3-alert cap is enforced.'],
+ ['الحجز بالمناسبة يمشي أربع خطوات ويوصل للمساعد.','Booking by occasion runs its four steps and hands over to the assistant.'],
+ ['تبديل اللغة يشتغل في كل الصفحات إلا الخصوصية (في الإصلاحات).','The language switch works on every page except privacy (see fixes).'],
+ ['تذكير بأرقام عادية («الساعة 10 الصبح») يطلع بطاقة صح، وفيها توقيت رمضان.','A reminder with plain digits ("10 am") gives a correct card, with Ramadan timing.']
+ ].map(x=>`<li>${T(x)}</li>`).join('')}</ul></div></section>`;
+ h+=`<section class="sec g" id="sec-f"><div class="in"><h2>${T(['ملخص الأسبوعين','Two-week summary'])}</h2><p>${T(['من 30 نوفمبر لين 13 ديسمبر، من سجل البحث.','From 30 Nov to 13 Dec, from the research log.'])}</p><div class="sum">
+ <div><b class="n">${T(['410 موقع','410 sites'])}</b><ul><li>${T(['196 في الأسبوع الأول','196 in week 1'])}</li><li>${T(['214 في الأسبوع الثاني','214 in week 2'])}</li><li>${T(['مواقع إماراتية، وأدوات حجز ومساعدات من الخليج والعالم','UAE sites, plus Gulf and global booking and assistant tools'])}</li></ul></div>
+ <div><b>${T(['الأفكار الأكثر تميز','Most unique ideas'])}</b><ul>${[['الحجز بالمناسبة: فوالة، غدا، مجلس (موجود)','Booking by occasion: fuala, lunch, majlis (live)'],['المحضر بالاستئذان والصوت ما ينحفظ (موجود)','Consent-first minutes, audio not kept (live)'],['تجديدات بالعربي بدون حفظ رقم الهوية','Renewals in Arabic with no ID number kept'],['«طلب مرسل» مقابل «موعد مؤكد»','"Request sent" versus "confirmed"'],['«قبل لا نبدأ» قبل أي تسجيل','The ready-check before any registration'],['اللي فاتك للي يوصل متأخر (موجود)','What you missed, for latecomers (live)']].map(x=>`<li>${T(x)}</li>`).join('')}</ul></div>
+ <div><b>${T(['أفكار لبعدين','Ideas for later'])}</b><ul>${[['تعارض بين العيلة والشغل داخل رسالة الليل','Family/work clash line in the evening message'],['خلّصت؟ خلاص ما بنذكرك','Done means quiet'],['مشوار واحد لكذا معاملة','One trip for several errands'],['مسافر؟ الوقت هني وهناك','Travelling? Both time zones'],['كل بيت ومعازيمه','Each side of the family invites its share'],['تأخرت، رتب لي باقي اليوم','I\'m late, sort the rest of my day'],['اللي لك عند الناس','What others owe you']].map(x=>`<li>${T(x)}</li>`).join('')}</ul></div>
+ </div></div></section>`;
+ $('#main').innerHTML=h;
+ $('#fH').textContent=T(['خلصت المراجعة؟','Finished reviewing?']);
+ $('#fP').textContent=T(['لين تخلص، اضغط الزر. ولا شي ينزل على الموقع قبلها. بعدها ينزل اللي وافقت عليه بس، وتسوي مراجعتك قسم قسم.','When you are done, tap the button. Nothing goes on the website before that. Then only what you approved goes live, and you review it section by section.']);
+ $('#doneBtn').textContent=T(['خلصت المراجعة','I\'ve finished reviewing']);
+ $('#foot').textContent=T(['معاينة بس · تجهزت 13 ديسمبر 2026 من سجل البحث ومراجعة الموقع · الموقع الحقيقي ما تغير.','Preview only · prepared 13 Dec 2026 from the research log and a site check · the real website is unchanged.']);
+ CARDS.forEach(c=>{const ta=document.getElementById('note-'+c.id);if(ta)ta.value=(DEC[c.id]||{}).note||'';});
+ tally();dbNote();doneNote();
+}
+
+function tally(){let a=0,d=0,r=0;CARDS.forEach(c=>{const v=(DEC[c.id]||{}).decision;if(v==='approve')a++;else if(v==='discuss')d++;else if(v==='reject')r++;});const w=CARDS.length-a-d-r;
+ const L=[['a',a,['موافق','approved']],['d',d,['نناقشها','to discuss']],['r',r,['لا','rejected']],['w',w,['تنتظر','waiting']]];
+ $('#tally').innerHTML=L.map(x=>`<div class="${x[0]}"><b>${x[1]}</b><span>${T(x[2])}</span></div>`).join('');
+ $('#tl').innerHTML=L.map(x=>`<span class="${x[0]}">${x[1]} ${T(x[2])}</span>`).join('');}
+function dbNote(){const n=$('#dbnote');n.className='dbnote'+(dbState==='off'?' bad':'');
+ n.textContent=dbState==='on'?T(['اختياراتك تنحفظ أول بأول.','Your choices save as you go.']):dbState==='off'?T(['ما أقدر أحفظ اختياراتك في هالعرض. افتح الصفحة من رابطها في Claude وإنت مسجّل دخول.','Your choices can\'t be saved in this view. Open the page from its Claude link while signed in.']):dbState==='slow'?T(['الحفظ ما رد للحين. اللي تختاره يبين هني، بس يمكن ما ينحفظ.','Saving hasn\'t answered yet. Your choices show here but may not be saved.']):T(['أجهز الحفظ…','Connecting to save…']);}
+function doneNote(){$('#doneMsg').textContent=doneAt?T(['سجلت إنك خلصت المراجعة. شكراً.','Recorded that you finished reviewing. Thank you.']):'';}
+
+/* patch one card in place */
+function patch(id){const c=CARDS.find(x=>x.id===id);const el=document.getElementById(id);if(!el||!c)return;const dc=DEC[id]||{};
+ el.className='card'+(dc.decision?' st-'+dc.decision:'');
+ el.querySelectorAll('[data-dec]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===dc.decision)));
+ const ta=document.getElementById('note-'+id);if(ta&&document.activeElement!==ta)ta.value=dc.note||'';}
+
+/* writes, one at a time per doc */
+const chain={};
+function save(id){const c=CARDS.find(x=>x.id===id),dc=DEC[id]||{},sv=document.getElementById('sv-'+id);
+ if(!db){if(sv)sv.textContent=T(['ما انحفظ (الحفظ مب متوفر هني).','Not saved (saving is unavailable here).']);return;}
+ const data={decision:dc.decision||'',note:dc.note||'',title:c.t[1]+' / '+c.t[0],at:new Date().toISOString()};
+ if(sv)sv.textContent=T(['أحفظ…','Saving…']);
+ chain[id]=(chain[id]||Promise.resolve()).then(()=>db.collection('decisions').doc(id).set(data)).then(()=>{const s=document.getElementById('sv-'+id);if(s)s.textContent=T(['انحفظ.','Saved.']);},e=>{const s=document.getElementById('sv-'+id);if(s)s.textContent=T(['ما انحفظ. جرّب مرة ثانية.','Not saved. Try again.']);});}
+
+/* events */
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-dec]');
+ if(b){const id=b.closest('[data-id]').dataset.id,v=b.dataset.v;DEC[id]=Object.assign({},DEC[id],{decision:DEC[id]?.decision===v?'':v});patch(id);tally();save(id);return;}
+ const a=e.target.closest('[data-a]');if(!a)return;
+ const [k,act]=a.dataset.a.split('.'),v=a.dataset.v,s=S[k];
+ if(k==='min'){if(act==='who')s.who=+v;if(act==='before')s.before=v==='1';if(act==='tick')s.done[+v]=!s.done[+v];}
+ if(k==='fam'){if(act==='comp'){s.comp=v==='1';s.step=1;}if(act==='ans'){s.ans=v==='1';s.step=2;}if(act==='reset')Object.assign(s,{step:0,comp:null,ans:null});}
+ if(k==='rc'){if(act==='task')s.task=v;if(act==='tick'){const t=s.ticks[s.task]=s.ticks[s.task]||{};t[v]=!t[v];}}
+ if(k==='eve'){s[act]=v;}
+ if(k==='auto'){if(act==='mode')s.mode=v;if(act==='brief')s.brief=!s.brief;}
+ if(k==='ease'){if(act==='big')s.big=!s.big;if(act==='one'){s.one=!s.one;s.q=0;}if(act==='next')s.q=(s.q+1)%3;
+  if(act==='say'){const txt=document.querySelector('#ex-ease .bub')?.textContent||'';try{if(window.speechSynthesis&&window.SpeechSynthesisUtterance){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=en?'en-GB':'ar-AE';speechSynthesis.speak(u);s.spoke=T(['أقرا: ','Reading: '])+txt;}else s.spoke=T(['القراءة بصوت ما تشتغل في هالعرض. في الموقع تستخدم صوت الجهاز.','Read-aloud isn\'t available in this view. On the site it uses the device voice.']);}catch(_){s.spoke=T(['القراءة بصوت ما تشتغل في هالعرض.','Read-aloud isn\'t available in this view.']);}}}
+ if(k==='log'&&act==='undo')s.undone[v]=true;
+ if(k==='fee')s.d=v==='1';
+ if(k==='req')s.st=v;
+ if(k==='mem'){if(act==='on')s.on=!s.on;if(act==='tab')s.tab=+v;if(act==='del')s.gone[v]=true;}
+ if(k==='park')s[act]=true;
+ if(k==='fri')s.day=+v;
+ if(k==='hand'){if(act==='to'){s.to=+v;s.rep=null;}if(act==='rep')s.rep=v==='1';}
+ const box=document.getElementById('ex-'+k);if(box)box.innerHTML=D[k]();
+});
+document.addEventListener('change',e=>{
+ if(e.target.id==='renT'){S.ren.type=+e.target.value;$('#ex-ren').innerHTML=D.ren();}
+ if(e.target.id==='renD'&&e.target.value){S.ren.date=e.target.value;$('#ex-ren').innerHTML=D.ren();}
+ const id=e.target.dataset&&e.target.dataset.note;
+ if(id){const v=e.target.value.trim();if((DEC[id]?.note||'')!==v){DEC[id]=Object.assign({},DEC[id],{note:v});save(id);}}
+});
+$('#lang').addEventListener('click',()=>{en=!en;try{localStorage.setItem('phx_w2_lang',en?'en':'ar')}catch(_){}render();});
+$('#doneBtn').addEventListener('click',()=>{if(!db){$('#doneMsg').textContent=T(['ما أقدر أحفظ هني. افتح الصفحة من رابطها في Claude.','Can\'t save here. Open the page from its Claude link.']);return;}
+ $('#doneMsg').textContent=T(['أحفظ…','Saving…']);
+ db.collection('decisions').doc('_done').set({done:true,at:new Date().toISOString()}).then(()=>{doneAt=Date.now();doneNote();},()=>{$('#doneMsg').textContent=T(['ما انحفظ. جرّب مرة ثانية.','Not saved. Try again.']);});});
+
+try{en=localStorage.getItem('phx_w2_lang')==='en'}catch(_){}
+render();
+
+/* db */
+const timer=setTimeout(()=>{if(dbState==='wait'){dbState=db?'slow':'off';dbNote();}},10000);
+(async()=>{try{const c=window.claude;db=c&&c.use?await c.use('db'):null;}catch(_){db=null;}
+ if(!db){clearTimeout(timer);dbState='off';dbNote();return;}
+ db.collection('decisions').onSnapshot(snap=>{
+  snap.docs.forEach(d=>{const v=d.data()||{};if(d.id==='_done'){if(v.done){doneAt=v.at||1;doneNote();}return;}
+   DEC[d.id]={decision:v.decision||'',note:v.note||'',at:v.at};patch(d.id);});
+  tally();if(!snap.metadata||!snap.metadata.fromCache){clearTimeout(timer);dbState='on';dbNote();}
+ },err=>{clearTimeout(timer);dbState='off';dbNote();});
+})();
+}
+</script>
