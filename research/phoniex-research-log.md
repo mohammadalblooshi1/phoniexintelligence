@@ -1045,3 +1045,63 @@ Cards (id – title):
 - Missing: missing-contact – a way for customers to reach him; missing-how-it-works – three steps; missing-for-business – Builder and follow-up agent for businesses, with a price line he chooses; missing-trust – who is behind PHONIEX.
 
 Two-week total: 410 sites logged (30 Nov – 13 Dec). Ideas kept for later: clash line in the evening message, done means quiet, one trip for several errands, travelling time zones, each side of the family invites its share, "I'm late, sort my day", what others owe you.
+
+## 2026-12-14 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were not visible. Many entries are news, guide, store, help-centre or listing pages rather than the brand's own site, and vendor pages are the vendors' own claims. Not counted: a WAM article on Inception42's Bayan (page held no article text; a Middle East AI News page was used instead), Zawya's Bayan release (blocked), Hindamme (turned out to be Saudi, not UAE), and a Khaleej Times home-cooks article already logged on 2026-12-08.
+
+### Sites checked today (27)
+
+UAE sites (look, feel, tone):
+1. Emirati restaurants guide, incl. Al Jawareh (What's On) — https://whatson.ae/2023/08/eat-like-a-local-8-of-the-best-emirati-restaurants-in-dubai/ — Al Jawareh (Al Qusais) offers tables, private family rooms or majlis seating. Every venue on the list books by phone only.
+2. Gulf News, Emirati food founders — https://gulfnews.com/gn-focus/emirati-entrepreneurs-are-shaping-the-uaes-culinary-identity-1.500769349 — Saccharose Desserts (Mirdif drive-through) gives free Emirati coffee with every order; To The Moon & Back puts mehyawa in a croissant. Hospitality shown as a gesture, not a flag.
+3. Malaeb ملاعب (App Store) — https://apps.apple.com/app/id1094201670 — Pitch and court booking with an Arabic name but an English-only listing. Complaints: locked out after sign-out, a removed padel filter, no pitch size.
+4. RTA vehicle testing (Khaleej Times) — https://www.khaleejtimes.com/uae/transport/dubai-rta-online-booking-for-vehicle-tests — Pre-booking made mandatory at 27 Tasjeel and other centres; walk-ins pay Dh100 extra. Seniors and People of Determination are exempt. Nothing on lateness, reminders or rescheduling.
+5. Iskan Abu Dhabi appointments — https://iskan.abudhabi/en/Media-Center/News/2024-Q4-Appointment-Services — Housing customer centre now asks for a prior appointment through its app. The page gives no steps.
+6. Washmen (App Store AE) — https://apps.apple.com/ae/app/washmen/id1037965236 — Dubai laundry: bags left at the door, pickup "as quick as 30 minutes", in-app folding and starch notes. Complaints: mixed-up orders, ignored instructions.
+7. Privilee booking guide — https://privilee.ae/insider/everything-you-need-to-know-about-our-booking-system — Pool and beach visits are planned from 8pm the night before, with arrival before or after 2pm; members check out so the space goes to someone else. Playful English ("Privilee'ing").
+8. Dubai Courts smart hearing (Khaleej Times, 2017) — https://www.khaleejtimes.com/uae/no-court-hearing-for-people-wanted-in-civil-cases — The judge questions a detained person by video from a phone app so the person is spared a public courtroom. Privacy and dignity are named as the main benefits.
+9. Kalba kayaking (Arooha Tours) — https://www.aroohatours.com/sharjah/tour/kayaking-and-paddle-boarding-in-kalba — Morning or afternoon sessions, binoculars suggested for birds. Two conflicting prices on one page; no cancellation terms.
+10. Al Zorah Nature Reserve, Ajman (Bayut) — https://bayut.com/mybayut/al-zorah-nature-reserve — Free entry, paid activities. Advice is to pre-book boats or come early to beat queues. English only, no booking route for mangrove tours.
+11. King's College Hospital Dubai app — https://apps.apple.com/app/id6751674251 — UAE Pass sign-in, Emirates ID self check-in, live queue updates, and maps from the car park to the consultation room. English only, no family accounts.
+12. Sharjah Light Village (Khaleej Times) — https://www.khaleejtimes.com/ramadan/sharjah-light-village-ticket-prices-till-first-few-days-ramadan — Ran for the first time into the first days of Ramadan. Tiered tickets and a season pass; hours and booking route not given.
+13. Al Mawakeb Al Khawaneej registration — https://khawaneej.almawakeb.sch.ae/parents/registration — Family first, then each child. Admissions replies within 2 working days ("check spam"); assessment results held until all papers arrive. Formal tone, no Arabic shown.
+14. MoE public school registration — https://moe.gov.ae/en/mediacenter/news/Pages/MOE-reopens-public-school-registration-for-the-2026-2027-academic-year.aspx — A one-week "final window" for Emirati families through the website or app, with UAE Pass kept up to date. No follow-up or reminder is mentioned.
+15. ADNOC Distribution lube change — https://www.adnocdistribution.ae/car-care/lube-change — Drive-through at 200+ stations, free 12-point check. No booking and no next-service reminder, though it says oil is due every 7,000–20,000 km.
+16. EtihadWE (Arabian Post) — https://thearabianpost.com/etihadwe-prioritizes-customer-well-being-with-advanced-initiatives/ — Northern emirates utility: smart water meters, extra personal help for senior citizens. No details on how.
+17. Musandam trip from Dibba (Headout) — https://www.headout.com/sightseeing-cruises/musandam-dibba-tour-with-dhow-cruise-lunch-e-1916/ — Border permit takes about 3 working days for residents; no cancellation or change; 100% no-show fee; sea activities "weather permitting" with no refund rule.
+18. Henna in Ajman (Fresha) — https://www.fresha.com/lp/en/tt/henna-tattoos/in/ae-ajman — Nine women-only salons with baby, hand and leg henna prices. Only one name in Arabic; just one listing mentions home service.
+
+Gulf and global booking and AI:
+19. Bayan by Inception42 (Middle East AI News) — https://www.middleeastainews.com/p/inception42-announces-voice-ai-that — UAE voice AI said to be fine-tuned for Emirati dialect, with Arabic–English switching mid-sentence. Uses include meeting minutes and reading daily briefs aloud. Handoff and AI disclosure not mentioned.
+20. Zenchef AI Concierge — https://help.zenchef.com/hc/en-gb/articles/32270919614493-Zenchef-s-AI-Concierge-Overview-and-Setup — Voice-only restaurant AI with three modes: full AI, AI only as backup, or AI that forwards to staff (see idea 1). AI disclosure and languages not stated.
+21. Playtomic split payment — https://playerhelp.playtomic.com/hc/en-gb/articles/19832089052561-How-to-split-the-payment-of-a-reservation — The booker sees each player as pending or paid. Everyone has until 2 hours after the match; after that the booker is charged for unpaid shares.
+22. Jobber AI receptionist (user forum) — https://community.getjobber.com/discussions/operations-forum/i-love-the-ai-receptionist-even-though-it-isnt-quite-what-i-really-need-yet-/7720 — Owners like that no call goes to voicemail. Complaints: rigid form-driven questions, and it should say it's an AI at the start.
+23. Popmenu AI Answering — https://get.popmenu.com/answering — Restaurant phone AI that texts a booking link during the call and answers parking and allergen questions. Disclosure, languages and handoff not described.
+24. Sully.ai receptionist — https://www.sully.ai/help-center/articles/how-does-sully-ai-s-ai-receptionist-handle-calls — Clinics upload their existing call scripts and the AI follows them, then transfers or texts. Disclosure is "custom", so off unless set.
+25. Zeeg — https://zeeg.me/en/features — German scheduler: a rescheduled booking stays with the same host, a booking can be handed to a colleague while the customer keeps the same link, and reminders go by WhatsApp or AI phone call.
+26. Notion Calendar — https://www.notion.com/help/availability-blocking-and-time-zones — One-off and recurring booking links; a one-off link can be single-use. Invitees give a reason when they move or cancel.
+27. Fantastical (App Store) — https://apps.apple.com/app/id718043190 — Natural-language entry ("third Thursday of every month"), time polls, and calendar sets that switch on by location.
+
+### Unique ideas worth keeping
+
+1. **People answer first; the assistant only when nobody can (العنقاء يرد إذا ما رديتوا).** ⭐ Best idea of the day, source re-checked.
+   - From: https://help.zenchef.com/hc/en-gb/articles/32270919614493-Zenchef-s-AI-Concierge-Overview-and-Setup. Re-checked 2026-12-14: the page lists three set-ups: the AI answers every call; the team answers normally and the AI steps in only when the line is busy or unanswered (a later list adds "or the restaurant is closed"); or the AI answers and forwards to an internal team number when needed. Backup mode is set up by the restaurant's telecom provider, with a Zenchef advisor helping. The page doesn't say after how many rings or seconds the AI takes over, doesn't say whether the AI tells callers it is an AI, and doesn't list languages.
+   - Why unique: every AI receptionist in the log (Retell, Synthflow, Smith.ai, Jobber, Popmenu, Sully) puts the AI at the front and a person behind it. Zenchef offers the reverse order as a named choice. That reverse order is exactly PHONIEX's human-first promise, and nothing in the log does it.
+   - PHONIEX version: for a business using the PHONIEX follow-up agent, «الناس أول» is the default: staff get the WhatsApp message or call first. The assistant replies only if nobody has answered within a time the owner picks, when they're busy, or after closing. Its first line says it is مساعد العنقاء (an AI), that the team is busy, and when a person will come back to them. The owner sees which chats the assistant took and can take any of them back.
+2. **The last hundred metres in every confirmation (وين توقف ووين تدخل).**
+   - From: https://apps.apple.com/app/id6751674251 (King's College Hospital Dubai app: maps from the car park to the consultation room) and the Booksy reviews on Capterra (https://www.capterra.com/p/142741/Booksy/reviews/, a reviewer can't add parking or directions to confirmation messages).
+   - Why unique: the log covers what to bring (ready-check) and closures, but nothing on finding the door. In UAE malls, hospitals and old souqs the hard part is often the last few minutes: which car park, which gate, which floor.
+   - PHONIEX version: the confirmation adds one short line in local terms, e.g. «وقف في باركن B2، ادخل من بوابة ٣ جنب الصيدلية، الطابق الثاني». The place adds it once and it is reused. No extra message; it sits inside the confirmation or reminder already being sent.
+
+### Gaps seen in others
+
+- AI receptionists still lead with the AI and don't say so: Jobber users ask for disclosure at the start; Zenchef, Popmenu and Bayan don't mention it; Sully leaves it as a custom setting. PHONIEX saying "I'm an AI" in the first line is still rare.
+- Rigid, form-driven questions (Jobber forum). PHONIEX's one-question-at-a-time should still accept a free answer in the user's own words.
+- Strict tours with long lead times (Musandam from Dibba: about 3 working days for the permit, no cancellation, 100% no-show fee). PHONIEX could warn about the permit and the no-refund rule before the user commits.
+- Bookings made mandatory with no help around them: RTA charges walk-ins Dh100 but says nothing on lateness or reminders; MoE's final registration window has no follow-up; Iskan moved to app appointments with no steps.
+- Care centred on dignity and privacy (Dubai Courts' smart hearing) is rare in booking tools. PHONIEX reminders for sensitive appointments could avoid naming the clinic or subject in the phone's notification text. That is PHONIEX's own idea, not from the source.
+- English-only again among UAE services: Malaeb, King's College Hospital app, Al Zorah guide, Privilee, Al Mawakeb, most Ajman henna salons.
+- ADNOC states service intervals in km but never reminds anyone; it's a natural fit for a renewal-style reminder in PHONIEX.
+
+Running total: 437 sites logged (30 Nov – 14 Dec).
