@@ -1105,3 +1105,68 @@ Gulf and global booking and AI:
 - ADNOC states service intervals in km but never reminds anyone; it's a natural fit for a renewal-style reminder in PHONIEX.
 
 Running total: 437 sites logged (30 Nov – 14 Dec).
+
+---
+
+## 2026-12-16 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were not visible. Many entries are news, guide, store, help-centre or review pages rather than the brand's own site, and vendor pages are the vendors' own claims. Not counted because they were already in the log: Okadoc, Justlife, Qasr Al Watan, Mleiha, Museum of the Future, TAMM 5.0, Dubai Police smart stations, Emirates Driving Institute, Hostie, Slang.ai, Arabian Tea House and the UAQ National Museum. A Menaherald link that was supposed to be about du turned out to be a different page and was dropped.
+
+### Sites checked today (26)
+
+UAE sites (look, feel, tone):
+1. wasl maintenance requests — https://www.wasl.ae/wasl-help-center/residential-renting/residential-maintenance-request — Tenants choose a category, a preferred date and time, and add notes in the app. Emergencies get a visit within 1 hour, urgent jobs within 1 day, routine within 3 days. The team calls up to five times, and if nobody answers the request closes and must be raised again.
+2. flydubai, non-visible disabilities — https://www.flydubai.com/en/flying-with-us/accessibility-and-assistance-services/passengers-with-intellectual-and-non-visible-disabilities — Ask at least 48 hours ahead and before online check-in; a sunflower lanyard at the airport quietly signals that someone may need extra support (see idea 1).
+3. MOHRE approved service centres — https://mohre.gov.ae/en/services/approved-services-centers — Lists "Tawseel", a service vehicle that comes to the door of elderly people, pregnant women and People of Determination. No booking steps given.
+4. Dreamland Aqua Park, Umm Al Quwain (Property Finder) — https://www.propertyfinder.ae/blog/dreamland-aqua-park-umm-al-quwain — Tickets bought on arrival, non-refundable; group rates need 50+ guests paid 3 days ahead. Prayer rooms and a missing-child desk are listed. Nothing on ladies' days.
+5. Sharjah Aquarium (Bayut) — https://www.bayut.com/mybayut/sharjah-aquarium/ — Friday opens only 4–8 pm; evening closures in the last 10 Ramadan nights and on Eid days. Seniors over 60 get in free with one companion. School and university trips are booked separately.
+6. NABTA app (App Store AE) — https://apps.apple.com/ae/app/nabta-%D9%86%D8%A8%D8%AA%D8%A9/id1508198107 — UAE women's-health companion for employer health checks: results with reference ranges, one tracked signal per goal, WhatsApp contact. Six languages follow the phone setting; data deletion is in the app.
+7. Esaad Card app — https://apps.apple.com/ae/app/esaad-card/id1475890066?l=en — Dubai Police discount app, UAE Pass sign-in, Arabic and English. Rated 3.2; families complain the device limit is too low and want to verify relatives by Emirates ID.
+8. Fazaa card (Khaleej Times) — https://khaleejtimes.com/life-and-living/uae-how-to-apply-for-a-fazaa-card-eligibility-process-explained — Eligible groups only, joined through a company code and an SMS check. People of Determination join through the Zayed Higher Organisation. Nothing on family members.
+9. Zayed International Airport remote check-in — https://www.zayedinternationalairport.ae/en/plan-and-prepare/key-auh-services-and-facilities/remote-checkin-services — Morafiq collects and weighs bags at home, hotel or office; extra baggage fees are settled there; bags tracked by app notifications. Booking by app, toll-free number or WhatsApp.
+10. e& UAE app (App Store AE) — https://apps.apple.com/ae/app/id866147547 — Account, bills and 24/7 chat. No store appointments shown. Complaints: long branch queues, hard-to-reach phone support, surprise auto-renewals.
+11. du store pre-booking (The Fast Mode) — https://www.thefastmode.com/services-and-innovations/6657-du-enables-pre-booking-of-customer-care-service-with-duapp — Book an hour slot up to two hours before; a code at the store machine puts you next in line; some slots each hour stay for walk-ins; nearby branches shown when one is busy.
+12. Shory insurance app — https://apps.apple.com/ae/app/shory/id1601026503 — Quote from a plate number. English-only app. One complaint: the policy wasn't linked to the traffic file and the car stayed parked for days.
+13. Ferrari World, People of Determination offer — https://www.ferrariworldabudhabi.com/en/offers/pod-offer — Discounted ticket for the person and a companion plus a Quick Pass, bought only in person at Guest Services with the PoD ID. Nothing on quiet or sensory support on this page.
+14. Ajman University new-student FAQ — https://www.ajman.ac.ae/en/virtual-student-hub-frequently-asked-questions/faqs-for-new-students — Clear order of steps (eligibility, apply, documents, tests, register with an adviser, pay, visa). Friendly tone with exclamation marks. Some content is out of date (Fall 2020).
+
+Global booking and AI:
+15. TaskRabbit — https://support.taskrabbit.com/hc/en-us/articles/46260532655259-What-Do-I-Need-to-Do-After-Booking-a-Task and https://support.taskrabbit.com/hc/articles/35682381220621 — After booking, the client chats with the Tasker to agree details, then confirms the time. Within 24 hours of the start, both sides must agree to a reschedule, confirmed in the chat (see idea 3).
+16. SimplePractice (Capterra reviews) — https://www.capterra.com/p/130710/SimplePractice/reviews/?page=6 — Praised: reminders and an easy portal. Complaints: text reminders only from 24 hours ahead, only one phone number per client (parents of child clients want more), returning clients must log in to book.
+17. Phreesia intake — https://www.phreesia.com/electronic-intake-forms/ — Forms and consents on the patient's own phone via a link with no login; consent forms chosen by visit type, provider and timing.
+18. HubSpot Meetings — https://knowledge.hubspot.com/meetings-tool/understand-group-and-round-robin-meeting-availability?no_head=1 — Group pages show only times when all hosts are free; round robin books whoever is free. "Prioritise contact owner" shows only the customer's own person.
+19. Doxy.me waiting room — https://help.doxy.me/en/articles/95906-waiting-room-overview — While waiting, the patient sees the provider's name, photo and status (available, offline, on a call), tests their camera and can chat.
+20. Carepatron (portal guide) — https://www.carepatron.com/patient-portal/guide-to-communicating-with-child-patients-via-patient-portals — Despite the title, the page says nothing on guardians or teen privacy, only automatic SMS and email reminders.
+21. Salonized deposits — https://help.salonized.com/en/articles/3657275-requesting-deposits-for-online-bookings — A deposit can apply to new customers only, meaning anyone without a completed visit; a no-show doesn't count as completed (see idea 2).
+22. Suki — https://suki.ai/how-suki-works — Clinical AI that drafts notes from the conversation; the clinician accepts, rejects or edits. The page says nothing on patient consent, how long recordings are kept, or languages.
+23. Groomit (Trustpilot) — https://www.trustpilot.com/review/www.groomit.me?page=6 — Home pet grooming. Customers ask for the same groomer by name. Complaints: requests typed into the booking were ignored, refunds were hard to get.
+24. vcita (Capterra reviews) — https://www.capterra.com/p/142264/Appointment-Scheduling/reviews/ — All-in-one scheduler. Complaints: clients don't use the portal, support replies are AI bots, and extras cost more.
+25. Practice Better — https://practicebetter.io/3-simple-strategies-to-get-clients-to-rebook — Advises booking the next session before the current one ends, plus "Invite to Book" messages that suggest an exact date or the earliest free one.
+26. Healthie, family contacts — https://help.gethealthie.com/article/921-add-a-contact-to-a-clients-account — A family contact can get copies of every client email (confirmations, reminders, receipts) but can't log in or act. The page doesn't say whether the client must consent.
+
+### Unique ideas worth keeping
+
+1. **A quiet "I may need a bit more help" sign, without saying why (علامة هادئة).** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.flydubai.com/en/flying-with-us/accessibility-and-assistance-services/passengers-with-intellectual-and-non-visible-disabilities. Re-checked 2026-12-16: the order is (1) request help at least 48 hours before departure and before online check-in, by the Customer Centre or a Travel Shop; (2) at the airport the passenger may wear a sunflower lanyard as a discreet signal that they may need extra support. The page doesn't say who provides the lanyard, doesn't say whether the passenger has to explain their condition, and says passengers needing assistance must travel with a companion.
+   - Why unique: the log's "Seniors and People of Determination mode" (ICP) relies on a named status or card, and Ferrari World also needs the PoD ID. flydubai's lanyard is a signal that asks for patience without any label. No booking tool in the log has this.
+   - PHONIEX version: in any booking, one optional line «تحتاج وقت أكثر أو استقبال هادي؟». No reason is asked and none is stored. The business sees only "give a little more time and a calm welcome" (e.g. no rushing, a quiet corner, slower explanations). It is carried to future bookings with the same place only if the user says yes, and it can be removed any time.
+2. **Regulars don't pay a deposit (الزبون المعروف ما يدفع عربون).**
+   - From: https://help.salonized.com/en/articles/3657275-requesting-deposits-for-online-bookings (deposit can be set for new customers only; a no-show doesn't count as a completed visit).
+   - Why unique: deposits in the log (Fresha, Tock, Boulevard, iReserved, Mawidi) apply to everyone. Treating a completed visit as earned trust is closer to how a UAE neighbourhood shop treats a known face.
+   - PHONIEX version: a business that wants deposits can turn on «بس للجدد». After one completed visit, the assistant stops asking that customer for a deposit and says so warmly ("أنت من أهل المكان، ما نحتاج عربون"). A no-show brings the deposit back, and the assistant explains that plainly. A person always decides any charge (per the earlier "penalty is a person's decision" idea).
+3. **A change close to the time needs both sides' yes (تغيير قريب؟ لازم الطرفين يوافقون).**
+   - From: https://support.taskrabbit.com/hc/articles/35682381220621 (within 24 hours of the start, client and Tasker must both agree to a reschedule, confirmed in the chat).
+   - Why unique: the log's reschedule ideas ("Move it instead?", Zeeg keeping the same host) are one-sided. Here a late change is a request to the other person, not an edit.
+   - PHONIEX version: inside a window the business chooses (e.g. 24 hours), a reschedule becomes «طلب تغيير» sent to the other side. The original time stays booked until they accept. The answer comes as one message and doesn't count as an extra alert. Keeping the old slot until then is PHONIEX's own addition; TaskRabbit's page doesn't say what happens to it.
+
+### Gaps seen in others
+
+- Requests that close without a word: wasl closes a maintenance job after five unanswered calls and the tenant must start again. PHONIEX could send one written "still need it?" with a one-tap reply before anything closes.
+- Reminders reach only one phone: SimplePractice users with child clients want more than one number, and Healthie's family contact gets emails but can't act. PHONIEX's family helper already covers this; a point to stress in marketing.
+- Booking notes that get ignored (Groomit's dry-bath request, Washmen earlier). PHONIEX could read the note back in the confirmation and in the provider's message so it can't be missed.
+- In-person-only offers: Ferrari World's PoD ticket and Dreamland's tickets can only be bought on site. PHONIEX could at least tell the user beforehand what to bring (PoD ID, companion present) so the trip isn't wasted.
+- AI note-takers that are silent on consent and storage (Suki's page). Still a gap that PHONIEX's consent-first minutes fill.
+- English-only UAE apps again: e& listing, Shory, and Ajman University's FAQ in English by default.
+- Discount apps (Esaad, Fazaa) don't handle families well: device limits and no clear way to add relatives.
+
+Running total: 463 sites logged (30 Nov – 16 Dec).
