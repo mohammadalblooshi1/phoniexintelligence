@@ -1170,3 +1170,60 @@ Global booking and AI:
 - Discount apps (Esaad, Fazaa) don't handle families well: device limits and no clear way to add relatives.
 
 Running total: 463 sites logged (30 Nov – 16 Dec).
+
+## 2026-12-17 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were not visible. Many entries are news, help-centre, App Store or vendor pages rather than the brand's own site; vendor pages are the vendors' own claims. Not counted because they were already in the log: Seven Sands, Urban Company, Sheikh Zayed Festival, Arabia's Wildlife Centre, Al Ain Oasis, Burjeel x Hippocratic AI, Heidi, Mindbody and u.ae. A WAM page on the Ghaitah Al Ain Festival returned no content and was dropped.
+
+### Sites checked today (25)
+
+UAE sites (look, feel, tone):
+1. SEWA customer service charter — https://sewa.gov.ae/en/customer-service-charter — Formal two-way charter: what the authority promises (respect, accuracy, privacy) and what customers are asked to do (bring all documents, report changes). No response times and nothing for seniors or People of Determination. Arabic/English toggle.
+2. Emirates NBD branch banking — https://www.emiratesnbd.com/en/help-and-support/branch-banking — Evening shifts from 2 pm and a 24/7 airport branch, but no way to book a branch visit is shown on this page.
+3. ADIB branch appointments (Zawya press release) — https://www.zawya.com/en/press-release/adib-launches-digital-booking-service-for-branch-appointments-cbjmffj5 — Book a branch visit in online banking up to 7 days ahead; status sent by SMS. Online banking only.
+4. Sharjah Police app (App Store AE) — https://apps.apple.com/ae/app/sharjah-police/id1495191685 — English-only listing. Complaints: sign-up breaks after the OTP, passwords rejected, no licence services.
+5. Sharjah Police "Own" WhatsApp (Khaleej Times, 2020) — https://www.khaleejtimes.com/uae/uae-residents-can-now-contact-sharjah-police-via-whatsapp?amp=1 — Arabic, English and Urdu; an automated menu routes the request to the right department and sends next steps.
+6. Bayt Al Wakeel (Gulf News) — https://gulfnews.com/food/bayt-al-wakeel-an-emirati-restaurant-in-a-75-year-old-restored-heritage-site-that-takes-you-back-to-the-1930s-1.1623597828003 — A 1935 shipping agent's house on the Creek, built from coral, gatch and mangrove poles. The heritage comes across through the building's story and trade-route food, with no flags or falcons.
+7. Hatta Honeybee Garden (Bayut) — https://www.bayut.com/mybayut/honeybee-garden-and-discovery-centre — Tickets on site, guided tours for ages 3+, hands-on hive workshops. Heritage shown through the Ghaf and Sidr trees.
+8. Yas Mall "We Shop For You" (Abu Dhabi Confidential) — https://www.abudhabiconfidential.ae/home-and-escape/we-shop-for-you-is-the-new-service-yas-mall-launched/ — Send a photo of what you want on WhatsApp; Akyasi buys and delivers free. No approval step described.
+9. National Museum of Ras Al Khaimah (The National) — https://www.thenationalnews.com/arts-culture/2025/06/27/museums-of-the-uae-ras-al-khaimah-entry-tickets-location — Coral-stone fort, simple bilingual displays, AED 5. Staff often offer gahwa in the majlis before visitors leave. Summer and winter hours differ; the roof can be too hot to visit for part of the year.
+10. Fakeeh Health smart clinics (Khaleej Times) — https://www.khaleejtimes.com/kt-network/fakeeh-health-launches-ai-enabled-smart-clinics-supporting-dubais-digital-healthcare-vision — Virtual consults in medical capsules, starting at JAFZA. AI assistant "AISHA" helps with navigation; doctors keep all clinical decisions. Languages not stated.
+11. NeyoxAI (Khaleej Times) — https://www.khaleejtimes.com/kt-network/neyoxai-launches-intelligent-voice-ai-agents-in-the-uae — UAE voice agents in 30+ languages, including Arabic dialects, with clinic booking. Nothing on handing callers to a person or saying it's an AI.
+
+Global booking and AI:
+12. Grain consent modal — https://support.grain.com/en/articles/10504291-grain-s-recording-disclaimer-consent-modal — Everyone sees a "this is recorded" notice and can leave. If a guest (not the host) brings Grain, the host is asked first; if the host says no, Grain leaves and nothing is recorded (see idea 2).
+13. Google Meet explicit consent (Workspace Updates, Apr 2026) — https://workspaceupdates.googleblog.com/2026/04/require-explicit-consent-for-take-notes-with-Gemini-recordings-and-transcripts-in-Google-Meet.html?hl=en_EN — Admins can require each participant to actively agree before Gemini notes, recording or transcripts start. Off by default. The page doesn't say what happens if someone declines.
+14. Momence waitlists — https://help.momence.com/en/articles/9222610-how-does-each-waitlist-setting-work-double-opt-in-fast-fingers-first-first-come-first-serve — Three modes: auto-add, ask one person at a time (10 minutes to reply, then the next), or text everyone and the first reply wins. A cutoff stops offers close to class.
+15. FareHarbor weather guide — https://fareharbor.com/blog/how-to-turn-tour-weather-disruptions-into-loyalty-building-moments — Tell guests at least 2 hours ahead; offer a refund or a credit with something extra; let guests pick a weather-proof option while booking (see idea 1).
+16. Peek Pro 9 — https://www.peekpro.com/9-features — Digital waivers, offline check-in, WhatsApp reminders, AI pricing driven by demand and weather, and a daily summary that flags special requests.
+17. Ruby AI features — https://www.ruby.com/blog/what-ruby-ai-features-actually-do-for-your-business/ — AI handles routine work and flags frustrated callers; people handle sensitive calls. The page doesn't say how calls are passed to a person or whether callers are told it's AI.
+18. Quo (OpenPhone) Sona FAQ — https://support.quo.com/hc/en-us/articles/30808928416151-FAQs-about-Sona-the-OpenPhone-AI-Agent — Recommends introducing Sona as an AI in the greeting. Can sit only after missed calls or outside business hours; falls back to voicemail if credits run out.
+19. Supernormal (blog) — https://supernormal.com/blog/the-story-behind-ai-agendas-making-meetings-more-human — No bot joins; notes stay in a private room unless shared, and decisions are kept with the reason they changed. Despite the title, the page says nothing about agendas.
+20. Arketa family sharing — https://help.arketa.com/clients/profiles/family-sharing — Linked family members share passes; a parent signs the child's waiver at checkout. The studio isn't told when family members are linked.
+21. Peloton Studio scheduling, family tools — https://schedule.studio.onepeloton.com/resources/family-tools-so-parents-can-book-for-their-kids — Several guardians per family; all notifications go to the parents. Nothing on teens.
+22. Punchpass child bookings — https://punchpass.com/resources/blog/better-support-for-managing-child-bookings/ — The parent owns the passes; the roster shows the child's and the parent's names; every message goes to the parent.
+23. Eversports family accounts — https://helpcenter.eversportsmanager.com/how-to-use-family-accounts-eversports-help-center — One login only (the owner's). A family member gets their own login only by being removed from the family.
+24. zcal (G2) — https://www.g2.com/products/zcal/reviews — Pitches polished, on-brand booking pages in seven languages. Review details weren't visible.
+25. PYMNTS on AI notetakers — https://pymnts.com/news/artificial-intelligence/2026/your-ai-notetaker-would-like-a-word — Agreeing to be recorded may not cover sending voices to an AI vendor. Notetakers capture offhand remarks and health details; personal recorders get around company controls.
+
+### Unique ideas worth keeping
+
+1. **Pick your plan B while booking (إذا الجو ما ساعد).** ⭐ Best idea of the day, source re-checked.
+   - From: https://fareharbor.com/blog/how-to-turn-tour-weather-disruptions-into-loyalty-building-moments. Re-checked 2026-12-17: it's advice to operators, not a described product feature. It recommends letting customers choose a weather-proof option during booking, using indoor or covered experiences the operator has ready, possibly with a nearby partner business. Separately, it says to warn guests as soon as possible and at least 2 hours ahead. The page doesn't say how the switch to the plan B is made or who triggers it.
+   - Why unique: the log's "closure alert" (Jebel Jais, 2026-12-08) reacts after a place closes, and the guest then has to rebook. Here the fallback is agreed while booking, so a bad-weather day needs no new decision. In the UAE this applies to summer heat as well as rain, fog and dust, and outdoor majlis, beach, desert and garden bookings are common.
+   - PHONIEX version: for outdoor bookings, one optional question: «إذا الجو ما ساعد، تبا البديل الداخلي ولا نأجل؟» The answer is saved with the booking. If the venue declares bad weather, PHONIEX sends one message saying the agreed plan B is now in place, with one tap to cancel instead. This counts as one of the 3 alerts. The venue (a person) decides when the weather is bad, not the assistant.
+2. **The host gives permission for the minutes (صاحب المجلس يأذن).**
+   - From: https://support.grain.com/en/articles/10504291-grain-s-recording-disclaimer-consent-modal (if someone other than the host brings the note-taker, the host is asked first; if the host declines, it leaves and nothing is recorded; once approved, everyone is told and can leave).
+   - Why unique: the log's consent ideas (Granola, "say no and still take part") are about each participant. None covers a guest bringing the recorder into someone else's meeting. Asking the host first matches majlis manners: you don't record in someone's majlis without the host's permission.
+   - PHONIEX version: when the user isn't the meeting's organiser, مساعد العنقاء first sends the organiser a short request: «فلان يبا يسجّل محضر الاجتماع، تسمح؟» No answer counts as no. Only after the host agrees does the usual everyone-consents step run.
+
+### Gaps seen in others
+
+- Family accounts don't let children grow up: Eversports gives a family member their own login only by removing them from the family; Punchpass and Peloton Studio send every message to the parent. None lets a young person get their own reminders while staying linked. PHONIEX could offer a «صار له حسابه» step that keeps the family link but moves reminders to the young person with both sides agreeing.
+- AI receptionists still don't say whether they disclose being an AI or how they hand over to a person (Ruby, NeyoxAI, Fakeeh's AISHA). Quo is the exception, advising an AI greeting. PHONIEX's honesty rule remains a selling point.
+- Bank branch visits can't be booked from the bank's help page (Emirates NBD), and ADIB books only inside online banking. A simple "book a branch visit with the right documents" flow is still missing.
+- "Photo to order" services (Yas Mall WSFY) skip reading back what was understood before acting. PHONIEX's snap-it-book-it should always read back the details first.
+- UAE public apps that are English-only or break at sign-up (Sharjah Police app).
+- Consent to record ≠ consent to send audio to an AI vendor (PYMNTS). PHONIEX's consent line could name this plainly: "the audio isn't kept, only the minutes."
+
+Running total: 488 sites logged (30 Nov – 17 Dec).
