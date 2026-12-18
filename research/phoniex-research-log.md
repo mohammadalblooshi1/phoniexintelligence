@@ -1227,3 +1227,68 @@ Global booking and AI:
 - Consent to record ≠ consent to send audio to an AI vendor (PYMNTS). PHONIEX's consent line could name this plainly: "the audio isn't kept, only the minutes."
 
 Running total: 488 sites logged (30 Nov – 17 Dec).
+
+## 2026-12-18 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were not visible. Many entries are news, guide, help-centre or App Store pages rather than the brand's own site; vendor pages are the vendors' own claims. Not counted: Sharjah Light Festival (its Light Village is already in the log from 2026-12-14). The Hamdan bin Mohammed Heritage Center article is from 2014 and only says Eid activities ran in malls across all seven emirates.
+
+### Sites checked today (29)
+
+UAE sites (look, feel, tone):
+1. Sheikh Zayed Housing Programme (MOEI) — https://moei.gov.ae/en/about-ministry/sheikh-zayed-housing-program — Formal page listing grants, loans and priced house designs. No steps, no appointment booking, no status tracking. Bayut's guide (https://www.bayut.com/mybayut/sheikh-zayed-housing-programme-dubai/) adds UAE Pass login, document lists by category, a 60-day appeal window and a phone number, but still no booking.
+2. XVA Art Hotel (MICHELIN Guide) — https://guide.michelin.com/en/hotels-stays/dubai/xva-art-hotel-7992 — 15 rooms, each themed by a different artist, around three shaded courtyards in Al Fahidi. Original wind towers, palm-beam ceilings and earth-tone crafts. Shows how heritage can come from the building itself.
+3. Hamdan bin Mohammed Heritage Center (The National, 2014) — https://www.thenationalnews.com/uae/heritage-centre-has-traditional-emirati-events-planned-for-eid-al-adha-1.259726 — Eid heritage activities taken into malls in all seven emirates. No registration details.
+4. Mother of the Nation Festival 2026 (Gulf News) — https://gulfnews.com/lifestyle/motn-festival-2026-in-abu-dhabi-rides-food-and-all-you-need-to-know-before-you-go-1.500776659 — 9 Dec to 3 Jan on the Corniche, 4 pm to midnight, cashless. Tickets through Ticketmaster or at the gate. Ticket types and accessibility not given.
+5. Al Majaz Waterfront (Bayut) — https://www.bayut.com/mybayut/al-majaz-waterfront-park/ — Sharjah family waterfront: fountain shows, splash park, Maraya Art Park and abra rides. Prices are listed per activity but there's no booking route, and the park hours shown look wrong.
+6. Umm Al Emarat Park (Visit Abu Dhabi) — https://visitabudhabi.ae/en/where-to-go/parks-and-zoos/umm-al-emarat-park — Opened in 1982 as a park for women and children. AED 5 entry, no outside food. Booking goes to the park's own site.
+7. Ajman Saray (Hotel Designs) — https://hoteldesigns.net/uncategorised/ajman-saray-is-poised-to-define-luxury-hospitality-in-the-region — Palatial "Arabian" style with mashrabiya motifs, Zellij tiles, courtyards and fountains. Generic Arabian rather than specifically Emirati.
+8. Al Qudra Lakes rules (Lovin Dubai) — https://lovin.co/dubai/en/announcements/al-qudra-lakes-barbecue/ — BBQ allowed only on a stand; AED 500 fines for camping or fires on the sand. No permits or booking described.
+9. Dubai Shopping Festival 32nd edition (TradeArabia) — https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17/TTN — 4 Dec 2026 to 17 Jan 2027: DSF Nights, a Hatta Wadi Hub and raffles. No heritage angle and no planning or registration tools mentioned.
+10. Ziina payment links — https://ziina.com/blog/payment-links — UAE fintech. A merchant creates a link (even inside WhatsApp via a keyboard); the customer pays by card or Apple/Google Pay with no account. Examples include a 30% wedding-photography deposit and a salon advance. 2.6% + AED 1 per payment.
+11. Primehealth ME (App Store AE) — https://apps.apple.com/ae/app/primehealth-me/id1207200021 — Appointment and medication reminders. English-only listing. Complaints: no way to cancel, and booking a second doctor is blocked; a walk-in waited 2.5 hours.
+12. Zulekha Hospitals (App Store) — https://apps.apple.com/app/id914494489 — Upload documents before the visit, lab reports, video visits, home care. English only; an Arabic review complains there's no Arabic.
+13. Tabib UAE (App Store) — https://apps.apple.com/om/app/tabib-uae/id1609413886 — Small Arabic/English doctor finder with booking and ratings. Claims to collect no data. No reviews.
+
+Global booking and AI:
+14. Aircall AI voice agent handoff — https://support.aircall.io/en-gb/articles/30771219325213 — Transfer branches plus a fallback; the human sees a "handoff reason" when the phone rings. Transferred calls are not transcribed. AI disclosure not covered.
+15. Dialpad AI receptionist — https://www.dialpad.com/solutions/ai-receptionist/ — Books, reschedules and confirms during the call; routes by intent with context passed to a person; after-hours rules. Says nothing about telling callers it's an AI.
+16. Rallly — https://raw.githubusercontent.com/lukevella/rallly/main/README.md — Open-source group date poll: no account needed to vote, an availability grid, the organiser picks the date and everyone is told. 15+ languages.
+17. LettuceMeet (Product Hunt) — https://www.producthunt.com/products/lettucemeet/reviews?page=2 — Everyone paints their free times on a grid; Google and Outlook events are shown while you choose.
+18. GOV.UK Notify — https://www.notifications.service.gov.uk/features — UK government's sending service: email, text and posted letters, replies to texts, delivery status. Nothing on languages or message limits.
+19. GOV.UK service manual: emails and texts — https://www.gov.uk/service-manual/design/sending-emails-and-text-messages — Anti-phishing writing rules for official messages (see idea 1). One point per message; avoid late-night texts.
+20. ResDiary no-show guide — https://resdiary.com/blog/no-shows-a-top-priority — Confirm/cancel links that update the diary; no-show terms repeated in confirmation and reminder; a standby list for full times.
+21. Hostme waitlist — https://hostmeapp.com/features/waitlist — Join with a code at the door or by giving your name; the SMS sends itself when the host assigns the table; guests see their status on their phone with no app.
+22. Chope (App Store) — https://apps.apple.com/us/app/-/id517872650 — Asian restaurant booking with deals and rewards. Complaints: the booking button is buried; deal alerts can't be turned off; deposit and voucher confusion with no reminder.
+23. Emitrr reminders — https://emitrr.com/features/appointment-reminders/ — Mix of reminders from a week to 2 hours before; reply to confirm, reschedule or cancel; extra reminders to people who haven't replied. Nothing on languages or caregivers.
+24. Evite (Capterra reviews) — https://www.capterra.com/p/164166/Evite/reviews/?page=2 — Complaints: ads, hosts emailed about every guest comment, duplicate RSVPs, key details hidden behind "show more", invites going to spam.
+25. Paperless Post features — https://www.paperlesspost.com/blog/paperless-post-product-features/ — Message only some guests (e.g. opened but not RSVPed); guests opt in to reminders; private message to one guest; check-in on arrival (see idea 3).
+26. Limitless pendant consent guide — https://help.limitless.ai/en/articles/10540861-how-to-ask-for-consent-and-let-others-know-you-are-recording — Light on while recording; ask before recording; if someone was recorded without agreeing and says no (or can't be reached), the audio is deleted.
+27. ServiceTitan arrival notifications — https://help.servicetitan.com/construction/docs/enable-text-and-email-arrival-notifications — The text or email goes out when the technician taps "Arrive", not on a timer. One message when several technicians arrive together (see idea 2).
+28. Structured planner (App Store) — https://apps.apple.com/app/structured-daily-planner/id1499198946 — Visual day timeline, "Replan" for missed tasks, dyslexia-friendly font. Requests: travel time from the calendar, and "locked" events that can't be bumped.
+29. Arabian Oud, brand story — https://my.arabianoud.com/world-of-arabian-oud — Gulf perfume house (founded in Riyadh in 1982). Heritage told through the origin story and craft; promotional tone; no consultation or booking service described.
+
+### Unique ideas worth keeping
+
+1. **How you know it's really us (تعرف إنها منّا).** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.gov.uk/service-manual/design/sending-emails-and-text-messages. Re-checked 2026-12-18. It tells government services to put the user's first name and surname in the body of an email to make phishing harder (this is about emails; it says texts don't need a greeting). Links should point only to GOV.UK, with addresses spelled out in full and no redirect or tracking links. Messages should leave out sensitive information such as bank details and should not ask for personal details such as date of birth. A reference number and contact details are advised when the user might need to get in touch (not required in every message). Late-night texts should be avoided where possible.
+   - Why unique: the log has nothing on phishing or fake messages. UAE residents receive many fake "delivery", "bank" and "fine" messages. An assistant that sends reminders on behalf of clinics, salons and offices needs people to trust that a message is really from it, or they will ignore it.
+   - PHONIEX version: a short promise shown on the site, «رسايلنا دوم كذا»: every email from مساعد العنقاء names the person in full; every message carries the booking reference; the only link is to phoniexintelligence.com, written out in full with no short links; it never asks for an OTP, card number, Emirates ID or date of birth. If a message asks for any of these, it isn't from PHONIEX, and there's a one-tap «بلّغ عن رسالة مشبوهة» that goes to a person. No reminders late at night.
+2. **"They've arrived" only when they actually arrive (وصل عند الباب).**
+   - From: https://help.servicetitan.com/construction/docs/enable-text-and-email-arrival-notifications (the message is sent automatically when the technician taps "Arrive" in the app; settings allow one message when several technicians arrive together; the page doesn't say what the message contains).
+   - Why unique: the log has complaints about home-service staff who never turn up (Urban Company, 2026-12-10) and "I've arrived" texts from customers to restaurants (Numa). Nothing ties the customer's alert to the provider actually arriving rather than to a scheduled time.
+   - PHONIEX version: for home visits (cleaner, nurse, abaya fitting), the last of the 3 alerts is «وصلت فلانة عند الباب» and is sent only when the provider marks arrival. A team arriving together gets one message. If no arrival is marked 20 minutes after the slot, a person at the business is told (not the customer spammed).
+3. **Nudge only the ones who haven't answered (بس اللي ما ردّوا).**
+   - From: https://www.paperlesspost.com/blog/paperless-post-product-features/ (hosts can message a group such as guests who opened the invite but haven't RSVPed; guests opt in to event reminders). Emitrr also sends extra reminders only to people who haven't responded.
+   - Why unique: the log's alert ideas are about how many alerts one person gets. This is about who gets one: in a registration or majlis invitation, people who already replied are never reminded.
+   - PHONIEX version: for any invitation or registration the user sends, «ذكّر اللي ما ردّوا» sends one polite reminder only to those without an answer, counted inside their 3-alert limit. People who answered get nothing more until the day itself.
+
+### Gaps seen in others
+
+- Booking apps mix promotions into reservation alerts and won't let users turn them off (Chope). PHONIEX can promise that its reminder channel never carries offers.
+- UAE hospital apps are still English-only or missing basics: Zulekha (Arabic review asking for Arabic), Primehealth (no cancel button, second booking blocked).
+- AI receptionists still don't say whether callers are told it's an AI (Dialpad, Aircall), and Aircall doesn't transcribe calls it transfers, so the handover loses the record.
+- Hosts get an email for every guest comment (Evite), and important event details hide behind "show more". One host digest plus the key details on the first screen is open ground.
+- UAE government and public-place pages give little planning help: Zayed Housing has no appointment or status tracking; MOTN, Al Majaz and Al Qudra list rules or prices but no clear booking path.
+- Planners can't lock important appointments or allow for travel time (Structured requests). PHONIEX could mark family or medical appointments as fixed and add a "leave by" time.
+
+Running total: 517 sites logged (30 Nov – 18 Dec).
