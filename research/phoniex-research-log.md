@@ -1292,3 +1292,63 @@ Global booking and AI:
 - Planners can't lock important appointments or allow for travel time (Structured requests). PHONIEX could mark family or medical appointments as fixed and add a "leave by" time.
 
 Running total: 517 sites logged (30 Nov – 18 Dec).
+
+## 2026-12-19 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were not visible. Many entries are news, guide, help-centre or App Store pages rather than the brand's own site; vendor pages are the vendors' own claims. Dhayah Fort and Al Ain Palace Museum are new venue pages on sites already in the log (Visit RAK, Abu Dhabi Culture). Not counted: iReserved (already in the log), OnceHub and ChatGPT Tasks help pages (didn't load), Emirates Palace dining page (no Mezlai listing).
+
+### Sites checked today (28)
+
+UAE sites (look, feel, tone):
+1. Jameel Library, Jameel Arts Centre — https://jameelartscentre.org/learn/library — Open research library on Gulf cultural history, Arabic and English collections. Most of it is walk-in; only special collections need a booking form. Scholarly but welcoming tone.
+2. Hatta Honeybee Garden (Bayut) — https://bayut.com/mybayut/honeybee-garden-and-discovery-centre — Sidr, Samar and Ghaf honey, beekeeping workshops, tickets only at the gate. Heritage told through native trees (Ghaf, Sidr) rather than symbols.
+3. Emirates LitFest 2026 sessions (The National) — https://www.thenationalnews.com/arts-culture/books/2026/01/20/13-inspiring-sessions-you-can-still-get-tickets-for-at-emirates-airline-festival-of-literature — Per-session prices in dirhams; headline sessions sold out. Emirati sessions: Shamma Al Bastaki on old Dubai oral history. No waitlist or language labels mentioned.
+4. Local House, Al Fahidi (Wanderlog) — https://wanderlog.com/place/details/110820/local-house-restaurant — Camel burger and biryani in a heritage veranda. Phone number only, no booking info. Complaints: long waits when busy, bill mistakes, mosquitoes outdoors.
+5. Mezlai, Emirates Palace (World's 50 Best) — https://theworlds50best.com/discovery/Establishments/UAE/Abu-Dhabi/Mezlai.html — Modern Emirati dishes; Bedouin tent-style booths and lattice woodwork. Booking by phone or website; open Wed–Sun.
+6. FUH Care, Fakeeh University Hospital (App Store AE) — https://apps.apple.com/ae/app/fuh-care/id1549804021 — Arabic/English; queue token before the visit, video visits. Complaints: endless loading, one doctor per specialty shown, call centre unreachable, too many required sign-up fields.
+7. Sikka 2026 (Khaleej Times) — https://www.khaleejtimes.com/uae/sikka-art-festival-2026-dubai-heritage-houses — 16 heritage houses in Al Shindagha, 450+ artists, "Young Emirati Potters". Workshops mentioned with no booking details.
+8. UAE volunteering platforms (u.ae) — https://u.ae/en/information-and-services/charity-and-humanitarian-work/volunteering-platforms-and-initiatives/volunteering-platforms — Formal civic page listing Volunteers.ae, Dubai Volunteering Center and Emirates Voluntary Academy. Only one platform's sign-up steps are explained.
+9. MOHAP app (App Store) — https://apps.apple.com/us/app/mohap/id1462565560 — Rated 2.8. Complaints: blocked outside the UAE, submit button does nothing, Arabic text shown reversed on the website.
+10. Dhayah Fort (Visit RAK) — https://visitrasalkhaimah.com/discover/attractions/dhayah-fort/ — Honest access note: 239 uneven steps, not suitable for wheelchairs or prams, no lighting so go by day. No hours, prices or contact shown.
+11. Al Ain Palace Museum (Abu Dhabi Culture) — https://abudhabiculture.ae/en/cultural-sites/museums/al-ain-palace-museum — Free entry. The story of the house is told room by room (a Bedouin-hospitality tent, the courtyard Land Rover). A closure notice for renovation sits on the page with hours that may be out of date.
+12. UAEU Student Counseling appointments — https://www.uaeu.ac.ae/en/student-services/scss/appointment.shtml — Book in person or by phone; separate numbers for female and male students; reply within 24 hours; a few walk-in slots each day.
+13. Heba Al Jasmi / ZAY abayas (Gulf News) — https://gulfnews.com/friday/fashion/uae-designers-script-a-new-language-of-modesty-through-their-silhouettes-1.500655075 — Emirati heritage shown through precision and craft, not motifs. No atelier or appointment details.
+14. Dubai Frame, plan your visit — https://dubaiframe.ae/en/plan-your-visit — Free for People of Determination plus up to 2 companions, but companion tickets are issued only at the counter. English-only, rule-focused page.
+15. Mangrove Beach, Umm Al Quwain (Bayut) — https://www.bayut.com/mybayut/mangrove-beach-uaq/ — Camping, BBQ spot, mangroves. No operator, booking or rules given.
+
+Global booking and AI:
+16. NHS App, family and carer access — https://www.nhs.uk/nhs-app/help/profile/family-and-carer-access/ — The surgery approves after checks; a yellow "Acting for <name>" banner stays on screen while the carer uses the account; only the surgery can remove access.
+17. Microsoft Teams Facilitator — https://support.microsoft.com/en-us/office/facilitator-in-microsoft-teams-meetings-37657f91-39b5-40eb-9421-45141e3ce9f6 — Live notes anyone can edit, agenda topics ticked off during the meeting, an alert when the meeting overruns. No consent prompt described.
+18. Expedia Romie (Skift) — https://skift.com/2024/06/04/what-it-means-to-add-expedias-travel-assistant-romie-to-your-group-chat — Invited into a WhatsApp/iMessage group chat to suggest plans; the article doesn't say what it reads or whether the group agrees.
+19. RSVPify features — https://rsvpify.com/features-old/ — Check-in app, reminders to people who haven't replied, "Table Captains" who fill their own tables, sub-events for selected guests.
+20. Alexa+ dining reservations — https://digprjsurvey.amazon.com/csad/help/node/TesUqcSAT0fl2HPfp2 — Asks permission before sharing profile details with the booking service; adds the booking to the calendar; can change party size by voice.
+21. OneDoc SMS reminders (Switzerland) — https://info.onedoc.ch/en/hub/sms-reminders/ — One reminder 24 h before; it can be limited to opening hours; strictly administrative with no medical detail; WhatsApp only with consent.
+22. HealthEngine (App Store AU) — https://apps.apple.com/au/app/healthengine/id498446578 — Book for family members, "My Care Team" rebooking. Complaints: no way to message the clinic; switching between telehealth and in person means calling.
+23. Mindtrip group chat (Globetrender) — https://globetrender.com/2024/09/24/mindtrip-launches-group-chat-feature/ — An @mindtrip bot inside a group trip chat merges everyone's preferences into one itinerary. When it speaks up isn't stated.
+24. Angi complaints (Unstar analysis) — https://unstar.app/blog/angi-no-shows-spam-calls-what-270-reviews-say-2026 — Top complaints: no-shows, silent reschedules, missed jobs marked "complete", spam calls after a request.
+25. Tablein roadmap — https://www.tablein.com/roadmap — Planned for 2027: a concierge chat that plans the guest's evening, a guest pass with preferences, kiosk ordering.
+26. Meetup event waitlist — https://help.meetup.com/hc/en-us/articles/41229648295181-How-to-Join-an-Event-Waitlist-on-Meetup — Automatic promotion from the waitlist; a member with guests moves up only when the whole party fits (see idea 2).
+27. Bland AI appointments — https://bland.ai/solutions/appointments — Reminder calls at 48 h, 24 h and 2 h with rebooking on the call. Nothing on languages, AI disclosure or handover.
+28. Zola guest list — https://www.zola.com/faq/115002148572-What-is-Guest-List- — Several events, each with its own RSVP questions; the host ticks which guests are invited to which event (see idea 1).
+
+### Unique ideas worth keeping
+
+1. **One invitation, each guest sees only their nights (ليالينا).** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.zola.com/faq/115002148572-What-is-Guest-List-. Re-checked 2026-12-19: each event gets its own type, name, date, start time and RSVP questions; on the "Invite Guests to Events" tab the host ticks a box per guest per event, and guests can only RSVP to events they were invited to. The page doesn't say whether guests can see events they weren't invited to, and doesn't mention reminders.
+   - Why unique: the log splits invitations by family branch (كل بيت ومعازيمه) but always treats the occasion as one event. Emirati weddings and family occasions run over several nights with different guests (ملچة، ليلة الحنة، العرس، غدا الأهل), and today that is handled with separate cards and WhatsApp messages.
+   - PHONIEX version: the host makes one occasion with several nights and ticks who is invited to which. Each guest gets one link showing only their nights (PHONIEX's own choice: nights they're not invited to stay hidden, so nobody feels left out). They reply per night, and each night can ask its own question (for example «بتيين مع الأهل؟» or the number of children). Any reminders still count toward the 3-alert limit across all nights, not 3 per night.
+2. **The whole family moves up together, or not at all (العايلة كاملة).**
+   - From: https://help.meetup.com/hc/en-us/articles/41229648295181-How-to-Join-an-Event-Waitlist-on-Meetup (a member with guests moves off the waitlist only when there is room for the whole party, and is skipped until then; promotion is automatic).
+   - Why unique: the log's "an earlier slot opened" idea is about one person. Families in the UAE book together (heritage tours, fuala, clinics for several children), and a freed single seat is useless to a family of five.
+   - PHONIEX version: on any waitlist, a family booking is offered a place only when enough seats free up together for everyone. Unlike Meetup, it isn't automatic: the family gets one message to accept, counted in the 3 alerts. Families are never split across slots unless they ask for that.
+
+### Gaps seen in others
+
+- Marked "done" when it never happened: Angi closes missed jobs as complete. PHONIEX should never close a booking as done without the customer's word, and no-shows by the provider go to a person.
+- Free companion tickets for People of Determination still need a counter visit (Dubai Frame); LitFest and Sikka don't say which language a session is in or how to book workshops.
+- UAE government and hospital apps still break basic Arabic (MOHAP shows Arabic reversed), lock users out abroad (MOHAP), or hide doctors (FUH Care shows one per specialty).
+- Honest access notes like Dhayah Fort's (steps, no lighting, no wheelchairs) are rare. Most UAE venue pages leave this out, and PHONIEX could ask venues for it once and repeat it in the confirmation.
+- AI voice agents (Bland) and travel bots in group chats (Romie, Mindtrip) still don't say whether people are told it's an AI, or what in the chat they read.
+- Patients can't message the clinic or switch from telehealth to in person without calling (HealthEngine). PHONIEX can do both in one conversation and hand off to a person.
+
+Running total: 545 sites logged (30 Nov – 19 Dec).
