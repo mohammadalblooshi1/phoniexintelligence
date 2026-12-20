@@ -1352,3 +1352,61 @@ Global booking and AI:
 - Patients can't message the clinic or switch from telehealth to in person without calling (HealthEngine). PHONIEX can do both in one conversation and hand off to a person.
 
 Running total: 545 sites logged (30 Nov – 19 Dec).
+
+## 2026-12-20 (UAE time)
+
+Note: text-only fetching again, so colours and fonts were rarely visible. Many entries are news, guide, help-centre or App Store pages rather than the brand's own site; vendor pages are the vendors' own claims. Bookline is read through Zenchef's help centre (a different page from the Zenchef AI Concierge entry already logged). Not counted (already in the log, opened by mistake before checking): Okadoc, Justlife, Mleiha, House of Wisdom, Arabian Tea House, Warehouse421, TAMM GovIQ, Burjeel, Fujairah Heritage Village, Maraya, UAQ Museum, Washmen, Seven Sands, Sharjah Heritage Days, Slang, Booksy, Otter (Carleton), Vagaro, Evite, Goodcall, Setmore, Taqriry, Howbout, Treatwell, Rosie, Calendly Notetaker. Also not counted: RAK Academy tours and Posh guide (didn't load), Nasamat Masfout (WAM page empty).
+
+### Sites checked today (26)
+
+UAE sites (look, feel, tone):
+1. Wanait Emirati Artisan Collective (Dubai Design Week) — https://www.dubaidesignweek.ae/marketplace/2024/wanait-emirati-artisan-collective — Shop for seven small Emirati makers (stickers, totes, towels, books). Pride in "homegrown" makers rather than symbols.
+2. Bayt Al Wakeel (Gulf News) — https://gulfnews.com/food/bayt-al-wakeel-an-emirati-restaurant-in-a-75-year-old-restored-heritage-site-that-takes-you-back-to-the-1930s-1.1623597828003 — 1935 shipping-agent house on the Creek; coral, gatch and mangrove-pole walls; sand-coloured. Heritage told through the building's materials. No booking info.
+3. Mawaheb from Beautiful People (Gulf News) — https://gulfnews.com/lifestyle/inside-mawaheb-how-one-dubai-art-studio-is-helping-people-of-determination-find-their-voice-1.500623220 — Al Quoz art studio for adults of determination, plus life-skills (using the metro) and a café. "Open for admission" but no form or contact on the page.
+4. Etihad Rail tickets (Khaleej Times) — https://www.khaleejtimes.com/uae/etihad-rail-passenger-trains-which-ticket-should-you-book-saver-value-and-flex-explained — Three plain fare levels: Saver (no changes, no refund), Value (+Dh10, seat and changes), Flex (+Dh20, also refunds). Infants free on lap; sales open 4 weeks ahead.
+5. Arabia's Wildlife Centre (Gulf News) — https://gulfnews.com/living-in-uae/ask-us/learn-about-wildlife-in-the-region-visit-arabias-wildlife-centre-where-children-enter-for-free-1.1689258281631 — Arabian leopard, oryx, wolves; under-12s free; one ticket covers the whole Desert Park; closed Tuesdays; free weekend kids' workshops.
+6. Ain Dubai social experiences — https://aindubai.com/social-experiences — Upbeat "vibes" copy; tickets valid for one date and time only; private cabins mentioned with no details; no Arabic.
+7. Mysk Al Badayer Retreat (ArchDaily) — https://www.archdaily.com/971724/mysk-al-badayer-retreat-desert-camp-wael-al-masri-planners-and-architect — Desert retreat on the Dubai–Hatta road with tents and a mosque; the page gives almost no design detail.
+8. Masfout Museum (The National) — https://www.thenationalnews.com/lifestyle/things-to-do/2026/06/26/museums-of-the-uae-masfout-ajman-hajar/ — Free fort museum telling the inland mountain story (aflaj, marble, tobacco trade) "without academic heaviness". No booking or guides.
+9. NYUAD Arts Center — https://publicprograms.nyuad.nyu.edu/en/the-arts-center.html — English first with a separate Arabic site; skip links and keyboard shortcut; members book early; newsletter is the only sign-up.
+10. Huspy AI mortgage chatbot (Arabian Business) — https://www.arabianbusiness.com/gcc/uae/huspy-launches-ai-mortgage-chatbot-in-the-uae — WhatsApp bot for rates, bank comparison, eligibility and document lists. No word on languages or a human advisor.
+11. Darbi app (App Store AE) — https://apps.apple.com/ae/app/darbi/id840100351 — Abu Dhabi journeys, Hafilat top-up, parking. Rated 2.8: card balance not visible, top-ups take ~2 h to show, routes incomplete.
+12. Repton School Dubai admissions — https://www.reptondubai.org/admissions-process — Four numbered steps (enquire, tour, register, assessment); decision by email within three working days; remote assessment for families abroad.
+13. Sir Bu Nair Festival sunrise boat tour (Visit Sharjah) — https://www.visitsharjah.com/sir-bu-nair-festival/programme/boat-tour-at-sunrise/ — Free 5:30 am island boat tour marked "register", but the page gives no registration steps or limits.
+
+Global booking and AI:
+14. Meeting.ai (App Store AE) — https://apps.apple.com/ae/app/id6478665147 — Records in person or by bot; minutes, owners per action item, a one-page "visual note"; Arabic listed; nothing on consent.
+15. When2meet (TidBITS) — https://tidbits.com/2021/01/06/when2meet-an-easier-way-to-settle-on-a-meeting-time/ — No accounts, paint your free times, darker green where more are free, hover shows who is missing. Poor on phones.
+16. HiJiffy concierge — https://www.hijiffy.com/hotel-concierge-app — No download; opened by QR or the confirmation; shows an AI notice; routes by topic to staff with context; flags unhappy guests (see gaps).
+17. Bookline (Zenchef help) — https://help.zenchef.com/hc/en-gb/articles/27480156302109-Bookline — Voice AI for restaurant calls in up to 10 European languages; hands off the hard steps to a prefilled WhatsApp link (see idea 1).
+18. Tiimo (App Store) — https://apps.apple.com/app/tiimo/id1480220328 — Visual day planner with "gentle reminders"; an ADHD user said the gentle ding was too weak, so gentle isn't always kind.
+19. Duve guest app — https://duve.com/duve-ai/hotel-guest-app/ — Browser-based, no app or account; pre-check-in with ID and payment; AI replies in 20+ languages; handoff not described.
+20. Hedy — https://hedy.ai/ai-meeting-assistant-coach/ — Live meeting coach: flags missed questions and moments to revisit, then gives to-dos (see idea 2). Consent not covered; Arabic not named.
+21. Asksuite WhatsApp — https://asksuite.com/whatsapp-integration/ — Quotes and pay links in chat; one follow-up after a quote goes unanswered for 24 h; routes humans by language.
+22. Jameda/Doctolib (German consumer federation) — https://www.vzbv.de/pressemitteilungen/doctolib-und-jameda-terminbuchung-mit-hindernissen — Listed practices with no slots, self-pay slots shown despite filters, forced accounts; vzbv says care shouldn't depend on handing health data to a company.
+23. theCut — https://thecut.co/client-features — Barber booking with recurring cuts, portfolios, direct messages, barbers who travel to you.
+24. Booking.com AI trip planner (Skift) — https://skift.com/2024/10/30/booking-coms-ai-trip-planner-got-a-big-update-heres-how-it-works — Answers questions about a property from its listing, reviews and photos; memory and handoff not mentioned.
+25. Bookafy (Capterra) — https://www.capterra.com/p/141483/Bookafy-Online-Scheduling/reviews/ — Praised for simple booking and SMS reminders; complaints: dated back end, no way to approve requests (older reviews).
+26. Sesame (PCWorld) — https://www.pcworld.com/article/3151873/sesame-ai-voice-app-is-the-best-ive-tested-thats-what-worries-me.html — Very human voice with ums and pauses; the reviewer worries realism is quietly manipulative and asks how the AI keeps saying what it is.
+
+### Unique ideas worth keeping
+
+1. **Hard steps go to one ready-filled link (كمّلها برابط).** ⭐ Best idea of the day, source re-checked.
+   - From: https://help.zenchef.com/hc/en-gb/articles/27480156302109-Bookline. Re-checked 2026-12-20: simple bookings are made during the call and a WhatsApp confirmation follows. Only when a booking has a cancellation policy or a set menu does Bookline send a WhatsApp link to finish on the restaurant's website, with name, phone, number of guests, date and time already filled in. Bigger groups trigger an email to the restaurant instead. The page doesn't say what happens if the guest never finishes.
+   - Why unique: the log has photo-to-booking and ready-checks, but not this split. Most assistants either try to do everything by voice/chat (risky for deposits and policies) or send a blank form.
+   - PHONIEX version: مساعد العنقاء finishes simple bookings in the conversation. When a step needs the person's own eyes (a deposit, a cancellation rule, an ID upload), it sends one link where everything already said is filled in, and the rule is shown in plain Emirati Arabic first. If the link isn't used, PHONIEX's own choice: at most one gentle nudge, counted in the 3 alerts, then the slot is released and a person can call back.
+2. **"Questions that didn't get an answer" in the minutes (أسئلة ما انجاوبت).**
+   - From: https://hedy.ai/ai-meeting-assistant-coach/ (live coaching flags missed questions and moments to revisit; recap has to-dos and follow-up suggestions).
+   - Why unique: the log's minutes ideas cover consent, own action items and open items before the next meeting, but not questions raised and left hanging, which are what usually cause a second meeting.
+   - PHONIEX version: no live coaching (too intrusive in a majlis). At the end, the minutes add a short list of questions asked with no answer, each with who asked; the organiser can turn any of them into an action item with an owner. Consent first, as already decided.
+
+### Gaps seen in others
+
+- Unhappy customers caught early: HiJiffy flags guests who sound upset and passes them to staff with a suggested reply. PHONIEX already hands complaints to a person; it could also hand over when someone sounds upset before they say "complaint", and tell them a person is taking over.
+- "Register" with no way to register: the Sir Bu Nair boat tour and Mawaheb admissions say sign up but give no steps; Ain Dubai mentions private cabins with no details.
+- Plain change and refund levels are rare. Etihad Rail's Saver/Value/Flex is an easy model PHONIEX could use to show any venue's rules in one line before confirming.
+- Gentle reminders can be too gentle (Tiimo): within the 3-alert limit, let people choose a stronger alert for things that matter (medicine, school pickup).
+- Very human AI voices (Sesame) make it easier to forget it's an AI; PHONIEX should keep saying so at the start of any voice or call.
+- Most hotel and restaurant AIs (Duve, Bookline, Asksuite, Booking.com) don't say when a person takes over, and none name Gulf Arabic; Bookline's 10 languages have no Arabic.
+
+Running total: 571 sites logged (30 Nov – 20 Dec).
