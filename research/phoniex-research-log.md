@@ -1412,3 +1412,71 @@ Global booking and AI:
 - The hotel and restaurant AI pages (Duve, Bookline, Asksuite, Booking.com) don't say whether the guest is told when a person takes over (Bookline doesn't describe a handover at all), and none names Gulf Arabic; Bookline names 7 of its up to 10 languages and Arabic isn't one.
 
 Running total: 571 sites logged (30 Nov – 20 Dec).
+
+## 2026-12-21 (UAE time)
+
+Note: text-only fetching again, so colours are known only where an article describes them. Many entries are news, help-centre, App Store or listing pages rather than the brand's own site, and vendor pages are the vendors' own claims. Some pages were stored copies, so details may be slightly old. Not counted (already in the log, or no page text): Mira, Ilna AI, ServiceMarket, Zayed National Museum (its new Calm Room is under gaps), Bait Elowal, Urban Company, Bayan.
+
+### Sites checked today (32)
+
+UAE sites (look, feel, tone):
+1. The Chedi Al Bait, Sharjah (The National review) — https://www.thenationalnews.com/travel/2026/06/02/the-chedi-al-bait-sharjah-review-peaceful-haven-in-heart-of-heritage-district/ — Restored family homes with wind towers, carved wooden screens and shaded courtyards. Staff greet guests with "welcome home" as they walk by. Guests with mobility needs are asked to call ahead.
+2. Kraz, Sharjah (e-architect) — https://e-architect.com/dubai/kraz-restaurant-sharjah-uae — A modern majlis in calm greys, concrete and wood; mashrabiya on ceiling and walls, breeze blocks for partial privacy, low seating, old black-and-white photos.
+3. Bayn cafe, Al Ain (The National) — https://thenationalnews.com/lifestyle/food/2024/11/05/bayn-cafe-al-ain-qasr-al-muwaiji-sheikh-khalifa — Glass building fitted around existing palms at Qasr Al Muwaiji. The name means "in between" (past and present). Local dates, eggs and milk. No booking info.
+4. Julith at Thara, Sharjah (Curly Tales) — https://curlytales.com/middle-east/food/julith-just-opened-in-sharjah-theres-a-hidden-omakase-coffee-room-behind-its-thara-cafe-too/ — Concrete, brushed aluminium and one signature blue. A hidden room where the host chooses each coffee; the article doesn't say how to reserve it.
+5. Al Ghadeer Emirati Crafts (Selvedge) — https://www.selvedge.org/blogs/journal/al-ghadeer-emirati-crafts — Non-profit; 300+ women have taken part. Sadu benches with a pixel-like modern pattern in indigo, pale ghaf green and burnt henna orange, black and white.
+6. Villa 88, the story of Al Sadu — https://www.villa88.com/know/the-enduring-story-of-al-sadu-from-bedouin-looms-to-modern-spaces/ — Lifestyle-magazine tone. Traditional dyes came from pomegranate husk, onion skin and roots; designers now carry the geometry into furniture and porcelain.
+7. Lootah Perfumes (Villa 88 interview) — https://www.villa88.com/man/meet-sultan-abdulla-chairman-of-lootah-perfumes/ — Family trade in perfume and pearls since 1957. Calm, personal voice built on a grandmother's bukhoor and scent that unfolds slowly.
+8. Ajman trade licence renewal by AI (Gulf News) — https://gulfnews.com/uae/government/ajman-launches-uaes-first-agentic-ai-service-to-renew-trade-licences-1.500618045 — In AjmanOne: warns before expiry, and if the lease has lapsed it guides that renewal first, then continues the licence by itself. Languages not stated.
+9. Jais 3 (The National) — https://www.thenationalnews.com/news/uae/2026/10/24/talking-your-language-uae-unveils-ai-tool-designed-to-master-arabic-dialects/ — Abu Dhabi speech and language models covering dialects from 19 Arab countries, with Arabic–English switching. Gulf data was limited, and Emirati isn't named.
+10. DEWA Ash'ir — https://dewa.gov.ae/en/about-us/service-guide/service-delivery-channels/ashir — Live 24/7 video chat in sign language with customer care staff, inside the DEWA app.
+11. NeyoxAI (Khaleej Times partner content) — https://www.khaleejtimes.com/kt-network/neyoxai-launches-intelligent-voice-ai-agents-in-the-uae — "Human-like" voice agents, 30+ languages including Arabic dialects. No mention of AI disclosure or handing to a person.
+12. MySyara car care (App Store AE) — https://apps.apple.com/ae/app/mysyara/id1464901742 — Doorstep wash and repair; 3.9/5; English only. Complaints: a slot cancelled about 30 minutes before for overbooking, and a rescheduling fee the customer couldn't find in the terms.
+13. The Pet Pavilion, Abu Dhabi (The National, 2023) — https://www.thenationalnews.com/lifestyle/2023/03/14/abu-dhabis-pet-pavilion-offers-grooming-a-dog-day-care-service-boarding-and-a-vet — Owners can watch grooming through windows and boarding by live camera; pick-up taxi for a fee. How to book isn't stated.
+14. Dogventure HQ, Dubai (The National, 2022) — https://thenationalnews.com/lifestyle/family/2022/06/26/dogventure-hq-new-pet-facility-opens-in-dubais-al-quoz — Vet, grooming, day care and café in one place, so owners can sit while the pet is groomed.
+15. Khor Dana farm stay, Khor Fakkan (Airbnb) — https://hr.airbnb.com/rooms/938214857208567719 — Four-bedroom farm for 15 with a pool; 5.0 from only 4 reviews. Guests mostly praise the host's quick personal replies.
+
+Global booking and AI:
+16. GeoWise delays — https://intercom.help/geowise/en/articles/8774140-handling-delays-for-sequenced-bookings-on-geowise — A mobile provider taps once when late; the app works out which later clients are affected (see idea 1).
+17. BookingKoala late arrival message — https://help.bookingkoala.com/help/enable-the-late-arrival-message-feature — Provider or office sends a one-way, editable late note to one customer. SMS needs a Twilio account.
+18. Meevo "running late" — https://docs.meevo.com/multi-location/ApptBook/MarkingClientRunningLate.htm — Staff mark a late client with an icon after the client tells them. The page mentions no message to anyone.
+19. Decisions decision log (Microsoft Teams) — https://www.meetingdecisions.com/product/decision-log?hsLang=en — Each decision is proposed, final or rejected and links to its meeting; a new one can replace an old one (see idea 2).
+20. Digital Applied, AI notes and decision records — https://www.digitalapplied.com/blog/ai-meeting-notes-decision-record — Warns that AI notes turn proposals into decisions, drop conditions ("Friday, if…") and guess owners. Leave the owner blank if nobody was named.
+21. Giftory — https://help.giftory.com/hc/en-us/articles/12919799019287-Do-I-have-to-select-a-booking-date-at-the-time-of-purchase — The buyer picks no date; the recipient activates the gift and asks for a date (see idea 3).
+22. Virgin Experience Gifts — https://help.virginexperiencegifts.com/hc/en-us/articles/4406419065105-Do-I-have-to-select-a-booking-date-at-the-time-of-purchase — Same model, but the buyer can also book on the recipient's behalf after checkout.
+23. Gemini Agent (gHacks) — https://www.ghacks.net/2026/12/15/google-launches-the-free-gemini-agent-that-runs-errands-in-gmail-calendar-and-the-web/ — Calendar, Gmail drafts and calls to businesses, with approval before important actions. Free in the US, Canada, Australia and South Korea; no UAE date.
+24. Joy Calls (GamesBeat) — https://gamesbeat.com/joy-calls-launches-nationwide-as-ai-phone-companion-for-seniors/ — Daily AI calls to seniors on any phone; family gets a mood update after each call. No Arabic; doesn't say what happens if nobody answers.
+25. CheckWell (Black Enterprise) — https://www.blackenterprise.com/ai-senior-wellness-checkwell-call/ — AI wellness calls with transcripts and recordings kept for caregivers. Consent and AI disclosure aren't addressed.
+26. Parents Booking (Software Advice) — https://www.softwareadvice.com/meetings/parents-booking-profile/ — Parents' evenings that keep to time. Complaints: sign-up fails unless names match the school record exactly.
+27. Koalendar for funeral homes — https://koalendar.com/scheduling-software-for/funeral — Kind wording for families, but automatic reminders and "follow-ups" are sold as usual, and the testimonials aren't from funeral homes.
+28. Masjidbox guide — https://masjidbox.com/blog/mosque-management-software-the-complete-guide — Prayer times update themselves from location and calculation method, Ramadan included. One-tap event sign-up with one reminder the day before.
+29. Duet make-up credits — https://intercom.help/duet-partner/en/articles/5677113-how-do-i-create-and-use-make-up-lesson-credits-in-duet — A cancelled lesson becomes a credit that expires. The page doesn't say parents can see it.
+30. WellnessLiving on make-up lessons — https://www.wellnessliving.com/blog/make-up-lessons-music-school/ — Suggests clear written rules, and offering a missed slot to a sibling so the money isn't wasted.
+31. HotDoc booking FAQs — https://support.hotdoc.com.au/hc/en-gb/articles/8956328685465-Online-Bookings-FAQs — A "blocked" patient's request goes to staff to accept or decline; a clinic can hold cancelled slots and fill them from its waiting list.
+32. Oracle Health patient portal, Get Ready — https://docs.oracle.com/en/industries/health/health-patient-portal/hppug/get-ready-pre-visit-register-confirm-arrival-visit.html — Pre-visit forms open only in a set window (for example 3 days to 30 minutes before), then the button changes to "confirm arrival".
+
+### Unique ideas worth keeping
+
+1. **One tap when you're late, and only the people affected are told (تأخير واحد، يوصل للي يهمّه).** ⭐ Best idea of the day, source re-checked.
+   - From: https://intercom.help/geowise/en/articles/8774140-handling-delays-for-sequenced-bookings-on-geowise. Re-checked 2026-12-21: the provider taps a notify button on realising they're late; GeoWise works out which later appointments are affected from the booking order and the length of the delay, and those clients get a WhatsApp message with a new estimated arrival time. The page doesn't say whether clients can reply or rebook, or whether there is a minimum delay.
+   - Why unique: the log's "تأخرت، رتب لي باقي اليوم" is for a person sorting their own day and never touches other people's bookings. "وصل عند الباب" is about the actual arrival. This one is for the business: one delay, passed down the day's queue. The other tools seen today message one customer (BookingKoala) or only show an icon (Meevo).
+   - PHONIEX version: a home salon, technician or clinic tells مساعد العنقاء «متأخرين نص ساعة». It shows the owner who is affected and the new times, and sends only after the owner's yes. Customers whose time doesn't really change hear nothing. PHONIEX's own additions: each affected customer can answer in one tap (يناسبني / غيّر الموعد / كلّموني), and the message replaces the next planned reminder, so the 3-alert limit holds.
+2. **What stands now, when a decision changes (القرار الساري).**
+   - From: https://www.meetingdecisions.com/product/decision-log?hsLang=en. Re-checked 2026-12-21: a new decision can replace an earlier one, and both stay in the log, so the team sees what stands and what it replaced. The page doesn't say whether anyone is told or whether the reason is recorded. Digital Applied separately advises a dated revision saying what it replaces and why.
+   - Why unique: the log covers open items, promises and unanswered questions, but not two sets of minutes that contradict each other. Supernormal (2026-12-17) keeps the reason a decision changed; that was noted there but never made into an idea.
+   - PHONIEX version: when new minutes clash with older ones, the assistant asks the organiser «هذا يلغي قرار ١٢ ديسمبر؟». On a yes, the old line is marked replaced, with the date and reason, and the new minutes open with a short "what changed". Asking «شو اتفقنا على القاعة؟» returns only the decision that stands. Suggestions and "only if" conditions are never written as final decisions.
+3. **Give an appointment, and let them choose the time (موعد هدية).**
+   - From: https://help.giftory.com/hc/en-us/articles/12919799019287-Do-I-have-to-select-a-booking-date-at-the-time-of-purchase. Re-checked 2026-12-21: the buyer picks no date; the recipient gets it by email, activates it and requests a date. The page doesn't say whether the price is hidden or the buyer is told when it's booked.
+   - Why unique: gift experiences are common abroad, but in the log every booking for someone else (family helper, companion) means the giver picks the time. No assistant in the log lets one person give and the other choose.
+   - PHONIEX version: «أبا أهدي أمي جلسة حنا». The mother gets a warm Emirati Arabic message naming who it's from, with no price, and picks her own time by chat or with a person's help. The giver hears once, when it's booked. If she doesn't use it, one gentle reminder and no more. Payment terms stay with the business.
+
+### Gaps seen in others
+
+- Calls to elders where nobody answers: Joy Calls and CheckWell don't explain what happens next. PHONIEX could agree this with the family beforehand (who is told, and after how long), with the elder's consent.
+- Quiet help without a form: Zayed National Museum's Calm Room needs no booking, just ask staff (https://www.thenationalnews.com/arts-culture/art-design/2026/11/03/zayed-national-museum-opens-calm-room-for-neurodivergent-visitors/). Confirmations rarely mention such things; PHONIEX could add one line when a venue has it.
+- Sign language is offered at DEWA, but none of today's booking tools mentions it. PHONIEX could note "needs sign language" once and pass it to the venue.
+- Last-minute cancellations by the business, and fees found only later (MySyara). PHONIEX should show the change rule before confirming and offer a new time in the same message when the business cancels.
+- Names that must match a record exactly lock parents out (Parents Booking). Arabic names have many English spellings, so PHONIEX should ask "is this you?" instead of refusing.
+- Emirati still isn't named: Jais 3 speaks of Gulf dialects with limited data, NeyoxAI of "regional" dialects. NeyoxAI also doesn't mention AI disclosure or handover.
+
+Running total: 603 sites logged (30 Nov – 21 Dec).
