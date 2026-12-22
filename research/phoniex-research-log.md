@@ -1480,3 +1480,58 @@ Global booking and AI:
 - Emirati still isn't named: Jais 3 speaks of Gulf dialects with limited data, NeyoxAI of "regional" dialects. NeyoxAI also doesn't mention AI disclosure or handover.
 
 Running total: 603 sites logged (30 Nov – 21 Dec).
+
+## 2026-12-22 (UAE time)
+
+Note: text-only fetching, so colours are known only where an article describes them. Many entries are news, help-centre, App Store or review pages rather than the brand's own site, and vendor pages are the vendors' own claims. Some pages were stored copies, so details may be slightly old. Not counted (no usable page text): Kayali HQ (Frameweb).
+
+### Sites checked today (27)
+
+UAE sites (look, feel, tone):
+1. Cafe Tawiq, Umm Al Quwain (Fact Magazines) — https://www.factmagazines.com/umm-al-quwain/cafe-tawiq-brings-a-touch-of-saudi-arabia-to-umm-al-quwain — Red doors, grey walls, carpets hung on the ceiling, a low-seated tent and an old gramophone. Booking only via Instagram.
+2. Mikoko, Mangrove Beach UAQ (The National, 2022) — https://www.thenationalnews.com/weekend/2022/06/03/mikoko-cafe-offers-a-slice-of-zanzibar-in-umm-al-quwain — Zanzibari woodwork and a spiral stair around a ghaf tree, by the mangroves. Staff greet in Swahili. No booking info.
+3. Al Wathba desert resort (Harper's Bazaar Arabia) — https://www.harpersbazaararabia.com/interiors/design/jumeirah-al-wathba-desert-resort-spa-a-luxury-escape-in-the-desert — Sand tones, dim golden light, handcrafted metalwork; water channels recall the falaj. Calm, home-like mood.
+4. Banyan Tree Al Wadi, RAK (Gulf Business) — https://gulfbusiness.com/iconic-hotels-banyan-tree-al-wadi/ — Tented villas over a desert reserve; the GM meets guests on arrival when he can. Leans on falcons (a cue PHONIEX avoids).
+5. Rove Meet — https://rovehotels.com/meet — Meeting rooms by request form, then a quote and deposit. Playful wording; honest small print (parking can't be reserved).
+6. Al Ain Palace Museum (Bayut) — https://www.bayut.com/mybayut/al-ain-palace-museum-guide/ — Clay and plaster, palm-frond ceilings, barjeel, an upper majlis over the gate. Free; closed Mondays; no booking mentioned.
+7. What's On, eating in RAK — https://whatson.ae/2026/07/a-beginners-guide-to-eating-well-in-ras-al-khaimah/ — Mannoor (an old creek-side café with majlis cushions and backgammon), Risers House, a pit-oven bakery. Contact is Instagram or a mobile number.
+8. Three UAE abaya labels (Gulf News) — https://gulfnews.com/lifestyle/ramadan-and-eid-abayas-2026-three-uae-labels-bringing-style-and-elegance-1.500438993 — Saintly, Boujee Line, Arod: made to order through Instagram DMs, up to 10 days.
+9. Emirati home businesses (Gulf News) — https://gulfnews.com/uae-success-stories/emirati-run-home-businesses-soar-force-behind-these-5-uae-startups-1.500271351 — Abayas, matcha, gelato, bisht: all grown on Instagram and TikTok; order handling not described.
+10. EMAR EAT home cooks app (Gulf News) — https://gulfnews.com/food/a-new-uae-food-app-giving-home-cooks-the-power-of-business-1.1617302882847 — Takes orders for home chefs, handles pick-up and delivery, helps with food licences.
+11. Emirati food entrepreneurs (Gulf News) — https://gulfnews.com/amp/story/gn-focus%2Femirati-entrepreneurs-are-shaping-the-uaes-culinary-identity-1.500769349 — Identity through ingredients (mehyawa, dates) and hospitality: Saccharose adds Emirati coffee to every order.
+12. UAE Pass document signing (Gulf News) — https://gulfnews.com/living-in-uae/ask-us/how-to-sign-government-documents-online-through-uae-pass-1.1697813484468 — Upload, place signature, tick "I've read it", password, signed notice. Single signer only.
+13. Mirror UAE (App Store) — https://apps.apple.com/us/app/mirror-uae/id6443582511 — Salons and freelancers, online or cash payment. English only, one rating.
+
+Booking, queue and AI tools (UAE, Gulf and global):
+14. respond.io, AI agents for Middle East clinics — https://respond.io/blog/ai-agents-clinics-middle-east — After-hours WhatsApp/Instagram booking; handover to reception with branch, date and time already filled. No dialect detail.
+15. ScienceSoft, AI intake in the Gulf — https://www.scnsoft.com/blog/ai-patient-intake-triage-gulf — Vendor claim: if dialect confidence drops it asks or hands off; safety rules kept outside the AI model; consent first, then booking.
+16. Skiplino — https://skiplino.com/blog/queue-management-explained-how-digital-queues-work/ — Join a queue by QR, SMS link or kiosk, wait anywhere, alert as the turn nears. Alert count not stated.
+17. Qmatic SMS queues — https://www.qmatic.com/blog/sms-queues — Text to join, check in before arriving; nothing on replying to delay or leave the queue.
+18. Dojo Bookings — https://dojo.tech/virtual-queues-bookings/ — Reservations and a QR walk-in waitlist in one system, plus deposits. How guests are told their table is ready isn't stated.
+19. Solum, confirm and reschedule by SMS — https://getsolum.com/confirm-and-reschedule-via-sms — Reply C/R/X; one follow-up if no reply, then staff reach out.
+20. LegitFit, add a person — https://support.legitfit.com/members/how-do-i-add-an-additional-person-to-my-booking — Add a second person only after your own booking; their reminders go to the email you typed.
+21. Squire (Capterra reviews) — https://www.capterra.com/p/153899/Squire-Barber-Appointment-App/reviews/ — Complaints: booking, convenience and waitlist fees on clients, app download pushed, unsubscribe that didn't stick.
+22. Medisafe Medfriend — https://help-center.medisafe.com/en/articles/8097801-what-is-a-medriend-and-how-does-the-feature-work — A chosen person is alerted only if the user ignores their own reminders (see idea 1).
+23. Todoist Ramble — https://www.todoist.com/help/articles/use-ramble-to-add-tasks-by-voice-P1Raq7vVF — Speak freely; tasks appear in a preview; "actually I meant…" fixes them before saving. Arabic supported.
+24. ChatGPT Pulse — https://openai.com/index/introducing-chatgpt-pulse/ — Researches overnight, delivers next morning; updates vanish after the day unless saved.
+25. Webex "Step away" — https://kb.wisc.edu/141173 — Mutes and hides you with a coffee-cup picture; optional auto-detect. No catch-up summary mentioned.
+26. Amazon Bee (TechRepublic) — https://www.techrepublic.com/article/news-amazon-bee-frontier-eclipse-workplace-consent/ — Wearable recorder with a light, but bystanders can't refuse; audio deleted, transcripts kept 14 days.
+27. Lilach Bullock, 30-day AI phone agent test — https://www.lilachbullock.com/ai-phone-agent-30-day-experiment/ — 214 calls; 6 callers hung up on hearing "AI", and an upset caller was missed until the word "refund".
+
+### Unique ideas worth keeping
+
+1. **If you don't answer, the one person you chose is told (إذا ما رديت، يدري اللي اخترته).** ⭐ Best idea of the day, source re-checked.
+   - From: https://help-center.medisafe.com/en/articles/8097801-what-is-a-medriend-and-how-does-the-feature-work (and https://help-center.medisafe.com/en/articles/8097832-how-do-i-add-a-medfriend). Re-checked 2026-12-22: the user gets their own reminders first; only if no action is taken, the Medfriend is notified 30 minutes after the user's last reminder (1 hour after the scheduled time), and this timing can't be changed. The Medfriend can only view, not edit. The user sends the invite and the Medfriend connects with a code. The pages don't say how many reminders the user gets, or whether the user can choose what is shared.
+   - Why unique: the log's family helper (وكيل العائلة) acts on someone's behalf, and "Done means quiet" stops reminders, but nothing passes an ignored reminder to a backup person. Yesterday's gap (elder calls nobody answers) named the problem with no source; Medisafe shows the order clearly.
+   - PHONIEX version: only for reminders the user marks مهم, the user picks one person in advance, and that person accepts. If the user ignores all their alerts, the chosen person gets one short message (e.g. «أم سالم ما أكدت موعد العصر، تبا تتطمن عليها؟»), with no details beyond the appointment. PHONIEX's own additions: the user can choose the waiting time, the backup message counts inside the 3-alert limit, and the user is told afterwards who was informed.
+
+### Gaps seen in others
+
+- Saying "I'm an AI" lost callers in the Bullock test. PHONIEX could make the disclosure warm and offer a person in the same sentence («أنا مساعد العنقاء، ذكاء اصطناعي. تبا أكمل معك ولا أوصلك بحد من الفريق؟»).
+- Queue tools (Skiplino, Qmatic, Dojo) don't let people reply to step back a place or leave; PHONIEX could offer «أخّرني دور» or «طلعني» in the "nearly your turn" message.
+- Fees on top of fees (Squire) and unsubscribes that don't stick: PHONIEX should show any fee before confirming, and a "stop" must stop.
+- Adding a companion (LegitFit) sends their reminders to whatever email was typed, unchecked. PHONIEX should ask the companion once before messaging them.
+- Bee lights up but bystanders can't say no; PHONIEX's consent-first minutes already cover this, and it is worth saying so clearly on the site.
+- Small Emirati home businesses (abayas, gelato, home cooks) still run orders by Instagram DM with no booking tool, which is a clear audience for PHONIEX in Arabic.
+
+Running total: 630 sites logged (30 Nov – 22 Dec).
