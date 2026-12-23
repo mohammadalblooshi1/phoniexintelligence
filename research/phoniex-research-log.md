@@ -1539,3 +1539,61 @@ Booking, queue and AI tools (UAE, Gulf and global):
 - Small Emirati home businesses (abayas, gelato, home cooks) still run orders by Instagram DM with no booking tool, which is a clear audience for PHONIEX in Arabic.
 
 Running total: 630 sites logged (30 Nov – 22 Dec).
+
+## 2026-12-23 (UAE time)
+
+Note: text-only fetching, so colours are known only where a page states them. Many entries are directory, news, help-centre or review pages rather than the brand's own site, and vendor pages are the vendors' own claims. Fetched but not counted (weaker or empty): UCLH earlier-appointment offers, Swale hall provisional booking, My Music Staff, EasyHall, BoardSpace, Saudi MOJ appointments, Hyprnote, WAM Liwa festival registration.
+
+### Sites checked today (28)
+
+UAE sites (look, feel, tone):
+1. UAQ Chamber, Business Women Council membership — https://uaqchamber.ae/uaq-business-women-council-membership/ — Formal service card (Arabic at /ar/): documents, no fee, submit, approval, membership in 1 working day. WhatsApp group link, no phone.
+2. HealthFinder, Khorfakkan Specialized Dental Center — https://healthfinder.ae/listings/khorfakkan-specialized-dental-center-%d9%85%d8%b1%d9%83%d8%b2-%d8%ae%d9%88%d8%b1%d9%81%d9%83%d8%a7%d9%86-%d8%a7%d9%84%d8%aa%d8%ae%d8%b5%d8%b5%d9%8a-%d9%84%d8%b7%d8%a8-%d8%a7%d9%84%d8%a3%d8%b3%d9%86 — Unclaimed listing; the request form asks for severity but only reaches clinics that pay for it.
+3. Medarabia, Medlene Dental Center Fujairah — https://m.edarabia.com/medlene-dental-center-fujairah-uae/ — Promotional listing with a "show number" button; claims 3 reviews, shows 1.
+4. Emarat Al Youm, Hamdan bin Mohammed Heritage Centre workshops — https://www.emaratalyoum.com/life/culture/2023-03-12-1.1727250 — Doll-making and talli workshops for schoolgirls; no sign-up route.
+5. Swat Transport, Ajman Museum page — https://www.swattransport.ae/?p=15978 — Search-bait page with a "contact for booking" heading and no contact at all.
+6. Al Bayan, UAQ Women's Association — https://www.albayan.ae/news/uae/1562020 — 18 family programmes and attendance counts, but no way to register.
+7. Discover Liwa Retreat (Jotform) — https://form.jotform.com/263210959739467 — English-only form asking each child's age up front; transport only for 4+ people; no terms or cancellation policy.
+8. ToursByLocals, Emirati guide in Al Dhafra — https://www.toursbylocals.com/tours/united-arab-emirates/abu-dhabi/tour-details/visit-the-astonishing-city-of-al-dhafrah---abu-dhabi-western-region-664d245217832fdc0dc00040 — Timed itinerary (Liwa date farms, Moreeb), max 5 guests, Arabic/English, deposit now and the rest later.
+9. Arabiers, Empty Quarter overnight camp — https://www.arabiers.com/liwa/empty-quarter-overnight-camping — Book by WhatsApp with date and group size; priced per 4x4; no weather policy.
+10. Halalbooking, Hatta Guest House — https://halalbooking.com/en/hatta-guest-house/p/347383 — Halal-first details spelled out; asks late arrivals to message ahead; fees listed, cancellation not.
+11. magicpin, Bkd café, Kalba Heritage — https://magicpin.com/uae/Kalba/Kalba-Heritage/Restaurant/Bkd/store/2268082/ — UAE phone but enquiry WhatsApp on a foreign number; contradictory voucher terms.
+12. Sharjah Municipality, Older Persons Day — https://portal.shjmun.gov.ae/en/MediaCenter/News/Pages/Sharjah-Municipality-Marks-the-International-Day-of-Older-Persons-.aspx — Fast track for elders, golf carts from car park to counters (old page, 2017).
+13. Raftel, UAE WhatsApp AI co-pilots — https://raftel-landing.pages.dev/ — Warm off-white (#F0EDE4); replies in the customer's language; owner can take over any chat; refunds need the owner's yes. Doesn't say if customers are told it's an AI.
+14. Fujairah Police customer services guidebook (PDF) — https://fujairahpolice.gov.ae/Pages/Open_Data/customer_services_guidebook.pdf — Each service lists time, fee, documents and steps; community services include social field visits only with the homeowner's prior approval.
+
+Booking, scheduling and AI tools (UAE, Gulf and global):
+15. TotalDrive pupil app — https://totaldrive.freshdesk.com/support/solutions/articles/80001094537-pupil-app-overview — Instructor sends out lesson gaps, first come first served; pupils see pick-up and drop-off points.
+16. MATCHI split payment — https://matchiplayers.zendesk.com/hc/en-gb/articles/15136714768157-Split-Payment-How-it-works — Booker's card holds the other players' shares; no rule for invitees who never answer.
+17. CloudBridal alterations — https://cloudbridal.com/features/alterations — Each alteration has its own seamstress and status; a staff report lists customers by event date beside their next fitting.
+18. Nightingale Dubai home blood test — https://nightingaledubai.com/blood-test-at-home-dubai — Book by phone/WhatsApp/form, nurse comes home; fasting instructions only after booking; two different prices on the page.
+19. SIRI Denmark citizen-centre booking — https://nyidanmark.dk/en-GB/News-Front-Page/2026/01/New-functionality-when-booking-appointments-with-SIRI — Change the time and number of applicants from the confirmation email link; adding people isn't guaranteed.
+20. Volkswagen NZ Service Cam — https://www.volkswagen.co.nz/en/owners-and-servicing/service-cam.html — Technician sends a video of extra work with a price; nothing is done until the customer accepts.
+21. DaySmart Pet vaccinations — https://help.daysmartpet.com/en/articles/9301492-master-vaccination-overview — Expiring vaccines flagged 3 months ahead, but to staff only, not owners.
+22. TutorBird reviews (Capterra) — https://www.capterra.com/p/181623/TutorBird/reviews/?page=4 — Complaints: manual time zones, flaky calendar sync, no attachments on notes to parents.
+23. Dar Al-Arqam mosque, nikah booking — https://dar-alarqam.squarespace.com/nikah — Request 21+ days ahead, confirmation in 2 working days; guardian and two witnesses must attend.
+24. PartySpace Hold the Date — https://partyspace.com/holdthedate/faq — Pay a small fee to hold one date per venue for 72 hours; charged only if the venue accepts.
+25. Maroo, how wedding pros handle soft holds — https://www.maroo.us/blogs/heres-how-wedding-pros-are-handling-soft-holds — Venues and vendors describe hold lengths and first right of refusal (see idea 1).
+26. ROLLER tentative bookings — https://mysupport.roller.software/docs/streamline-booking-processes-with-tentative-bookings — Staff hold a space with a pay-by link; staff alerted 24 h before expiry; unpaid holds are released and the guest emailed.
+27. eDynamix online check-in — https://www.edynamix.com/online-check-in — Before a car service, work the customer turned down last time is shown again with photos and can be added (see idea 2).
+28. Basma by BrainSAIT — https://basma-app.pages.dev/ — Arabic-first voice/WhatsApp booking for Saudi clinics with live insurance eligibility checks; no human handover mentioned.
+
+### Unique ideas worth keeping
+
+1. **Your held date is never given away without asking you first (حجزك المبدئي، ما نعطيه غيرك قبل لا نسألك).** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.maroo.us/blogs/heres-how-wedding-pros-are-handling-soft-holds. Re-checked 2026-12-23: Four Seasons Philadelphia holds a date up to 2 weeks unless another party shows interest sooner, then contacts the couple and gives them 1–2 days to use their first right of refusal. Le Reve Films also gives the first client first right of refusal and talks to them about other inquiries. Montage says it never releases a date without writing to the couple first. Freelancer Sophie Landry tells the first party about a second offer so they can confirm or let it go. The page doesn't say how the couple is contacted (channel), and these are individual vendors' habits, not a product feature.
+   - Why unique: the log's tentative bookings and "say request until it really is a booking" cover the host accepting or the guest paying; ROLLER and PartySpace simply expire holds. Nothing in the log protects the first person when a second request arrives.
+   - PHONIEX version: for halls, majlis, wedding and event venues, a provisional hold stays quiet until someone else asks for the same date. Then the holder gets one message with a clear deadline («فيه أحد يبا نفس اليوم، تبا تثبّت حجزك قبل باچر العصر؟»), counted in the 3-alert limit. If they don't reply, a person from the venue calls before the date is released; it is never released silently.
+2. **What you put off last time comes back at the next booking, once (اللي أجلته المرة اللي طافت).**
+   - From: https://www.edynamix.com/online-check-in (pre-visit check-in shows work not sold at the last health check, with its photos and videos, for the customer to add). The page doesn't say how often it's offered again.
+   - Why unique: nothing in the log carries a provider's earlier suggestion into the next booking.
+   - PHONIEX version: items the user said "later" to (from notes or minutes) appear once, inside the next booking with the same place, never as a separate reminder.
+
+### Gaps seen in others
+
+- Directory "booking" forms that may never reach the clinic (HealthFinder) and listings with mismatched reviews or foreign WhatsApp numbers. PHONIEX should say plainly who actually receives a request.
+- What happens when nobody answers is rarely stated (MATCHI invitees, ROLLER guests get no warning before a hold expires).
+- Key instructions come late (Nightingale fasting rules after booking); DaySmart warns staff, not owners. PHONIEX can put "what to prepare" in the confirmation itself.
+- Desert, Liwa and Hatta bookings are English-only with no cancellation or weather terms, and community associations publish attendance but no way to register: a clear Arabic-first opening for PHONIEX.
+
+Running total: 658 sites logged (30 Nov – 23 Dec).
