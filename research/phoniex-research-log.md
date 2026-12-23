@@ -30,6 +30,10 @@ Not kept on the shortlist: the 2026-12-05 ideas (Mohammad did not like them) and
 - **Ramadan timing that follows Iftar (مواعيد على الفطور).** Times booked relative to Iftar or Suhoor, adjusted daily to Maghrib. No reminders around Iftar. Source: TableCheck UAE Ramadan guide. (Log 2026-12-09)
 - **A home visit the host can share (زيارة في البيت مع الأهل).** One home booking with family members added. The provider gets the head count but not the guests' numbers. Source: Nabrman home abaya fittings. (Log 2026-12-09)
 
+**Liked by Mohammad (2026-12-23), not yet built.** Do not suggest these again in later runs.
+- **One invitation, each guest sees only their nights (ليالينا).** One occasion with several nights (ملچة، ليلة الحنة، العرس); the host ticks who is invited to which night, each guest's link shows only their nights, replies are per night, and reminders stay within 3 alerts in total. Source: Zola guest list (re-checked; the page doesn't say whether other events are hidden, so hiding them is PHONIEX's choice). (Log 2026-12-19)
+- **The whole family moves up together, or not at all (العايلة كاملة).** A family on a waitlist is offered a place only when there are enough seats for everyone together, and accepts with one message (counted in the 3 alerts). Source: Meetup event waitlist. (Log 2026-12-19)
+
 ---
 
 ## 2026-11-30 (UAE time; the run fired just before the 1–13 Dec period)
