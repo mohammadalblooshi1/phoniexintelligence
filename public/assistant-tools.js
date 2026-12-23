@@ -1,7 +1,8 @@
 /* PHONIEX assistant tools (loaded after the main script of assistant.html).
    Renewals, ready-check, evening message, at your pace, activity log, family helper,
    minutes "each person's part", request vs confirmed, what I know, parked registrations,
-   Friday hours and "hand a task to someone". Everything stays on this device (localStorage). */
+   Friday hours, "hand a task to someone", a check-in person if you don't answer, the fee/change rule on
+   booking requests and "talk to a person". Everything stays on this device (localStorage). */
 (function () {
 'use strict';
 const A = window.PHX_A; if (!A) return;
@@ -111,7 +112,7 @@ window.PHX_onSave = function () {
   snap = now; counts();
 };
 window.PHX_onFire = function (it) { addLog({ act: 'fired', type: it.type, title: (it.data && it.data.title) || it.title }); };
-const TYPE_N = { reminder: ['reminder', 'تذكير'], appointment: ['appointment', 'موعد'], note: ['note', 'ملاحظة'], form: ['form', 'نموذج'], request: ['request tracker', 'متابعة طلب'], renewal: ['renewal', 'تجديد'], parked: ['parked registration', 'تسجيل ينتظر'], handed: ['handed task', 'مهمة لشخص'], evening: ['evening message', 'رسالة الليل'] };
+const TYPE_N = { reminder: ['reminder', 'تذكير'], appointment: ['appointment', 'موعد'], note: ['note', 'ملاحظة'], form: ['form', 'نموذج'], request: ['request tracker', 'متابعة طلب'], renewal: ['renewal', 'تجديد'], parked: ['parked registration', 'تسجيل ينتظر'], handed: ['handed task', 'مهمة لشخص'], evening: ['evening message', 'رسالة الليل'], buddy: ['check-in person', 'اللي يتطمن عليك'] };
 const ACT_N = { created: ['Created', 'سويت'], note: ['Saved', 'حفظت'], edited: ['Edited', 'عدّلت'], deleted: ['Deleted', 'مسحت'], fired: ['Sent a reminder for', 'أرسلت تنبيه عن'], undo: ['Undid', 'تراجعت عن'] };
 function canUndo(e) {
   if (e.undone || !e.itemId) return false;
@@ -403,6 +404,11 @@ function apptExtras(el, k, o, sync, draw) {
       h += `<p class="xmut">${L('Companion: ', 'المرافق: ') + (f.companion === 'me' ? L('you', 'أنت') : f.companion ? esc(f.companion) : L('none', 'محد'))}</p>`;
     }
   }
+  /* fees and change rule, asked before the place confirms */
+  if (st === 'sent') h += `<div class="xrow"><label>${L('Fee, deposit or change rule (ask the place before they confirm)', 'الرسوم أو العربون أو شرط التغيير (اسأل المكان قبل لا يأكدون)')}<input class="xin" data-xk="terms" maxlength="140" dir="auto" value="${esc(o.terms || '')}" placeholder="${L('e.g. AED 50 deposit, free change up to 24 h before', 'مثلاً: عربون 50 درهم، التغيير مجاني لين قبل 24 ساعة')}"></label></div>`;
+  else if (o.terms) h += `<p class="xmut" dir="auto">${L('Fee and change rule: ', 'الرسوم وشرط التغيير: ') + esc(o.terms)}</p>`;
+  /* someone who checks on you if you don't answer (إذا ما رديت، يدري اللي اخترته) */
+  if (st === 'confirmed') h += buddyHtml(o);
   box.innerHTML = h;
   const row = el.querySelector('.row'); row ? el.insertBefore(box, row) : el.append(box);
   box.addEventListener('click', e => {
@@ -410,8 +416,65 @@ function apptExtras(el, k, o, sync, draw) {
     if (e.target.closest('[data-xfri]')) { o.time = '14:00'; sync(); draw(); return; }
     const c = e.target.closest('[data-xc]'); if (c) { f.asked = true; f.companion = c.dataset.xc; sync(); draw(); return; }
     if (e.target.closest('[data-xcadd]')) { const v = clip(box.querySelector('[data-xcname]').value, 40); if (!v) return; f.asked = true; f.companion = v; sync(); draw(); return; }
+    const bd = e.target.closest('[data-bd]'); if (bd) { buddyAct(o, bd.dataset.bd); sync(); draw(); }
   });
-  box.addEventListener('change', e => { if (e.target.dataset.xk === 'noReplyBy') { o.noReplyBy = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(e.target.value) ? e.target.value : ''; o.noReplyDone = false; sync(); } });
+  box.addEventListener('input', e => {
+    if (e.target.dataset.bk !== 'name' || !o.buddy) return;
+    o.buddy.name = clip(e.target.value, 40); sync();
+    const go = box.querySelector('[data-bd="ask"]'); if (go) go.disabled = !o.buddy.name;
+    const nt = box.querySelector('.xnote[data-bprev]'); if (nt) nt.textContent = o.buddy.name ? buddyAsk(o) : '';
+  });
+  box.addEventListener('change', e => {
+    const k = e.target.dataset.xk;
+    if (k === 'noReplyBy') { o.noReplyBy = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(e.target.value) ? e.target.value : ''; o.noReplyDone = false; sync(); }
+    if (k === 'terms') { o.terms = clip(e.target.value, 140); sync(); }
+    if (e.target.dataset.bk === 'name') return; /* handled on input, so the Ask button keeps working */
+    const bk = e.target.dataset.bk;
+    if (bk && o.buddy) { o.buddy[bk] = bk === 'wait' ? (BUDDY_WAIT.includes(+e.target.value) ? +e.target.value : 60) : clip(e.target.value, bk === 'phone' ? 20 : 40); sync(); draw(); }
+  });
+}
+
+/* ---------- check-in person: told only if you don't answer ----------
+   PHONIEX can't message anyone by itself, so the agreement is made up front:
+   1) you ask one person by WhatsApp (they must agree), 2) at the time you get one prompt to send them "done ✓",
+   3) if no "done ✓" reaches them by the agreed time, they check on you. One alert is used for the prompt,
+   so the appointment keeps at most 3 alerts in all. */
+const BUDDY_WAIT = [30, 60, 120];
+const startMs = o => Date.parse((o.date || '') + 'T' + (o.time || '09:00') + ':00+04:00');
+const buddyBy = o => startMs(o) + ((o.buddy && o.buddy.wait) || 60) * 6e4;
+function buddyAsk(o) {
+  const b = o.buddy, me = userName(), when = fmtWhen(startMs(o)), by = fmtWhen(buddyBy(o));
+  return AR_ON ? `السلام عليكم ${b.name}. أنا مساعد العنقاء، مساعد ذكي (AI)، أكتب عن ${me || 'اللي أرسل لك هالرسالة'}. عنده موعد «${o.title || ''}» ${when}. إذا ما وصلتك منه رسالة «تم ✓» لين ${by}، يا ريت تتطمن عليه. توافق؟ رد بـ«موافق» أو «ما أقدر».`
+    : `Hello ${b.name}. I'm PHONIEX AI, an AI assistant, writing for ${me || 'the person who sent you this'}. They have "${o.title || ''}" on ${when}. If you don't get a "done ✓" message from them by ${by}, please check on them. Is that OK? Reply "yes" or "can't".`;
+}
+const toAr = n => (/^[\u0600-\u06FF]/.test(n || '') ? 'ل' : 'لـ') + n;
+const buddyOk = o => AR_ON ? `تم ✓ ${o.title || ''}. كل شي تمام، مشكور يا ${o.buddy.name}.` : `Done ✓ ${o.title || ''}. All fine, thank you ${o.buddy.name}.`;
+const openWa2 = (phone, text) => window.open('https://wa.me/' + waNum(phone) + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+function buddyHtml(o) {
+  const b = o.buddy;
+  const head = `<p class="d" style="margin-top:12px;color:#fff"><b>${L('If you don’t answer', 'إذا ما رديت')}</b></p>`;
+  if (!b) return head + `<p class="xmut">${L('Pick one person who checks on you only if you don’t answer. Nobody else is told.', 'اختر شخص واحد يتطمن عليك بس إذا ما رديت. محد غيره يدري.')}</p><div class="xrow"><button type="button" class="btn ghost sm" data-bd="add">${L('+ Add someone', '+ ضيف شخص')}</button></div>`;
+  const nm = esc(b.name || ''), by = fmtT(new Date(buddyBy(o) + 4 * 36e5).toISOString().slice(11, 16));
+  if (!b.state) return head + `<div class="grid2" style="margin-top:6px"><label>${L('Name', 'الاسم')}<input class="xin" data-bk="name" value="${nm}" maxlength="40" dir="auto" placeholder="${L('e.g. Salem', 'مثلاً: سالم')}"></label>
+    <label>${L('Phone (optional)', 'الرقم (اختياري)')}<input class="xin" type="tel" inputmode="tel" data-bk="phone" value="${esc(b.phone || '')}" maxlength="20" dir="ltr" placeholder="05x xxx xxxx"></label>
+    <label style="grid-column:1/-1">${L('They check on you if no “done ✓” arrives', 'يتطمن عليك إذا ما وصلته «تم ✓»')}<select class="xin" data-bk="wait">${BUDDY_WAIT.map(w => `<option value="${w}" ${w === b.wait ? 'selected' : ''}>${w === 30 ? L('30 min after the time', 'بعد الموعد بنص ساعة') : w === 60 ? L('1 hour after the time', 'بعد الموعد بساعة') : L('2 hours after the time', 'بعد الموعد بساعتين')}</option>`).join('')}</select></label></div>
+    <div class="xnote" dir="auto" data-bprev ${b.name ? '' : 'hidden'}>${b.name ? esc(buddyAsk(o)) : ''}</div>
+    <div class="xrow"><button type="button" class="btn sm" data-bd="ask" ${b.name ? '' : 'disabled'}>${L('Ask them first (WhatsApp)', 'اسأله أول (واتساب)')}</button><button type="button" class="btn ghost sm" data-bd="rm">${L('Remove', 'شيل')}</button></div>
+    <p class="xmut">${L('I can’t message anyone by myself. You send this once; they must agree. Only the title and time are shared.', 'ما أقدر أرسل لأحد بروحي. أنت ترسلها مرة وحدة، ولازم يوافق. أشارك العنوان والوقت بس.')}</p>`;
+  if (b.state === 'asked') return head + `<p class="d"><span class="pill2 wait">${L('Waiting for ', 'ننتظر ') + nm + L(' to agree', ' يوافق')}</span></p>
+    <div class="xrow"><button type="button" class="btn sm" data-bd="agreed">${nm + L(' agreed', ' وافق')}</button><button type="button" class="btn ghost sm" data-bd="rm">${nm + L(' can’t', ' ما يقدر')}</button><button type="button" class="btn ghost sm" data-bd="ask">${L('Open WhatsApp again', 'افتح الواتساب مرة ثانية')}</button></div>
+    <p class="xmut">${L('Until they agree, nothing changes in your reminders.', 'لين يوافق، تذكيراتك ما تتغير.')}</p>`;
+  return head + `<p class="d"><span class="pill2 ok">${b.okSent ? L('“Done ✓” sent to ', 'وصلته «تم ✓»: ') + nm : nm + L(' checks on you if no “done ✓” by ', ' يتطمن عليك إذا ما وصلته «تم ✓» لين ') + esc(by)}</span></p>
+    <div class="xrow">${b.okSent ? '' : `<button type="button" class="btn sm" data-bd="ok">${L('Send ' + nm + ' “done ✓”', 'أرسل ' + esc(toAr(o.buddy.name)) + ' «تم ✓»')}</button>`}<button type="button" class="btn ghost sm" data-bd="rm">${L('Stop this', 'وقّفها')}</button></div>
+    <p class="xmut">${L('At the time you get one message to send “done ✓”. It is one of this appointment’s 3 alerts.', 'وقت الموعد يوصلك تنبيه واحد ترسل فيه «تم ✓». وهو واحد من 3 تنبيهات حق هالموعد.')}</p>`;
+}
+function buddyAct(o, a) {
+  if (a === 'add') { o.buddy = { name: '', phone: '', wait: 60, state: '' }; return; }
+  if (a === 'rm') { delete o.buddy; return; }
+  const b = o.buddy; if (!b) return;
+  if (a === 'ask' && b.name) { openWa2(b.phone, buddyAsk(o)); if (!b.state) { b.state = 'asked'; addLog({ act: 'created', type: 'buddy', title: b.name + ' · ' + (o.title || '') }); } return; }
+  if (a === 'agreed') { b.state = 'agreed'; b.okSent = false; b.prompted = false; return; }
+  if (a === 'ok') { openWa2(b.phone, buddyOk(o)); b.okSent = true; }
 }
 window.PHX_cardx = apptExtras;
 
@@ -420,6 +483,8 @@ const eveAt = d => Date.parse(d + 'T' + S.evening.time + ':00+04:00');
 window.PHX_alerts = function (it, s, alerts) {
   const o = it.data || {};
   if (it.type === 'appointment' && o.status === 'sent') return [];
+  /* with a check-in person, the "send done ✓" prompt at the time is one of the 3 alerts */
+  if (it.type === 'appointment' && o.buddy && o.buddy.state === 'agreed' && !o.buddy.okSent) alerts = alerts.filter(a => a > 0).sort((a, b) => a - b).slice(0, 2);
   if (!S.evening.on) return alerts;
   const day = uaeYmdOf(s.getTime()), prev = addDays(day, -1);
   if (eveAt(prev) < (it.at || 0)) return alerts;
@@ -462,6 +527,14 @@ function tick() {
       sys(() => { o.noReplyDone = true; }); dirty = true;
       notify(L('No reply yet: ', 'ما ردوا للحين: ') + (o.title || ''), L('They haven’t confirmed. Chase them, or find another place?', 'للحين ما أكدوا. نتابع معاهم، ولا ندور مكان ثاني؟'), 'nr-' + it.id, () => A.showSaved('appointment'));
       addLog({ act: 'fired', type: 'appointment', title: o.title });
+    }
+    const b = o.buddy;
+    if (it.type === 'appointment' && o.status !== 'sent' && b && b.state === 'agreed' && !b.okSent && !b.prompted && now >= startMs(o) && now < buddyBy(o)) {
+      sys(() => { b.prompted = true; }); dirty = true;
+      const by = fmtT(new Date(buddyBy(o) + 4 * 36e5).toISOString().slice(11, 16));
+      notify(L('Now: ', 'الحين: ') + (o.title || ''), L('Tap to send ' + b.name + ' “done ✓” before ' + by + '. If it doesn’t arrive, they will check on you.', 'اضغط ترسل ' + toAr(b.name) + ' «تم ✓» قبل ' + by + '. إذا ما وصلته، بيتطمن عليك.'), 'bd-' + it.id,
+        () => { openWa2(b.phone, buddyOk(o)); sys(() => { b.okSent = true; }); counts(); });
+      addLog({ act: 'fired', type: 'buddy', title: b.name + ' · ' + (o.title || '') });
     }
   });
   if (S.evening.on) {
@@ -654,6 +727,14 @@ const ADD_REN_RE = /(add|new)\s+(a\s+)?renewal|(ضيف|اضيف|أضيف|ابا 
 const EXP_RE = /expire|expires|expiry|expiring|renew|تنتهي|ينتهي|بتنتهي|بينتهي|انتهاء|تخلص|يخلص|تجديد|جدد/i;
 const PARK_RE = /(لين|لما|until|till|when (she|he|they)('s| is| turns?)|\bpark\b|يصحى|ينتظر|wake)/i;
 const REG_RE = /(سجل|تسجيل|register|registration|enrol|sign\s+\w+\s+up)/i;
+/* a person, not the AI: say it plainly and offer one straight away */
+const PERSON_RE = /\b(talk|speak|chat)\s+(to|with)\s+(a\s+)?(real\s+)?(person|human|someone|somebody|agent|staff)\b|\b(real|actual)\s+(person|human)\b|^(a\s+)?human( please)?$|(ابا|أبا|ابغى|أبغى|ابي|أبي|ودي)\s*(اكلم|أكلم|اتكلم|أتكلم|احاتي|أحاتي)\s*(ويا|مع)?\s*(شخص|انسان|إنسان|حد|أحد|موظف|بشر)|(كلمني|خل|خلي)\s*(شخص|أحد|حد|موظف)|^(شخص|موظف|انسان|إنسان)( لو سمحت)?$/i;
+function personAnswer() {
+  return { type: 'answer', _person: true,
+    reply: L('Of course. I’m PHONIEX AI, an AI assistant, not a person, so let me get you to someone from the PHONIEX team. Pick a time below and a person will meet you. If this is an emergency, call 999 (police) or 998 (ambulance) now.',
+      'أكيد. أنا مساعد العنقاء، مساعد ذكي (AI) مب إنسان، فخلني أوصلك بأحد من فريق PHONIEX. اختر وقت تحت، وبيكلمك شخص. وإذا الموضوع طارئ، اتصل الحين على 999 (الشرطة) أو 998 (الإسعاف).'),
+    suggestions: AR_ON ? ['لا، كمّل ويايه أنت'] : ['No, carry on with you'] };
+}
 window.PHX_pre = function (text, kind) {
   const t = norm(text), low = t.toLowerCase();
   if (wiz && A.cur && wiz.chat === A.cur.id) {
@@ -661,6 +742,7 @@ window.PHX_pre = function (text, kind) {
     return wizNext(text);
   }
   wiz = null;
+  if (t.length < 90 && !/^(note|remind|ملاحظة|ملاحظه|ذكرني)/i.test(low) && PERSON_RE.test(low)) return personAnswer();
   if (kind && kind !== 'appointment') return null;
   if (RC_RE.test(low)) return { type: 'readycheck', reply: L('Before we start, here is what is usually needed. Tick what you have.', 'قبل لا نبدأ، هذا اللي يحتاجونه عادةً. علّم على اللي عندك.'), readycheck: { key: pickRC(t) } };
   const isRemind = /^(remind|ذكرني|ذكريني|فكرني|نبهني)/i.test(low), isBook = BOOK_RE.test(low);
@@ -721,6 +803,11 @@ window.PHX_msg = function (body, m) {
   if (r.type === 'parked' && r.parked) body.append(parkCard(r.parked, m));
   if (r.type === 'hand' && r.hand) body.append(handCard(r.hand, m));
   if (r.type === 'answer' && r.reply) minutesPart(body, m);
+  if (r._person) {
+    const box = document.createElement('div'); box.className = 'row';
+    box.innerHTML = `<a class="btn" href="index.html">${L('Book a time with a person', 'احجز وقت ويا شخص')}</a><a class="btn ghost" href="tel:999">${L('Call 999', 'اتصل 999')}</a>`;
+    body.append(box);
+  }
   if (Array.isArray(r._mem) && r._mem.length && MEM.on) {
     const box = document.createElement('div'); box.className = 'xnote';
     box.innerHTML = `<b>${L('Shall I remember this?', 'أتذكر هذا؟')}</b>` + r._mem.map((c, i) => `<div class="xrow"><span dir="auto" style="flex:1 1 150px">${esc(c.text)}</span><button type="button" class="btn sm" data-mk="${i}">${L('Remember', 'تذكّر')}</button><button type="button" class="btn ghost sm" data-mn="${i}">${L('No', 'لا')}</button></div>`).join('');
