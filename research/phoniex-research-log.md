@@ -1597,3 +1597,58 @@ Booking, scheduling and AI tools (UAE, Gulf and global):
 - Desert, Liwa and Hatta bookings are English-only with no cancellation or weather terms, and community associations publish attendance but no way to register: a clear Arabic-first opening for PHONIEX.
 
 Running total: 658 sites logged (30 Nov – 23 Dec).
+
+## 2026-12-24 (UAE time)
+
+Note: text-only fetching, so colours and fonts were not visible. The log already covers most well-known names, so today went further into niche tour, class and school tools and smaller UAE places. Many entries are directory, review, help-centre or vendor pages; vendor pages are the vendors' own claims. Fetched but not counted because already in the log: Justlife, Okadoc, Vagaro, Treatwell, Slang.ai, Goodcall, Otter, Setmore, Booksy, Mindbody, OpenTable, Lucidya, HeyBreez, TAMM GovIQ, Qasr Al Watan, Burjeel (Medeor shows the same FAQ), Al Fanar, Daan Coffee, Hatta Honeybee Garden, Arabia's Wildlife Centre, Sharjah Ladies Club. Fetched but empty: ALWADI Chalet Khorfakkan (blocked page), Momoyoga features (blank).
+
+### Sites checked today (25)
+
+UAE sites (look, feel, tone, process):
+1. DCT Abu Dhabi Circular 6/2024, wedding registration (PDF) — https://dct.gov.ae/DataFolder/Circulars/Circular%206_2024_%20Event%20Registration%20for%20Domestic%20&%20International%20Weddings.pdf — Hotels and halls must register every wedding at least 3 working days ahead (guest count, couple's nationality, rooms). No fee; local performers need no permit.
+2. ADDCD volunteering FAQ — https://addcd.gov.ae/Licensing-Services/Volunteering-in-Abu-Dhabi/FAQs — Teams of 5+ get licensed; the leader invites founding members from the platform; the organiser uploads and approves each volunteer's hours afterwards. Under-18s need written guardian consent.
+3. Nafis registration guide (Informa/Tawdheef) — https://informaconnect.com/tawdheef/article/nafis-and-your-career-everything-uae-nationals-need-to-know/ — Four steps: sign in as Emirati, UAE PASS, complete profile, accept terms. Short and encouraging.
+4. Delma Museum (Visit Abu Dhabi) — https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/delma-museum — Pearl merchant's house with majlis, wind tower and date presses. Free entry; the real booking is the 90-minute ferry from Jebel Dhanna, and the page plans the day around ferry times.
+5. Darb Al Asayel private Kalba–Khorfakkan tour (Pelago) — https://www.pelago.com/en/activity/ps2xor7xc-full-day-private-tour-in-kalba-mangroves-and-khor-fakkan-dubai — Arabic/English guides, lunch at Al Suhub rest area; page shows "USD 0" and no pick-up point.
+6. Travel Saga, UAQ Mangroves tour — https://travelsaga.com/tour/umm-al-quwain-mangroves — Day out with picnic, kayak and barbecue, max 10; best months listed, but no tide notes and no cancellation terms.
+7. Nemo Diving Center, Dibba (PADI Travel) — https://travel.padi.com/dive-trip/dubai/half-day-dive-trip-18501/ — Instant booking, then a final confirmation email within 24 h; bring Emirates ID or passport; sites picked on the day by weather; English/Arabic/Russian guides.
+8. Bait Al Nokhada tents — https://slashpage.com/bait-alnokhada/tent-rentals — Majlis and wedding tents to rent or buy; marketing only, no quote steps or lead times.
+9. Challenge Chambers escape room, Abu Dhabi (Nowescape) — https://nowescape.com/abu-dhabi-united-arab-emirates-escape-rooms/the-escape-challenge-1 — 1–6 players, 10+; the listing says "pay online" but cannot actually book.
+10. Sharjah Equestrian and Racing Club (BHS listing) — https://bhs.org.uk/go-riding/find-a-riding-centre-or-livery-yard/sharjah-equestrian-and-racing-club — BHS-approved riding school; contact by phone or email only.
+11. Aqua-Tots Dubai — https://www.aqua-tots.com/dubai/ — Levels 1–8 with a "Level Finder", progress in their app, make-up lessons arranged by the front desk; per-child or per-family registration fee.
+12. Twaddan car wash (App Store) — https://apps.apple.com/ms/app/id1525130644 — Pick location, vehicle and provider; ETA pop-ups; English only, too few reviews to judge.
+13. Constant Labs, school booking agent — https://constant-labs.pages.dev/ai-agents/schools/appointment-booking — UAE schools: Arabic/English on WhatsApp and web, waitlists, intake details, human handoff with context. Doesn't say if it tells parents it's an AI.
+14. Clusterlab / Callab.ai (Entrepreneur ME) — https://mena.entrepreneur.com/starting-a-business/how-tunisian-born-clusterlab-is-making-voice-ai-smarter-for-the-region — Dubai voice agent for scheduling and reminders over old phone systems; hands to a human "with full context".
+
+Booking, scheduling and AI tools (global):
+15. Checkfront Guest Form — https://checkfront.com/introducing-guest-form — After paying, the booker sends a link; each guest fills their own details privately (see idea 1).
+16. Xola waivers — https://support.xola.com/xola-waivers — Waiver link shared with the group; at most 3 reminders, only while someone still hasn't signed (see idea 1).
+17. Rezdy reviews (Capterra) — https://www.capterra.com/p/122690/Rezdy/reviews/?page=4 — Complaints: fees, weak mobile app, bookings from other staff appear only after refresh. Action logs praised.
+18. Regiondo reviews (Capterra) — https://www.capterra.com/p/148394/Regiondo-Pro/reviews/ — Missing: language choice per experience, customer-initiated change requests, messaging guests from the calendar.
+19. Wix Bookings form fields — https://support.wix.com/en/article/wix-bookings-request-adding-different-types-of-fields-to-the-wix-booking-form — Dropdowns, file uploads and signatures now allowed in booking forms.
+20. Dineplan — https://dineplan.com/blog/dineplan-has-partnered-with-reserve-with-google — South African table booking through Google; bookings sync into Google Calendar.
+21. Glofox scheduling — https://www.glofox.com/features/scheduling/ — Linked family accounts, book-a-friend, pick your spot on a room map, waitlist fills cancelled spots.
+22. Daytrip — https://daytrip.com/discover/location/al-bithnah-fort — Private transfers with optional sightseeing stops; three cancellation levels shown before you confirm.
+23. Tes Parents' Meetings — https://www.tes.com/for-schools/parents-meetings/features — Timed slots with an on-screen countdown; reminders also go to parents who haven't booked; reports of pupils with no appointment.
+24. SuperSaaS parent–teacher meetings — https://www.supersaas.com/info/parent-teacher-meetings-appointment-scheduling — Parents book each teacher back to back and see all slots together; parents see only their class's teachers; AI assistants can book via MCP.
+25. Bubbles — https://www.usebubbles.com/ — Notes without a bot in the call; your rough notes plus the transcript become notes "in your voice". Nothing about telling other people in the meeting.
+
+### Unique ideas worth keeping
+
+1. **One booking for the group, each person finishes their own part (كل واحد يكمّل بياناته).** ⭐ Best idea of the day, source re-checked.
+   - From: https://checkfront.com/introducing-guest-form and https://support.xola.com/xola-waivers. Re-checked 2026-12-24: Checkfront puts the guest form after payment; the booker enters each participant's email or shares the link with the group; each guest fills in their own details privately; staff see them on the invoice and the Daily Manifest. Checkfront's page doesn't tie reminders to the form. Xola asks for the waiver at checkout and puts the link in the confirmation and reminder emails; the customer can share it with other guests; reminders default to 7, 3 and 1 day before, up to 3, and are not sent once everyone has signed. Staff see who signed in Purchases (attendees) and the Roster. The page doesn't say whether only the people who haven't signed receive the reminder.
+   - Why unique: the log's per-person "cancel the alert if you already did it" works for one person. Nothing in the log lets one organiser book for a family, a school trip or a majlis event and have each member complete their own part privately.
+   - PHONIEX version: the organiser books once and gets one Emirati-Arabic link to share in the family or class WhatsApp group («كل واحد يدخل اسمه وبياناته بنفسه»). Each person's details stay private to them and the host. The organiser sees only ticks (✓ خلّص / ⏳ باقي). Reminders go only to those still missing, at most 3, and stop for everyone once all are done. Under-18s are completed by their guardian.
+2. **Plan around the boat (موعدك على حسب العبّارة).**
+   - From: https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/delma-museum (museum entry is free; the ferry from Jebel Dhanna takes about 90 minutes and is booked through the Abu Dhabi Maritime portal; a 7 AM ferry arrives around 9 AM and the 4 PM return leaves time for the visit).
+   - Why unique: nothing in the log links one booking to the timing of another the visit depends on.
+   - PHONIEX version: when a booking depends on a ferry, transfer or ticket, the assistant asks for that time first, suggests a slot that fits, and puts "العبّارة الساعة ٧ الصبح، الرجعة ٤ العصر" inside the same confirmation, not as an extra alert.
+
+### Gaps seen in others
+
+- Listings that look bookable but can't be booked (Nowescape "pay online", Pelago "USD 0") and UAE riding schools, tent makers and escape rooms that still work by phone only. PHONIEX should say plainly whether a request is a real booking.
+- Group and school tools remind people but never say who is missing in a kind way, and none handle separate households or siblings (Tes, SuperSaaS pages are silent on both).
+- Outdoor UAE trips (UAQ mangroves, Dibba diving) give no tide or weather rule in Arabic; venues must register weddings with DCT 3 working days ahead, which no booking tool reminds them of.
+- AI agents for UAE schools and clinics still don't say whether they tell people they're an AI (Constant Labs, Clusterlab), and note-takers without a bot (Bubbles) say nothing about consent.
+
+Running total: 683 sites logged (30 Nov – 24 Dec).
