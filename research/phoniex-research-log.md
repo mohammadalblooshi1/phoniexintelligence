@@ -1653,3 +1653,59 @@ Booking, scheduling and AI tools (global):
 - AI agents for UAE schools and clinics still don't say whether they tell people they're an AI (Constant Labs, Clusterlab), and note-takers without a bot (Bubbles) say nothing about consent.
 
 Running total: 683 sites logged (30 Nov – 24 Dec).
+
+## 2026-12-25 (UAE time)
+
+Note: text-only fetching, so colours and fonts were not visible. Today leaned on wedding venues in Ajman and Sharjah, smaller RAK/Fujairah/UAQ places, Gulf and Iraqi booking apps, and note-takers. Vendor pages are the vendors' own claims. Fetched but not counted because already in the log: Emirates Post (FAQ page; the app is logged), Google Ask for Me, Fresha (a RAK spa listing). Fetched but empty: WAM article on Sharjah Museums ticketing (metadata only), Emirates Islamic deals page (no deals shown), D-Journal Emirati cafés list (no café names), Microsoft Tech Community thread (login wall).
+
+### Sites checked today (25)
+
+UAE sites (look, feel, tone, process):
+1. UAQ Antiquities Center / Falaj Mualla Museum (UAQ government) — https://www.uaq.ae/en/visitor/enjoy-uaq/museum2.html — Formal text with spelling errors; proud of a pearl dated to about 5500 BC; no hours, prices or booking, just phone and fax.
+2. Abu Dhabi Maritime online booking (Hellenic Shipping News) — https://www.hellenicshippingnews.com/?p=974862 — Ferries, vehicle ferries and water taxis booked online as guest or via UAE PASS/email/Google; live booking notices; languages not stated.
+3. Fujairah Adventures Centre (UN Tourism) — https://www.untourism.int/affiliate-member-organization/656826 — Government body (2017) for adventure tourism and safety; booking and permit help only "may" be offered.
+4. Al Jazeera Al Hamra Heritage Village (Fever) — https://feverup.com/en/ras-al-khaimah-uae/venue/al-jazeera-al-hamra-heritage-village — Nothing bookable yet; "coming soon" with a "Notify me" button (see idea 2).
+5. RAK heritage tour from Anantara Mina Al Arab (GHA Discovery) — https://ghadiscovery.com/anantara/anantara-mina-ras-al-khaimah-resort/experiences/ras-al-khaimah-heritage-tour — 6 hours for up to three; "Book" ends in two concierge emails; terms heading is empty; unclear if price is per person.
+6. King's College Hospital Dubai, international patients — https://kingscollegehospitaldubai.com/international-patients — Three steps: contact, send reports, online consult; team also books flights and hotel. Warm, VIP tone; WhatsApp, chat, app.
+7. Urban Company Dubai cleaning routines — https://www.urbancompany.com/dubai-routines-cleaning — 1–6 visits a week, same cleaner rebooked; the page contradicts itself on reschedule fees; damage claims within 48 h; no Arabic version of this page.
+8. Saaf Cafe, Hatta (Khaleej Times) — https://www.khaleejtimes.com/lifestyle/food/safcha-emirati-drink-hatta — Emirati family café in Al Wadi Park; palm-frond "safcha", dates from their own farm, women-only hours. Emirati feel from the palm, not symbols.
+9. Pearl guide, Al Fanar listing — https://joinpearl.co/restaurants/al-fanar-dubai-restaurant — "Save" and "Mark visited" turn listings into a personal dining log; "similar venues" are in other countries.
+10. Bahi Ajman Palace weddings — https://www.hmhhotelgroup.com/bahi-hotels-resorts-bahi-ajman-palace/meetings-events/one-of-the-best-wedding-venues-in-ajman — Big ballroom and bridal makeup suite; no women's hall, zaffa or majlis mentioned; RFP link or phone only.
+11. Fairmont Ajman weddings (Arabic page) — https://www.fairmont.com/ar/hotels/ajman/fairmont-ajman/weddings.html — Only menus are in Arabic; body copy stays English and international; enquire by phone or email.
+12. Ajman Saray (Marriott) wedding planning — https://www.marriott.com/hotels/event-planning/wedding-planning/shjlc-ajman-saray-a-luxury-collection-resort-ajman — Ballroom splits into thirds, VIP majlis with direct access, per-person AED catering prices; no Emirati customs described.
+13. Arabia Weddings, Sharjah halls — https://www.arabiaweddings.com/tips/most-popular-wedding-halls-sharjah — Explains Emirati wedding needs (separate halls, female staff, men's majlis, kosha, late start, zaffa) and seasonal lead times; one free "Get offers" form (see idea 1).
+
+Booking, scheduling and AI tools (Gulf, regional, global):
+14. Mawid: Beauty & Wellness (Iraq, App Store) — https://apps.apple.com/app/id6761650438 — Iraqi salon booking, full Arabic, prices in dinar, pay cash at the salon; too few ratings.
+15. Mawaedi مواعيدي (Saudi, App Store) — https://apps.apple.com/app/id6503221041 — Saudi clinic booking; bilingual listing; no reminders or family features stated.
+16. Naeeman (Capterra UK) — https://www.capterra.co.uk/software/1240112/Naeeman — Saudi salon/spa system, Arabic and English, no AI listed, no reviews.
+17. My AI Front Desk, salons — https://www.myaifrontdesk.com/industries-we-serve/hair-salons — Says most callers won't notice it's an AI; disclosure is optional. Texts a booking link after hang-ups.
+18. SalonIQ IQ Connect — https://www.saloniq.com/feature/boost-your-business/ai-virtual-salon-receptionist/ — Salon phone rings first, AI takes unanswered calls (already covered by Zenchef in the log); disclosure not mentioned.
+19. Arini (Capterra) — https://www.capterra.com/p/10036210/Arini/reviews/ — Dental AI receptionist, $499/month; no reviews yet; listing contradicts itself on HIPAA.
+20. TidyCal missing features (AppSumo review) — https://appsumo.com/products/tidycal/reviews/important-missing-features-accessibili-328214 — Wants calendar overlay, two-time-zone view, click-to-add slots, private per-client pages.
+21. Bookeo (Capterra) — https://capterra.com/p/117299/Bookeo/reviews/ — Cheap and reliable; dated UI, too many screens per booking, SMS extra, no waivers or timezone conversion.
+22. Fathom — https://www.fathom.ai/product — Live summary during the call, "Ask Fathom" across all calls with cited moments, bot-free capture; consent notice not mentioned.
+23. Zoom AI Companion (Boston University IT) — https://www.bu.edu/tech/services/cccs/collaboration/online/zoom/zoom-ai-companion — Attendees are notified; host should review the summary before sharing; action-item owners fail in rooms with several people on one mic.
+24. Krisp AI meeting notes — https://krisp.ai/ai-meeting-notes/ — No bot, in-person or uploaded recordings, 17+ languages (Arabic not confirmed); "consent" mentioned but no notice feature.
+25. Notta Arabic — https://www.notta.ai/en/arabic-audio-to-text — Arabic transcription and summaries; nothing on Gulf dialect or mixed Arabic-English.
+
+### Unique ideas worth keeping
+
+1. **The hall enquiry that asks the Emirati questions for you (أسئلة العرس قبل الحجز).** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.arabiaweddings.com/tips/most-popular-wedding-halls-sharjah. Re-checked 2026-12-25: the page says winter (Nov–Mar) weekend dates usually need booking 9–12 months ahead, summer (Jun–Sep) halls often 3–6 months; segregated venues have private entrances, separate corridors and restrooms, and female-only staff for the women's event; men often gather in a majlis first (timing: the page doesn't say); hall size limits how big the kosha can be (no figures given); guests arrive at 9 PM or later and it often runs past midnight; ask whether a private bridal suite sits next to the ballroom as the staging area before the zaffa. Its "Get offers" form asks services, setting, date or period, guest count and budget, verifies the phone with a 6-digit code, and offers arrive by email and WhatsApp. The page itself doesn't send these questions to halls; it only advises couples to ask.
+   - Why unique: the hotel wedding pages checked today (Bahi Ajman Palace, Fairmont Ajman, Ajman Saray) answer none of these questions, and the log's wedding ideas cover guests, nights and holds, not choosing the hall. The general ready-check (قبل لا نبدأ) lists the user's documents; this one lists what the venue must confirm.
+   - PHONIEX version: when someone asks to book a wedding hall, the assistant first says how early the season needs («عرس في الشتا؟ لازم تحجز قبل ٩ لين ١٢ شهر»), then sends the hall one enquiry in Arabic with the Emirati questions: separate entrance and female staff for the women's side, a men's majlis, room for the kosha, a bridal suite next to the hall, staying open past midnight. The answers come back as a simple ✓/✗ list the family can compare. No booking is made without the user's yes.
+2. **"Tell me when it opens" (خبرني إذا انفتح الحجز).**
+   - From: https://feverup.com/en/ras-al-khaimah-uae/venue/al-jazeera-al-hamra-heritage-village (experiences listed as coming soon, with a Notify me button instead of booking).
+   - Why unique: the 2026-12-24 gap noted listings that look bookable but aren't. This turns that into an honest answer plus a single follow-up.
+   - PHONIEX version: if a place can't be booked yet, the assistant says so plainly («للحين ما فتحوا الحجز») and offers one message the day it opens, counted inside the 3-alert limit, then nothing more.
+
+### Gaps seen in others
+
+- UAE hotel wedding pages are written for international couples: no women's side, majlis, kosha or zaffa, even on Arabic versions (Fairmont's body copy stays English).
+- Salon AI receptionists sell "callers won't notice it's AI" (My AI Front Desk) or don't mention disclosure (SalonIQ). PHONIEX's honest greeting is still rare.
+- Note-takers claim Arabic but none of today's (Notta, Krisp) say anything about Gulf dialect or Arabic-English mixing; Zoom admits action-item owners break when several people share a room mic, which is how a majlis meeting works.
+- Gulf and Iraqi booking apps (Mawid, Mawaedi, Naeeman) are Arabic but offer plain slot booking: no assistant, no family features, no reminders beyond the basics.
+- Heritage and adventure bodies in the northern emirates (UAQ Antiquities, Fujairah Adventures Centre, RAK heritage tour) still end in a phone number, an email or "may offer booking".
+
+Running total: 708 sites logged (30 Nov – 25 Dec).
