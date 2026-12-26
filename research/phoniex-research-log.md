@@ -1709,3 +1709,57 @@ Booking, scheduling and AI tools (Gulf, regional, global):
 - Heritage and adventure bodies in the northern emirates (UAQ Antiquities, Fujairah Adventures Centre, RAK heritage tour) still end in a phone number, an email or "may offer booking".
 
 Running total: 708 sites logged (30 Nov – 25 Dec).
+
+## 2026-12-26 (UAE time)
+
+Note: text-only fetching, so colours and fonts were not visible. Today leaned on Abu Dhabi legal services, arenas, desert and east-coast hotels, Emirati coffee and fashion, car servicing, and new scheduling agents. Vendor pages and press releases are the vendors' own claims. Fetched but not counted because already in the log: Upfirst (Capterra page; G2 page logged), Mawidi (G2). Fetched but thin: EtihadWE service pages (site already logged via a news item, skipped).
+
+### Sites checked today (26)
+
+UAE sites (look, feel, tone, process):
+1. Emirates Hospitals Clinic – Conrad, QR booking — https://emirateshospitals.ae/conard-qr-booking — English-only short form (phone, email, reason); "how did you hear" offers ChatGPT as a choice; a leftover placeholder label shows.
+2. ADGM Courts notary and non-Muslim wills — https://www.adgm.com/adgm-courts/notary-public/wills-for-non-muslims — Fully virtual; order is request → approval → pay (non-refundable) → ADGM calls to schedule; wait can reach four weeks; wet signatures only.
+3. ADJD automated Power of Attorney (Gulf News) — https://gulfnews.com/uae/government/abu-dhabi-launches-regions-first-fully-automated-power-of-attorney-service-1.500358189 — UAE PASS, pick an approved template, issued instantly in Arabic/English; can be verified or cancelled any time without an office visit.
+4. Salik upgraded app and WhatsApp channel (GCC Business News) — https://www.gccbusinessnews.com/?p=129325 — WhatsApp used for insurance-renewal notices; app features not listed yet.
+5. Ajman DED "Happy Ajman" — https://www.ajmanded.ae/en/media-center/news/the-happy-ajman-activities-concluded-the-happiness-of-our-customers-is-our-top-priority — Licence services brought into a mall with prizes; no appointments mentioned.
+6. Kingfisher Retreat, Kalba (Minor Hotels) — https://www.minorhotels.com/en/destinations/united-arab-emirates/sharjah/kingfisher-sharjah-retreat/offers — Calm nature copy, no Emirati or Arabic touches; unfilled template text; a banner warns about fake WhatsApp messages (see idea 1, plus https://www.minorhotels.com/en/fraudulent-whatsapp-messages).
+7. Al Maha desert resort experiences (Marriott) — https://www.marriott.com/en-us/hotels/dxbam-al-maha-a-luxury-collection-desert-resort-and-spa-dubai/experiences — Emirati feel from campfire, gahwa, dates, bukhoor, oryx and dunes; activities timed to sunset; booking via a third-party spa site.
+8. DXBlends (Khaleej Times) — https://www.khaleejtimes.com/entertainment/local-events/i-believe-that-coffee-shops-like-dxblends-can-contribute-to-the-soft-power-of-the-uae — Emirati-owned coffee chain framed as UAE soft power; article gives no design or hospitality detail.
+9. Emirates Woman, Emirati designers — https://emirateswoman.com/11-timeless-emirati-designers-to-shop-from-the-uae/ — Lists 9 (title says 11); every brand ends in a website or Instagram handle, no booking or fittings.
+10. The Man Cave (App Store) — https://apps.apple.com/us/app/id1564615002 — UAE men's grooming lounge app: pick barber and time, pay online or in shop; English only; not updated since 2022.
+11. Gahwa (National Geographic paid content) — https://www.nationalgeographic.com/environment/slideshow/paid-content-gahwa-a-quintessential-symbol-of-emirati-hospitality — Gahwa as generosity, tied to the majlis and dates; no etiquette specifics.
+12. Coca-Cola Arena FAQ — https://about.coca-cola-arena.com/frequently-asked-questions — Accessible tickets booked by email with POD card; transfers allowed but only the first scanned ticket works; age rules contradict each other; no Arabic or prayer-room info.
+13. Etihad Arena visitor guide (WowDeals) — https://wowdeals.me/blog/etihad-arena-abu-dhabi-complete-visitor-guide — Accessible bays and a separate drop-off; contact guest services ahead; no prayer-room info.
+14. Emirates Red Crescent app (App Store) — https://apps.apple.com/us/app/id979176387 — Arabic/English, UAE PASS, donations, volunteer form; one reviewer charged for each failed retry.
+15. Service My Car (Zawya) — https://www.zawya.com/en/press-release/companies-news/service-my-car-is-transforming-vehicle-maintenance-for-female-drivers-in-the-uae-k39z2e9s — Priority booking for women drivers, free pickup and return, live service updates.
+16. Al-Futtaim on AI in UAE dealerships — https://www.alfuttaim.com/?p=13825 — Service reminders based on actual car usage, not fixed dates; no languages mentioned.
+
+Booking, reminder, scheduling and AI tools:
+17. صليت أو لا Saliet O La (App Store) — https://apps.apple.com/sa/app/id1583992537 — Arabic/English prayer tracker with a pause for women; a reviewer says that section still lowers the score.
+18. Remindion (App Store) — https://apps.apple.com/app/remindion/id6746514725 — AI life manager; camera reads bills and menus during voice calls; no reviews.
+19. MeetMinutes (Product Hunt) — https://www.producthunt.com/products/meetminutes/reviews?page=2 — Strong language support; the bot joined only about 1 in 5 meetings for one reviewer.
+20. Quill Meetings (G2) — https://www.g2.com/products/quill-meetings/reviews — Desktop app; transcription processed on the user's computer, no cloud storage claimed.
+21. MyMinutes / Minutes AI (G2) — https://www.g2.com/products/myminutes/reviews — 50+ languages, PDF/email export; no reviews behind its claimed rating.
+22. Meet-Ting (Business Wire) — https://www.businesswire.com/news/home/20260129371565/en — Agent you CC on email or WhatsApp; learns by watching; weekly check-ins; no-show follow-up.
+23. Fireflies Scheduler (Technosports) — https://technosports.co.in/fireflies-scheduler-ai.md — Preferences in plain language; brief with open action items before each call; planned "joins calls for you".
+24. ANCI by Calndr (Qwoted) — https://app.qwoted.com/press_releases/calndr-inc-launches-anci-an-ai-scheduling-agent-that-works-for-executive-assistants-and-handles-the-meetings-with-people-outside-the-company — Shows what it plans to send and waits for the assistant's go-ahead; asks one question when unclear.
+25. BOOKAR (Capterra UAE) — https://www.capterra.ae/software/1101344/BOOKAR — Garage booking and service history; English only, UK only, no reviews.
+26. Haircut Now (Capterra UAE) — https://www.capterra.ae/software/1024088/haircut-now — Barbers accept or decline same-day requests; $10 deposit refunded if cancelled 1 h+ before; US only.
+
+### Unique ideas worth keeping
+
+1. **"Is this really مساعد العنقاء?" — a clear never-ask promise against fake messages (هذا مب منا).** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.minorhotels.com/en/fraudulent-whatsapp-messages (linked from the Kingfisher Retreat banner). Re-checked 2026-12-26: guests with upcoming bookings got unsolicited WhatsApp messages pretending to be the hotels; the page says its hotels never ask on WhatsApp to reconfirm a booking, take a payment, or share card details or verification codes. Steps in its order: don't reply, click or share; check the booking through the hotel's official contacts; only if you already paid or shared card details, call your bank; report with a screenshot and the sender's number; block and report in WhatsApp. What the scammers actually asked for: the page doesn't say.
+   - Why unique: none of the 734 logged sites set out what their own messages will never ask for, and PHONIEX is exactly the kind of service scammers copy, because it sends booking and reminder messages. Hotels only react after a scam; PHONIEX can say it up front.
+   - PHONIEX version: a short, fixed promise shown at sign-up and linked in every confirmation: «مساعد العنقاء ما بيطلب منك أبدًا رقم بطاقتك ولا رمز التحقق ولا دفع على الواتساب». If the user forwards a suspicious message, the assistant checks it against their real bookings, answers plainly («هذا مب منا، لا ترد عليه»), and gives the same steps in the same order. This never adds alerts, so it fits the 3-alert limit.
+
+### Gaps seen in others
+
+- Abu Dhabi legal services are strong but give no progress view: ADGM says it will contact you after approval and the wait can reach four weeks, with nothing in between.
+- Arenas (Coca-Cola Arena, Etihad Arena) say nothing in Arabic about prayer rooms, and accessible tickets still need an email; Coca-Cola Arena's own age rules contradict each other.
+- East-coast and desert hotels (Kingfisher Retreat, Al Maha) feel local through nature and gahwa rituals but book through generic or third-party widgets, with template text left showing.
+- Emirati coffee and fashion brands (DXBlends, the Emirates Woman list) end at Instagram; no fittings, tastings or majlis bookings.
+- Reminder and tracking apps either penalise pauses (Saliet O La review) or base reminders on fixed dates; Al-Futtaim notes usage-based reminders as the better way.
+- Donation and booking apps retry payments without telling the user (Emirates RC review).
+
+Running total: 734 sites logged (30 Nov – 26 Dec).
