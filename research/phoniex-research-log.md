@@ -1763,3 +1763,58 @@ Booking, reminder, scheduling and AI tools:
 - Donation and booking apps retry payments without telling the user (Emirates RC review).
 
 Running total: 734 sites logged (30 Nov – 26 Dec).
+
+## 2026-12-27 (UAE time)
+
+Note: text-only fetching, so colours and fonts were not visible. Today went to Sharjah and RAK nature and heritage spots, east-coast concerts, driving schools, kandura and oud makers, pharmacies and vets, Emirati cafés, and new "AI calls for you" apps. Vendor pages and press pieces are the vendors' own claims. Fetched but not counted: CDA free majlis (Hi Dubai, already logged), OpenTable Concierge (already logged), Visit Dubai Emirati-run cafés (page text empty, site logged), ADRO pet care listing (thin), Sharjah Heritage Days free abra trips (sih.shj.ae already logged; no registration details given).
+
+### Sites checked today (27)
+
+UAE sites (look, feel, tone, process):
+1. Wasit Wetland Centre (Sharjah EPAA) — https://wasitwetland.shj.ae/index_en.html — English page with awkward phrasing; school groups priced per student and per supervisor separately; delegations book by email; no hours or public ticketing shown.
+2. LIFE Pharmacy (App Store) — https://apps.apple.com/ae/app/life-pharmacy/id1450835575 — Arabic/English; upload a prescription photo for delivery; reviewers say staff asked for their location on WhatsApp although the address was in the app, and promised callbacks never came.
+3. Galadari Motor Driving Centre — https://www.gmdc.ae — Three steps (details → class → pay online); Arabic, Chinese and Russian versions; slot pricing (normal, shifts, Friday); no document checklist; some offers years out of date.
+4. DUBZ at Dubai Festival City Mall (Zawya) — https://www.zawya.com/en/press-release/companies-news/dubz-launches-new-baggage-storage-station-at-dubai-festival-city-mall-g1yi7uwz — Bag storage and flight check-in from the mall; walk-up only per the page; live tracking claimed.
+5. Liwa Festival 2027 guide (Khaleej Times) — https://www.khaleejtimes.com/uae/uaes-liwa-festival-2027-guide-free-entry-6000-drone-shows-camping-fireworks — Campsites, RV spots and motorsport sign-up all in the festival app, but some tickets are separate with no buying route explained.
+6. RAK Heritage FAQ (Ras Al Khaimah museum) — https://rakheritage.rak.ae/en/pages/faq.aspx — Hours only; the official text and a user comment disagree on a date; nothing on groups, dress, prayer or access.
+7. Al Bidya Mosque (The National) — https://www.thenationalnews.com/arts-culture/art-design/2024/09/06/al-bidya-mosque-uae — Four layered domes on one pillar, no minaret; tours "on request" with no way to request shown.
+8. Meemo kanduras (The National) — https://www.thenationalnews.com/lifestyle/fashion/meemo-you-can-now-order-a-made-to-measure-kandura-without-leaving-home-1.1029997 — Abu Dhabi brand; send your measurements or a kandura you like to copy; free swatch book; stylist home visit in Abu Dhabi only.
+9. Santoba Tailors (Cal.com) — https://cal.com/santobatailors — 45-min bespoke consultation plus 15/30-min slots across three Dubai branches; asks nothing ahead of the visit.
+10. Khorfakkan Amphitheatre NYE 2027 (Platinumlist guide) — https://platinumlist.net/guide/new-years-eve-2027-in-khorfakkan-hussain-al-jassmi-and-adam-live-in-concert/ — Arabic toggle; suggests a whole day trip (beach, waterfall, dinner) around the concert; no family or seating rules.
+11. SuperVet Dubai/Abu Dhabi — https://www.supervetdubai.com/book-now — Service list shows each visit's length; 24/7 emergency booking but tells you to phone for urgent cases; warm "furry friends" tone; no languages listed.
+12. Cherryhouse, Al Safa (Jdeed) — https://www.jdeedmagazine.com/news/cherry-house-brings-coffee-craft-and-emirati-hospitality-under-one-roof — Emirati-founded café; deep cherry tones and natural light; roastery kept in view; cuppings planned, no booking route yet.
+13. Fourth-generation oud maker (Khaleej Times) — https://www.khaleejtimes.com/lifestyle/dubais-fourth-generation-oud-expert — Bespoke mukhallat maker; studio planned for 2026; no consultation process described.
+14. Mr Usta (App Store) — https://apps.apple.com/us/app/mrusta/id1084154341 — UAE home services: choose fixed-price "book now" or collect quotes and negotiate in chat; English and Turkish only.
+
+Booking, reminder, scheduling and AI tools:
+15. Perplexity × OpenTable — https://hub-prod.perplexity.ai/hub/blog/book-a-table-with-perplexity-and-opentable — Describe mood and group, see matches, tap Reserve; page gives no confirm step, changes or reminders.
+16. Perplexity hotel booking (Skift) — https://skift.com/2025/03/27/perplexity-now-handles-hotel-bookings-what-our-tests-show/ — Early tests found glitches and trouble with complex requests; details paywalled.
+17. Yelp Host and Receptionist (Restaurant Dive) — https://www.restaurantdive.com/news/yelp-adds-ai-host-and-receptionist-to-restaurant-toolbox/803314/ — 24/7 phone AI, picks a voice to suit the venue, claims it "sounds nothing like a bot" (the opposite of PHONIEX's honesty).
+18. Goblin Tools AI planner (App Store) — https://apps.apple.com/us/app/id6739871366 — Breaks a task into steps with time estimates; tone rewriter; no written reviews.
+19. VA ARCUS — https://vaarcus-website.pages.dev/ — UAE/Australia dental AI on voice, WhatsApp and chat; no languages, handoff or team named.
+20. Wildix RoboReception — https://www.wildix.com/roboreception-ai-receptionist-healthcare/ — Practice sets when a human must take over; reports 96% of calls closed by AI, 4% passed to staff.
+21. MyCuts (Capterra) — https://www.capterra.com/p/174841/My-Cuts/reviews/?page=2 — Salon booking; some reminders are blocked by email servers; users want reminder timing per client.
+22. GoReminders (Capterra) — https://www.capterra.com/p/154785/GoReminders/reviews/ — Two-way text replies cost extra; one tap can silently switch off a client's reminders; senders get an email of who did and didn't get the text (see idea 1).
+23. Appointment Reminder (Capterra) — https://www.capterra.com/p/159212/Appointment-Reminder/reviews/ — The person reminded chooses text, call or email; phone scripts disliked; support hard to reach.
+24. Sandbar Stream Ring (Engadget) — https://www.engadget.com/wearables/the-ai-powered-stream-ring-is-designed-for-on-the-fly-voice-notes-143530840.html — Records only while you hold it; a buzz confirms recording; the assistant can speak in your own voice.
+25. Omi (App Store) — https://apps.apple.com/app/id6502156163 — Always-on wearable notes, memories and action items; reviewers report missed recordings, no action items, and claimed certifications still pending.
+26. Phoney (App Store) — https://apps.apple.com/app/phoney/id6760277592 — AI phones a business for you, now or at a set time, then sends the transcript; page doesn't say whether it tells the other side it is an AI; English only.
+27. Leximo (App Store) — https://apps.apple.com/us/app/-/id6756414772 — Same idea; each call ends with a result label (confirmed, rescheduled, next steps); AI disclosure not mentioned.
+
+### Unique ideas worth keeping
+
+1. **"Who didn't get it" report for organisers (ما وصلهم).** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.capterra.com/p/154785/GoReminders/reviews/ Re-checked 2026-12-27: reviewer Alex B. likes getting an email after a text send that shows the messages went out and who did not receive one. The page doesn't say when the email arrives, whether it covers single reminders or only group sends, or what happens next for those who were missed.
+   - Why unique: none of the 761 logged sites tell the organiser which people a reminder failed to reach. Most only claim "reminders sent". MyCuts reviewers show the cost: some reminders are blocked by email servers and nobody notices.
+   - PHONIEX version: when someone uses مساعد العنقاء to send reminders for a majlis, class or event, they get one short summary: «وصل ١٨ من ٢٠ — ما وصل لـ: …». For each person who was missed, the assistant suggests one other channel or a personal call by the organiser. A retry counts as one of that guest's 3 alerts, so it never becomes spam. It is never sent to guests themselves.
+
+### Gaps seen in others
+
+- New "AI calls for you" apps (Phoney, Leximo) and Yelp's phone AI either don't say they are an AI or say they sound human. PHONIEX can own a clear "I'm مساعد العنقاء, an AI calling for …" opening.
+- Heritage and nature sites (Wasit, RAK museum, Al Bidya) offer tours "on request" or by email only, with no hours, dress or prayer-time guidance.
+- Tailors and perfumers (Meemo, Santoba, the oud maker) take bookings but ask nothing before the visit (style, fabric, occasion, Eid deadline).
+- Festival and concert pages (Liwa, Khorfakkan) split tickets across apps and links without saying which is which.
+- Pharmacy and vet bookings send urgent cases to the phone and ask again for details they already have (LIFE reviews).
+- Reminder tools charge extra for replies (GoReminders) or let one tap switch reminders off without warning.
+
+Running total: 761 sites logged (30 Nov – 27 Dec).
