@@ -1818,3 +1818,68 @@ Booking, reminder, scheduling and AI tools:
 - Reminder tools charge extra for replies (GoReminders) or let one tap switch reminders off without warning.
 
 Running total: 761 sites logged (30 Nov – 27 Dec).
+
+## 2026-12-28 (UAE time)
+
+Note: text-only fetching, so colours and fonts were seen only where an article describes them. Today covered smaller heritage and food spots in Sharjah, Umm Al Quwain and Dibba, Abu Dhabi's health app, how global booking tools handle Arabic, AI family organisers, and meeting follow-up tools. Vendor pages and press pieces are the vendors' own claims. Fetched but not counted because the place or page was already in the log: Hatta Honeybee Garden (Thrillark), Al Noor Island (Tiqets), Bithnah Fort (Bayut), Dubai Public Library study rooms (Gulf News), HeyBreez (Wamda), byFood Abu Dhabi home dining, GoWithGuide Al Ain (no tour content). Arabia Weddings' Al Ain halls page (a new page on a logged site) adds one fact: the Zakher and Hili municipal halls are booked on TAMM with UAE PASS, with no hall fee and a refundable AED 5,000 deposit.
+
+### Sites checked today (27)
+
+UAE sites (look, feel, tone, process):
+1. Women's Museum, Bait Al Banat (Free Tours by Foot) — https://freetoursbyfoot.com/dubai-womens-museum/ — Small, quiet Deira museum near the Gold Souq; AED 20, Sat–Thu; you find it through directions in words ("look for a small sign"); no booking or tour info.
+2. Emirati restaurants feature (The National) — https://www.thenationalnews.com/lifestyle/food/2026/10/02/emirati-food-machboos-modern-restaurant-sharjah-dubai-abu-dhabi/ — Murmur (Sharjah) uses red walls, earth tones and a chandelier of clay "pearls" for pearling heritage; no booking routes given.
+3. Kashtat Amina, Aljada (Fact) — https://www.factmagazines.com/uae/dubai/kashtat-amina-in-sharjah-is-a-culinary-tribute-to-emirati-mothers — Named for the chef's mother; marble, wood and turquoise, gold kettles, old radios, henna-hand portraits; nothing on booking or family seating.
+4. Al Sinniyah Island (Ministry of Economy and Tourism) — https://www.moet.gov.ae/en/-/al-sinniyah-island — Short promotional blurb on UAQ's island and birds; no visiting, permit or booking info; only a general hotline.
+5. Sahatna FAQ (Abu Dhabi DoH) — https://sahatna-app.doh.gov.ae/en/faqs/ — Book for yourself and children under 18; reminders 24 h and 1 h before; filter doctors by gender and language; profile sharing with a time limit you choose (see idea 2).
+6. Guggenheim Abu Dhabi tickets (Khaleej Times) — https://www.khaleejtimes.com/guggenheim-abu-dhabi-tickets-sale-ahead-december-11-opening — AED 70; free for under-18s, UAE students and 60+; no timed entry, hours or booking channel given.
+7. Kalba eco adventures (Visit Sharjah blog) — https://blog.visitsharjah.com/en/unmissable-eco-adventures-in-kalba — Light, warm guide tone; explains the Arabic word "qurm"; Al Hefaiyah conservation centre described in detail but no hours or tickets.
+8. UAE modest-fashion designers (Gulf News) — https://gulfnews.com/friday/fashion/uae-designers-script-a-new-language-of-modesty-through-their-silhouettes-1.500655075 — Emirati designer Heba Al Jasmi's three labels; gold embroidery and pastels; no way to order or book a fitting.
+9. Frying Pan Adventures, "Sufra: Depths of Dibba" — https://www.fryingpanadventures.com/tours/sufra-depths-of-dibba/ — Oyster-farm food day trip; lists age 14+, allergens and what to bring; says it won't wait for latecomers and runs only with 7+ guests; page is from a past date.
+10. Dibba Bay Open Farm Weekend (Curly Tales) — https://curlytales.com/your-favourite-oyster-experience-dibba-bay-returns-with-farm-tours-and-ocean-views — Says tickets sell out fast but gives no price, link or times; points to Instagram.
+11. Sharjah Art Foundation, Ruq'ah calligraphy workshop — https://v1.sharjahart.org/biennial-16/events/i-am-a-calligrapher-ruqaa-calligraphy — Free, materials supplied; registration only by email (hidden without JavaScript) or phone; no session times.
+12. Schedly UAE page — https://schedly.io/regional/united-arab-emirates — Arabic booking pages, any weekend pattern, AED deposits, GST time zone, PDPL consent; no WhatsApp, Ramadan or prayer times.
+
+Booking, reminder, scheduling and AI tools:
+13. Amelia scheduled notifications — https://wpamelia.com/documentation/scheduled-notifications/ — Each scheduled reminder can be skipped when the booking is made too close to the start (see idea 1).
+14. Hostaway AI — https://www.hostaway.com/features/hostaway-ai/ — Holiday-rental AI drafts replies you review first, then auto-reply only on chosen topics; mood labels flag unhappy guests.
+15. Layla AI trip planner (Trustpilot) — https://www.trustpilot.com/review/layla.ai?page=2 — Praised for human agents finishing bookings; complaints about charges right after a free trial and the AI forgetting earlier instructions.
+16. Booknetic RTL — https://www.booknetic.com/feature/rtl — RTL layout only; says translation quality is separate; nothing on Hijri dates or Arabic numerals; page partly says "coming soon".
+17. TimeTailor Arabic launch — https://www.timetailor.com/press-room/arabic-and-hebrew-language-support-launch — Salon software adds RTL for booking, calendar and reminders; no dialect mentioned.
+18. Booxi product update — https://www.booxi.com/blog/booxi-product-update-october-2025 — Arabic across booking pages and SMS; a preset service no longer locks out adding others.
+19. Calendly community, RTL and Arabic — https://community.calendly.com/how-do-i-40/rtl-and-arabic-support-4852 — Paying customer (90% Arabic users) says the flow mixes Arabic and English; no roadmap given; thread closed.
+20. Domio (App Store) — https://apps.apple.com/us/app/domio-family-ai/id6761410161 — Each family gets an email address for school letters; WhatsApp screenshots become events; no Arabic.
+21. Doubtfire (App Store) — https://apps.apple.com/us/app/id6752257563 — Morning and evening family rundowns, photo of a school flyer to events; app is shutting down.
+22. Fambot (App Store) — https://apps.apple.com/app/id6746368694 — Reads school emails and kids' WhatsApp groups; daily digest; English only.
+23. Skylight Assistant — https://assistant.myskylight.com/lp — Family assistant over SMS only; keeps following up on a task until done; offers to text another family member to do a pickup.
+24. Sense family calendar (App Store) — https://apps.apple.com/us/app/-/id6739470108 — Reminders to several people at once; a reminder can be marked "Won't do" instead of muted (see idea 3).
+25. Google Meet "Routines for this meeting" — https://workspaceupdates.googleblog.com/2026/10/find-your-routine-next-steps-on-post-meeting-screen-in-Google-Meet.html — After a meeting, one tap drafts a follow-up email and adds action items to Tasks; needs note-taking on.
+26. Mixmax meeting recap — https://www.mixmax.com/why-mixmax/ai-meeting-recap-action-items-email/ — Draft recap with owners, edited before sending; if no clear commitments, it lists open questions instead.
+27. Zoom "From meeting notes to action" — https://www.zoom.com/en/blog/from-meeting-notes-to-action/ — Vision of tasks with owners and the next meeting opening with what changed; mostly aspirational, no consent details.
+
+### Unique ideas worth keeping
+
+1. **Booked late? The confirmation is the reminder (التأكيد يكفي).** ⭐ Best idea of the day, source re-checked.
+   - From: https://wpamelia.com/documentation/scheduled-notifications/ Re-checked 2026-12-28: each scheduled notification has a "don't send within the selected time" slider (minutes, hours or days). If the booking is made inside that window before the start, Amelia skips that reminder; it is not sent late. The page's example is a next-day reminder sent at 18:00. The page doesn't say whether the confirmation message changes when a reminder is skipped.
+   - Why unique: nothing in the 761 logged sites drops a reminder because the booking was made close to the start. Most tools send every reminder even when someone booked 30 minutes ago.
+   - PHONIEX version: if someone books with مساعد العنقاء inside the window (for example, within 3 hours of the start), the "a day before" and "3 hours before" alerts are skipped. The confirmation itself says the time, the place and «ما بنذكرك مرة ثانية، الموعد قريب». At most one short "on your way" message is kept if the user wants it. This uses fewer of the 3 alerts instead of sending all of them.
+
+2. **Helper access with an end date (وكالة لمدة).** Add-on to the trusted family helper that is already built.
+   - From: https://sahatna-app.doh.gov.ae/en/faqs/ — you share your profile with any adult for a period you pick (1 week to 12 months, or always); an unanswered request expires after 3 days; you can see and revoke all access in one place; the helper cannot pass it on.
+   - Why unique: the log's family helper (Cleveland Clinic) has invite and accept but no end date, no expiry for unanswered invites and no "can't pass it on" rule.
+   - PHONIEX version: when adding a helper, ask «لين متى؟» (this week, while I'm travelling, always). A day before it ends, one message asks if it should continue. Helpers can never add other helpers.
+
+3. **"Not needed" closes a reminder honestly (ما يحتاج).**
+   - From: https://apps.apple.com/us/app/-/id6739470108 — Sense lets a reminder be marked "Won't do" instead of being muted.
+   - Why unique: the log noted GoReminders, where one tap can silently switch off all of a client's reminders. Here only that one item is closed, and on purpose.
+   - PHONIEX version: every reminder has a «ما يحتاج» reply. It stops the remaining alerts for that item only. If it was a booking, the assistant asks once «تبي ألغي الموعد؟» so the place is freed and isn't left as a no-show.
+
+### Gaps seen in others
+
+- Arabic in global booking tools (Booknetic, TimeTailor, Booxi, Schedly) means RTL layout only. None mention Emirati dialect, Hijri dates or Arabic numerals, and Calendly has no Arabic at all. PHONIEX can own natural Emirati wording, not just a flipped layout.
+- AI family organisers (Domio, Fambot, Doubtfire, Skylight, Sense) are English-only and US-school focused. Doubtfire is shutting down. None serve Gulf families in Arabic or understand family WhatsApp groups in Arabic.
+- Heritage, nature and craft pages (Al Sinniyah, Women's Museum, Al Hefaiyah, SAF calligraphy) give no booking path, only a phone, a hidden email or nothing.
+- Emirati restaurant coverage (Murmur, Kashtat Amina) never says how to book or whether there is family or majlis seating.
+- Meeting follow-up tools (Meet routines, Mixmax, Zoom) don't say whether the follow-up is sent automatically, and none mention consent before notes are taken.
+- Trial-to-paid charges with no warning (Layla) break trust. PHONIEX should give one plain heads-up before any charge.
+
+Running total: 788 sites logged (30 Nov – 28 Dec).
