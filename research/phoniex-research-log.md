@@ -1883,3 +1883,69 @@ Booking, reminder, scheduling and AI tools:
 - Trial-to-paid charges with no warning (Layla) break trust. PHONIEX should give one plain heads-up before any charge.
 
 Running total: 788 sites logged (30 Nov – 28 Dec).
+
+## 2026-12-29 (UAE time)
+
+Note: text-only fetching, so colours and fonts were seen only where a page describes them. Today went further into Ras Al Khaimah, Fujairah, Umm Al Quwain, Kalba and Al Dhafra (municipal e-services, small nurseries, sports academies, a vet, abaya and perfume brands, sailing and majlis rentals), plus new AI receptionists, meeting-note accuracy and Gulf government booking. Vendor pages are the vendors' own claims. Not counted (failed, empty or already logged): WAM Liwa article, Khadlaj Perfumes, Tails Vet (Bahrain), We Make Footballers, OpenCourt and Planning Center on G2, Saudi HRSD, Saudi MOH (Mawid), Arab News (Maqsam), My Music Staff, OfficeRnD help.
+
+### Sites checked today (28)
+
+UAE sites (look, feel, tone, process):
+1. RAK Municipality Sanad help — https://sanad.mun.rak.ae/docs/en/online-appointment-booking — Plain help doc; UAE PASS, enter Case ID and discipline, the assigned engineer fills in by himself, pick slot and reason, meeting link emailed (see idea 3).
+2. Sheikh Khalifa Hospital Fujairah FAQ — https://www.skhf.ae/faqs/ — Call-centre booking only; arrive 15 min early with Emirates ID and outside records; same-day only for some services.
+3. CAS Abaya — https://casbasics.com/en-sa/pages/about-us — Couture tone, Arabic toggle but Arabic press quotes untranslated; made-to-measure pre-orders, home service, video shopping, WhatsApp 10am–10pm.
+4. The Scent Library "Emirati Rose" (RAK) — https://www.scentlibraryofficial.com/blogs/news/emirati-rose-perfume — Heritage story with scarcity push; no Arabic script at all; samples and corporate gifting.
+5. Al Dana Nursery UAQ (Schools Classify) — https://schoolsclassify.com/ae/al-dana-nursery-umm-al-quwain — Four-step registration (forms, transport form, documents, pay); listing names the wrong emirate.
+6. Mdares AI, New Sunshine Nursery Al Dhait — https://mdares.ai/ae-en/schools/new-sunshine-nursery-al-dhait — Templated page; every contact goes to the platform's own WhatsApp, not the school's.
+7. Abu Dhabi Sports Council, Al Dhafra Maritime Festival — https://adsc.ae/events/al-dhafra-maritime-festival — Formal tone, Arabic link, dark mode and font-size controls; women-only kingfish contest; registration is one link to a third party.
+8. AlAsifah Veterinary Clinic, RAK (Salonist) — https://salonist.io/cs/s/AlAsifahVeterinaryClinic-CornicheRasAlKhaimah — Vet booking page lists "Hair" and "Facial" services; Arabic only in metadata; AI WhatsApp button.
+9. Juventus Academy RAK — https://academy.juventus.com/en/year-round-training-rak/join-us — Form, callback, free trial, then pay; transfer reference must hold child's name and location code, screenshot sent by WhatsApp.
+10. Al Ain Club football academy — https://alainclub.ae/fc/?p=5105 — Boys and girls 6–18, male and female coaches, safeguarding PDF; no sign-up path.
+11. UAE Inform, UAQ mangroves — https://uaeinform.com/umm-al-quwain/uaq-mangroves — Says written "by people and AI"; licensed operator needed on the water; day tours Nov–Apr, sunrise/sunset only May–Oct (see idea 2).
+12. Sharjah City Guide, Bait Sheikh Saeed Kalba — https://www.sharjahcityguide.com/m/sharjah-museum/Bait-Sheikh-Saeed-Bin-Hamed-Al-Qasimi-Kalba.asp — Explains majlis side vs family side of the house; "call the museum" with no number.
+13. DOSC sailing rally to UAQ Marine Club (PDF) — https://dosc.ae/wp-content/uploads/2024/10/Umm-Al-Quwain-Marine-Club-Rally-invite-19-2_DOSC-Sailing-Admin.pdf — One email with boat, skipper, crew, chalet and BBQ yes/no; limited pontoon or cheaper mangrove anchoring; deadline year printed wrong.
+14. Areeka Event Rentals — https://areekadubai.blogspot.com/2024/09 — Majlis sofa sets for National Day, Ramadan, henna nights; call or quote, then delivery and set-up.
+
+Booking, reminder, AI and meeting tools:
+15. ElevenLabs Reception — https://elevenlabs.io/blog/reception — AI answers only missed or after-hours calls, books, leaves summary and recording; nothing on telling callers it's an AI.
+16. Moneypenny AI Receptionist — https://moneypenny.com/us/resources/blog/moneypenny-ai-receptionist-fully-launched-and-ready-to-transform-your-business/ — Hands to a human on frustration; sold as "human-like", no disclosure mentioned.
+17. BookDrive (Trustpilot) — https://uk.trustpilot.com/review/bookdrive.io — Learner wants the confirmed time prominent in reminders, with cancel/reschedule right there.
+18. Gingr (Capterra) — https://www.capterra.com/p/136469/Gingr/reviews — Pet-care SMS reminders sometimes don't send and staff can't check; unlinked profile blocks booking.
+19. Teachworks cancellation add-on — https://blog.teachworks.com/2023/04/customer-cancellation-add-on-updates-rebooking-options/ — Cancel from the reminder within a cut-off; in a group class only that student is cancelled.
+20. Tekmetric — https://tekmetric.com/post/enhancing-customer-transparency-with-digital-solution — Car shop sends inspection photos and tiered estimates; customer approves by text; shop sees if viewed.
+21. Qatar Municipality Oun (Qatar Living) — https://www.qatarliving.com/en/article/need-to-meet-a-municipality-official-in-qatar-you-can-now-book-online — Book a meeting with an official, topic given in advance, QR confirmation, rating after.
+22. Qatar queue apps (Gulf Times) — https://www.gulf-times.com/article/729824/qatar/from-queues-to-clicks-qatars-digital-shift-is-saving-time — Bank app shows branch wait times, then book or take a ticket.
+23. HoneyBook (Trustpilot) — https://uk.trustpilot.com/review/honeybook.com?page=3 — Venue can't set deposit plus monthly instalments; edits due dates by hand.
+24. Nuxera AI (Entrepreneur ME) — https://mena.entrepreneur.com/finance/saudi-healthtech-startup-nuxera-ai-raises-us25-million-in/498125 — Saudi clinic scribe across many Arabic dialects; no booking.
+25. Wispr Notetaker — https://wisprflow.ai/notetaker/why-follow-ups-fall-apart — Names speakers from the invite; name an unknown voice once and it applies throughout; sends nothing itself.
+26. Microsoft Tech Community, Teams recap accuracy — https://techcommunity.microsoft.com/discussions/microsoftteams/who-verifies-teams-meeting-summary-accurately-reflects-what-was-actually-agreed-/4542338/replies/4543278 — Users "review" AI recaps from memory; wrong action items spread into later reports.
+27. Editorialge, auditing AI meeting notes — https://editorialge.com/how-to-audit-ai-meeting-notes/ — Label each statement (request, offer, commitment, refusal, decision); a suggested owner stays open until confirmed (see idea 1).
+28. dev.to property-manager post — https://dev.to/robertatkinson3570/i-tried-4-chatbot-tools-and-my-customers-hated-all-of-them-5540 — Tenants hated bots that blocked reaching a person on urgent leaks; author counts callers not noticing the AI as a win.
+
+### Unique ideas worth keeping
+
+1. **Offered or promised? (عرض ولا وعد)** ⭐ Best idea of the day, source re-checked.
+   - From: https://editorialge.com/how-to-audit-ai-meeting-notes/ Re-checked 2026-12-29: statements are labelled request, offer, commitment, refusal or decision, and uncertainty is kept visible instead of merged into one promise. If someone was only suggested (the page's example: one person suggests another for a task and the second never replies), the owner stays open; a short question goes to the named person asking if they can take it and by when, and the reply is kept with the task. Such items are marked "confirm before assigning", and the recap goes out only once each open question has someone following it up. A manager's direct assignment is recorded as "assigned by manager", separate from "accepted by owner". Relative dates ("next week") are pinned to the meeting date and time zone. The page doesn't say anything about consent or deleting recordings.
+   - Why unique: the log's minutes ideas cover consent, your own share, open items and "questions that didn't get an answer", but none separates a suggestion from a real promise. Other note-takers either assign nothing (Wispr) or assign without checking (Teams).
+   - PHONIEX version: in the minutes, a line that was only suggested is marked «عرض». The named person gets one message: «انذكر اسمك لـ… تقدر تاخذها؟ ومتى؟». It becomes their task, with reminders, only if they say yes; if not, it goes back to the host as «ما لها أحد». «الأسبوع الياي» is written as a real date. A host's direct assignment shows «كلّفه صاحب الاجتماع» until the person accepts.
+
+2. **Outdoor times that follow the season and tide (على حسب الحر والمد).**
+   - From: https://uaeinform.com/umm-al-quwain/uaq-mangroves — day tours Nov–Apr, only sunrise or sunset May–Oct, low-tide sunrises suggested in Dec–Jan, licensed operator needed on the water.
+   - Why unique: the log only listed missing tide advice as a gap (2026-12-24); the weather plan B idea is about a backup, not offering the right hours to begin with.
+   - PHONIEX version: for mangrove, kayak or beach bookings, the assistant offers only sensible hours for the month and says why in one line («الحين الصيف، الأحسن الفجر أو المغرب»).
+
+3. **Your file number brings the right person (رقم معاملتك يجيب المختص).**
+   - From: https://sanad.mun.rak.ae/docs/en/online-appointment-booking — entering the Case ID and discipline shows the assigned engineer automatically; the user only picks a slot and a reason.
+   - Why unique: no logged site links a booking to the person already handling your file; usually you choose from a list or start over.
+   - PHONIEX version: if the user gives a file, order or case number, the assistant books with the same person handling it and says who («بنحجز لك مع م. سالم، هو اللي ماسك معاملتك»), and only asks for the time.
+
+### Gaps seen in others
+
+- New AI receptionists (ElevenLabs, Moneypenny, the dev.to voice bot) don't tell callers they are AI; one sells "human-like" as a feature. PHONIEX's honesty is a clear difference.
+- Arabic in name only: smaller RAK/UAQ pages put Arabic in metadata or leave it untranslated; one perfume brand built on Emirati heritage has no Arabic at all.
+- Templates that don't fit the business (a vet offered "hair" and "facial"), and stale dates or wrong emirates on listings.
+- Middlemen hide who you are talking to (Mdares routes school contact to its own WhatsApp).
+- Reminders that can't be checked (Gingr) or don't show the confirmed time with a one-tap change (BookDrive).
+- Wedding vendors can't set deposit plus instalments tied to the booking (HoneyBook); no tool reminds the family of each payment.
+
+Running total: 816 sites logged (30 Nov – 29 Dec).
