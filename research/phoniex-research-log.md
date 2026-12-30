@@ -1949,3 +1949,63 @@ Booking, reminder, AI and meeting tools:
 - Wedding vendors can't set deposit plus instalments tied to the booking (HoneyBook); no tool reminds the family of each payment.
 
 Running total: 816 sites logged (30 Nov – 29 Dec).
+
+## 2026-12-30 (UAE time)
+
+Note: text-only fetching, so colours and fonts were seen only where a page describes them. Today went to Khor Fakkan, Al Hamriyah, Fujairah's Al Bidyah, Al Ain's Jebel Hafit and Mezyad, Sharjah waste and Abu Dhabi villa parking, plus new Gulf voice AI, botless note-takers and reminder habits. Vendor pages and press releases are the vendors' own claims. Not counted because the brand is already in the log: Justlife, Okadoc, Vezeeta, ServiceMarket, Treatwell, Booksy, Vagaro (Vera), OpenTable Concierge, Al Fanar, House of Wisdom, Emirates Post, Dar Al Hay, Bluedot, Otter (Engadget), Ajman University, Dubai Municipality virtual appointments, the Marmoom camel marathon. Failed or empty: Lonely Planet Mleiha, Inception42 Bayan (blocked), Emaar One blog (cut off), Zabeel Ladies Club (redirected).
+
+### Sites checked today (27)
+
+UAE and Gulf sites (look, feel, tone, process):
+1. Najd Al Meqsar by Sharjah Collection (Minor Hotels) — https://www.minorhotels.com/en/destinations/united-arab-emirates/sharjah/najd-al-meqsar-sharjah-retreat/rooms/mountain-heritage-houses — Restored Kareen stone houses, cream and beige, calm wording; no Arabic at all; warns guests about fake WhatsApp messages.
+2. Shees rest area, Khor Fakkan (Gulf News) — https://gulfnews.com/living-in-uae/ask-us/shees-rest-area---all-you-need-to-know-about-sharjahs-latest-outdoor-spot-1.1699540268413 — 58 shops, pottery and carpets, shaded play area, small outdoor theatre, mosque; only safety note is to avoid wadis in rain.
+3. Sharjah Heritage Days in Al Hamriyah (Sharjah24) — https://sharjah24.ae/en/Articles/2026/02/07/mm02 — Bedouin, sea and farm settings rebuilt, wheat farm, family booths, craft workshops for children; no registration info.
+4. Al Bidyah Mosque, Fujairah (Bayut) — https://bayut.com/mybayut/al-bidyah-mosque-fujairah — Stone and mud, four domes on one pillar, sidr tree, watchtowers; free, modest dress; no hours or prayer-time guidance.
+5. Mezyad Castle (Abu Dhabi Culture) — https://abudhabiculture.ae/en/cultural-sites/historic-buildings-and-cultural-landscapes/mezyad-castle — Oral-history tone with quotes from locals; no Arabic script, no visiting info.
+6. Jebel Hafit Desert Park (Bayut) — https://www.bayut.com/mybayut/jebel-hafit-park-guide — Three camping levels (own tent, Bedouin-style, bubble tents); activities priced and booked separately; closes at sunset.
+7. Abu Dhabi cultural-site guided tours (Khaleej Times) — https://www.khaleejtimes.com/life-and-living/abu-dhabi-book-a-guided-tour-in-cultural-sites-heres-how — Five sites, each with its own length and cancel rule; guide waits 15 min; if the Bait Al Gahwa coffee time doesn't match, come back another day just for it.
+8. Bee'ah "You Call We Haul" (Khaleej Times, 2018) — https://www.khaleejtimes.com/uae/dont-dump-that-old-furniture-on-road-call-beeah-to-collect-it — Free bulky-item pickup in Sharjah by call or web; peaks around Eid; items recycled, no donation option.
+9. Mawaqif villa visitor permits (Gulf News, 2022) — https://gulfnews.com/amp/story/uae%2Ftransport%2Ffree-parking-till-2am-for-visitors-of-residential-villas-in-abu-dhabi-1.85061486 — Host registers a number, visitor permits by SMS, 6 h max, must extend after 2am; event permits by call.
+10. Ajman Police AJP AI (Gulf News) — https://gulfnews.com/uae/emergencies/ajman-police-launches-247-smart-assistant-on-whatsapp-1.500183144 — WhatsApp assistant for non-emergencies, text or voice notes, several Arabic dialects; sold as "no need to speak to a human"; no handoff described.
+11. e& EASE store (e&) — https://www.eand.com/en/news/16-oct-23-eand-first-ai-auto-tel-store.html — Staff-free telecom store, face or app entry, machines dispense; no mention of languages or a person to ask.
+12. Ounass Maison (IGDS) — https://www.igds.org/igds-members/ounass-new-personal-shopping-space — Private styling in a living-room setting at a hotel; no booking or prep details.
+13. Emirati Kitchen Concept by Emirates Flight Catering (Curly Tales) — https://curlytales.com/love-food-on-emirates-flights-bring-it-to-your-iftar-party-by-ordering-from-emirati-kitchen-concept/ — Iftar and Suhoor packages for home or office, health needs handled; no ordering steps or lead time.
+14. AutoPro centres (Dubizzle) — https://www.dubizzle.com/blog/cars/autopro-uae/ — Long list of branches and hours; phone numbers for only two; no booking path.
+15. Homat Alwatan UAE (App Store) — https://apps.apple.com/app/id1644613210 — Arabic-first perks app with a "family basket" for sharing; developer notes keep fixing late notifications.
+16. Nusuk Rawdah booking (Gulf News) — https://gulfnews.com/world/gulf/saudi/saudi-arabia-adds-instant-booking-and-waitlist-options-for-al-rawdah-al-sharifa-via-nusuk-app-1.500024193 — Instant booking plus a waitlist that notifies when a slot opens; confirm window not stated.
+17. Tawakkalna (Wego) — https://blog.wego.com/tawakkalna-services-app/ — Saudi app manages dependents and keeps ID documents in one wallet.
+18. teamLab Phenomena Abu Dhabi FAQ — https://www.teamlab.art/faq/phenomena/ — Timed entry; late entry at staff discretion; no re-entry; height limits on some works for children; bring spare clothes.
+19. Deliveroo UAE Reservations — https://deliveroo.ae/more/news-articles/deliveroo-reservations — Table booking inside a delivery app (SevenRooms); no steps or deposit details.
+
+Booking, reminder, AI and meeting tools:
+20. Webex AI Receptionist — https://help.webex.com/en-us/article/4chov0/AI-Receptionist-in-Webex-Calling — Admin writes a short "this is AI" message that plays before the welcome and can't be skipped; asking for an agent transfers; English prompts only.
+21. Square Assistant — https://squareup.com/us/en/appointments/scheduling-features/square-assistant — Texts clients to confirm, cancel or move, updates the calendar; nothing on telling clients it's automated.
+22. RXNT two-way reminders — https://www.rxnt.com/just-launched-improve-schedule-accuracy-with-two-way-appointment-reminders/ — Yes confirms, No frees the slot; inside 24 h a reply only gets "call the office".
+23. Kronologic (Capterra) — https://www.capterra.com/p/198838/Kronologic/reviews/ — Auto-books leads; reviewers say it keeps sending reschedule invites after a clear "not interested" and misses positive replies.
+24. Shadow (eesel review) — https://www.eesel.ai/blog/shadow-review — Botless Mac note-taker, audio stays on device; other participants see nothing, no consent step.
+25. SuperOffice SuperNotes — https://docs.superoffice.com/integrations/supernotes/before-meeting — Emails last meeting's summary 20–25 min before the next in a series, plus research on external attendees.
+26. HeyBreez (Wamda) — https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets — Gulf, Levantine, Egyptian Arabic and code-switching on phone audio; transfers frustrated callers; disclosure not mentioned.
+27. Akiflow, reminder fatigue — https://akiflow.com/blog/daily-reminder-habits-without-fatigue — Advice: tie reminders to events, batch them, and every week or so review the ones you keep snoozing (see idea 1).
+
+### Unique ideas worth keeping
+
+1. **A reminder you keep pushing gets one honest question (هذا التذكير ما يفيدك؟)** ⭐ Best idea of the day, source re-checked.
+   - From: https://akiflow.com/blog/daily-reminder-habits-without-fatigue Re-checked 2026-12-30: the page tells users to look back over the past 7 to 10 days, find reminders they keep skipping, snoozing or overlooking, and rework or remove them (rescheduling is offered in its FAQ). It also says prompts should shrink as a habit forms, using "a daily ping after 60 days in a row" as its warning example. This is advice the user does by hand; the page does not say Akiflow does it automatically.
+   - Why unique: the log stops reminders when done ("Done means quiet"), when not needed ("ما يحتاج") or when booked late, and passes ignored important ones to a backup person. None notices a reminder that keeps being postponed and asks whether it is still useful. Tools only offer endless snooze.
+   - PHONIEX version: when the user postpones the same reminder 3 times, the next time the assistant doesn't just postpone it. It asks once: «أجّلت هذا التذكير ٣ مرات، نغيّر وقته، نخليه بعد شي تسويه، ولا نشيله؟». "After something" means tied to an event, not a clock (e.g. «بعد صلاة العصر» or «لما يخلص الاجتماع»). This question uses one of the 3 alerts and is asked only once per reminder; if the user says keep it, nothing changes.
+
+2. **Guests at your majlis, and their parking (ضيوفك والباركن)**
+   - From: https://gulfnews.com/amp/story/uae%2Ftransport%2Ffree-parking-till-2am-for-visitors-of-residential-villas-in-abu-dhabi-1.85061486 — in Abu Dhabi, the villa host registers a phone number with Mawaqif, visitor permits come by SMS and last up to 6 hours, parking is free until 2am and must be extended after that; event permits are requested by calling, within a set period. The article is from 2022, so the rules may have changed.
+   - Why unique: the log's "last hundred metres" idea helps a guest park at a venue; nothing helps a host whose guests come to their home.
+   - PHONIEX version: when an Abu Dhabi user sets up an evening gathering at home, the host's confirmation adds one line on guest parking with the official step to take («ضيوفك بيوقفون عند البيت؟ هذي طريقة تصريح الزوار»). The assistant never sends the SMS itself. No extra alert; if the gathering runs past midnight, the evening message for tomorrow can mention the 2am rule.
+
+### Gaps seen in others
+
+- New Gulf AI channels (Ajman Police AJP AI, HeyBreez, e& EASE) sell "no human needed" and don't say how to reach a person or whether callers are told it's AI. Webex is the exception: the AI notice plays first and can't be skipped.
+- Follow-ups that don't listen: Kronologic keeps sending reschedule invites after a clear no.
+- Late replies get a dead end (RXNT: "call the office") instead of a person or a next step.
+- Heritage and hotel pages with no Arabic (Najd Al Meqsar, Mezyad) even where the place is pure Emirati heritage.
+- Botless note-takers (Shadow) let other participants see nothing at all, the opposite of PHONIEX's consent-first minutes.
+- Sites with several parts to one visit (Jebel Hafit activities, Abu Dhabi tours with a coffee session) don't combine them into one plan.
+
+Running total: 843 sites logged (30 Nov – 30 Dec).
