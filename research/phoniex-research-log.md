@@ -2009,3 +2009,66 @@ Booking, reminder, AI and meeting tools:
 - Sites with several parts to one visit (Jebel Hafit activities, Abu Dhabi tours with a coffee session) don't combine them into one plan.
 
 Running total: 843 sites logged (30 Nov – 30 Dec).
+
+---
+
+## 2026-12-31 (UAE time)
+
+Note: text-only fetching, so colours and fonts were seen only where a page describes them. Today went to Al Dhafra (Al Mirfa, Al Mugheirah), Fujairah's Al Hayl, Al Madam, Bur Dubai's old souk, Abu Dhabi hospitals and memorials, Dubai's families-and-ladies taxi and domestic-help centres, plus restaurant waitlists, niche schedulers and newer note-takers. Vendor pages are the vendors' own claims. Failed or empty: MoHRE Tadbeer page (404), Mashreq virtual assistant (bot check), Spinach and Wudpecker G2 pages (no reviews yet).
+
+### Sites checked today (27)
+
+UAE sites (look, feel, tone, process):
+1. Tadbeer domestic-help centres (Dubizzle) — https://www.dubizzle.com/blog/property/tadbeer-uae/ — MoHRE-licensed; you state the role and hours, Tadbeer shares profiles, you shortlist, interviews are set at a centre; door-to-door visa paperwork.
+2. Abrahamic Family House (What's On, 2023) — https://whatson.ae/2023/03/abu-dhabi-mega-project-with-mosque-church-and-synagogue-now-open/ — Free entry, booking advised; booking also gets a free tour with in-house "storytellers".
+3. Al Madam buried village (Bayut) — https://www.bayut.com/mybayut/al-madam-ghost-village — Free, no booking; horror-flavoured tone; no safety or best-time advice for a desert site.
+4. Sheikh Shakhbout Medical City outpatient guide — https://ssmc.ae/outpatient-guide/ — Book by web, WhatsApp or phone; kiosk or QR self-check-in gives one ticket for all the day's services, queue followed on the phone.
+5. Wahat Al Karama (Abu Dhabi Culture) — https://abudhabiculture.ae/en/experience/historic-landmarks/wahat-al-karama — Solemn memorial tone, listen-to-page audio, 360° tour; English only.
+6. Rain Room Sharjah terms — https://rainroom.sharjahart.org/terms.htm — Fixed date and time, no exchange or refund; dark or shiny clothes can confuse the sensors; ID needed at the door.
+7. Danat Al Emarat Well Baby Clinic — https://danatalemarat.ae/women/services/obstetrics/well-baby-clinic/ — First visit due within 7 days of discharge; separate call-centre windows for new and postnatal bookings; warm tone.
+8. Dubai Taxi Families and Ladies Taxi — https://www.dubaitaxi.ae/en/our-services/ladies-and-family-taxi — Pink-roof taxis with female drivers for families and ladies; chosen as an option in Bolt or S'hail; availability not guaranteed (see idea 1).
+9. Al Hayl Castle, Fujairah (Bayut) — https://www.bayut.com/mybayut/al-hayl-castle/ — 1830s mud-brick compound with majlis rooms; a caretaker shows you round; 4x4 advised; no fees listed.
+10. RAK Police smart services (Gulf News, 2025 and 2024) — https://gulfnews.com/uae/people/ras-al-khaimah-police-launch-smart-services-system-to-cut-bureaucracy-1.500387551 and https://gulfnews.com/uae/transport/uae-new-appointment-system-for-drivers-license-tests-1.104084513 — AI-scored driving tests and a test-appointment system; no detail on how people book or get help.
+11. Bayt Al Wakeel restaurant (Gulf News) — https://gulfnews.com/food/bayt-al-wakeel-an-emirati-restaurant-in-a-75-year-old-restored-heritage-site-that-takes-you-back-to-the-1930s-1.1623597828003 — 1935 shipping agent's house of coral and gatch on the Creek; sand-coloured walls, sunset seating; no booking info.
+12. Beit Al Khair Society (Gulf News, 2018) — https://gulfnews.com/uae/society-works-to-give-underprivileged-emirati-families-a-life-of-dignity-1.797821 — Documents, then a home visit, then reassessment twice a year; Zakat kept in its own account.
+13. Lammah Al Bahr, Al Mugheirah (Abu Dhabi Media Office) — https://www.mediaoffice.abudhabi/en/sport/lammah-al-bahr-gathering-by-the-sea-festival-showcases-events-role-in-driving-engagement-and-strengthening-community-ties/ — Six-month beach festival; Sadu, pottery, calligraphy, boat-building and pearl-diving workshops; no registration steps given.
+14. Al Mirfa (Visit Abu Dhabi) — https://visitabudhabi.ae/en/where-to-go/marinas-waterfronts/al-mirfa — Seafaring heritage, fort museum, beach camping allowed but no rules stated; English only; distances disagree on the same page.
+15. Al Montazah Parks, Sharjah (Property Finder) — https://www.propertyfinder.ae/blog/al-montazah-parks/ — Ladies' Day every Tuesday; hours differ by weekday; ride height rules.
+16. Hatta Kayak (Visit Hatta) — https://www.visithatta.com/en/hatta-kayak — Age and weight limits per boat type; nothing on weather cancellation or refunds.
+
+Booking, reminder, AI and meeting tools:
+17. Sophiie AI receptionist — https://sophiie.ai/solutions/ai-receptionist — Books jobs, warm or cold transfer, sends call summaries; separate rules per business; no word on AI disclosure.
+18. echowin virtual receptionist — https://echo.win/use-cases/virtual-receptionist — Told to take a follow-up request rather than guess; routing rules for urgent vs routine; no disclosure or languages mentioned.
+19. Spinach AI — https://spinach.ai/content/ai-meeting-notes — Each attendee gets their own to-do list in Slack after the call; one-click Jira tickets; nothing on consent.
+20. Wudpecker — https://intercom.help/wudpecker/en/articles/9818652-discover-the-basics — Bot, desktop or phone recording; answers quote the transcript with links; ask one question across several meetings.
+21. Votars (AI Indigo review) — https://aiindigo.com/blog/votars-review-2026-does-the-multilingual-edge-actually-pay-off — 74 languages, Arabic not confirmed; reviewer warns dialects and code-switching are weak spots.
+22. TIMIFY — https://www.timify.com/en/features/ — Booking a service also books its linked room, staff and equipment; group waitlist fills cancelled spots automatically.
+23. Bókun (Capterra) — https://capterra.com/p/178518/Bokun/reviews/ — Users miss group bookings, minimum-numbers-to-run and automatic messages in travellers' own languages.
+24. CoverManager Virtual Waitlist — https://wf.covermanager.com/en/solution/virtual-waitlist — QR join, wait anywhere, SMS when the table is ready; response window "set" but not stated.
+25. Toast Tables guest experience — https://support.toasttab.com/en/article/Toast-Tables-The-Guest-Experience — Live place in line, reply 1 or 9; two-way texting only in four countries.
+26. Shore — https://www.shore.com/en/booking-software — WhatsApp reminders and deposits; sends happy reviews to Google and keeps unhappy ones internal.
+27. Setster (Capterra) — https://www.capterra.com/p/89989/Setster/ — Complaints: calendar sync drops, clients find rescheduling confusing, can't book two providers at once.
+
+### Unique ideas worth keeping
+
+1. **Who comes to your home (منو بييكم البيت؟)** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.dubaitaxi.ae/en/our-services/ladies-and-family-taxi Re-checked 2026-12-31: the page says the pink-roof taxis are driven by female drivers and are for families and ladies only; in the Bolt or S'hail app you pick the "Families and Ladies Taxi (Pink Roof)" option, then enter pickup and destination. It does not guarantee a female driver or say what happens when none is free; hospital and mall pickups are "upon availability". Whether a man may ride with his family, the page doesn't say. (QuranSheikh's optional female-teacher request, logged 2026-12-13, is a smaller example of the same need.)
+   - Why unique: the log notes female staff and women-only sessions at several sites, but no idea lets the person booking a home visit say who should come, and no site we have seen says plainly whether that wish is confirmed or only requested.
+   - PHONIEX version: when booking anything that comes to the house (cleaning, nurse, tutor, salon, repair), the assistant asks once: «تفضلون اللي ييكم البيت حرمة؟». The confirmation says honestly which it is: «مؤكد: بتيكم وحدة» or «طلبناها، بس المحل ما أكد». If the business later sends someone else, the household is told before the visit, with the choice to keep, move or cancel (counts in the 3 alerts). The preference is saved per household, not asked every time.
+
+2. **Appointments counted from a life event (من يوم الولادة)**
+   - From: https://danatalemarat.ae/women/services/obstetrics/well-baby-clinic/ — the first well-baby visit falls within 7 days after discharge, and discharge follow-ups are booked by the clinic itself.
+   - Why unique: the log ties reminders to events ("after Asr") and wakes registrations at their opening date, but no idea books something inside a window that starts from the user's own life event.
+   - PHONIEX version: when a user says «ولدت أم عيالي اليوم» or «طلع أبوي من المستشفى», the assistant asks once whether the clinic already gave the follow-up date; if not, it offers a slot inside the clinic's stated window and says where the window came from. Nothing medical is advised; no extra alerts.
+
+### Gaps seen in others
+
+- Review gating: Shore sends happy reviews to Google and keeps unhappy ones private. PHONIEX can promise every review goes to the same place.
+- AI receptionists (Sophiie, echowin) still don't say whether callers are told it's AI.
+- Women-only options (pink taxi, Ladies' Day) say nothing about what happens when the option isn't available.
+- Tickets with fixed times and no exchange (Rain Room) give no help to someone running late or ill.
+- Heritage and memorial pages in Al Dhafra and Abu Dhabi (Al Mirfa, Wahat Al Karama) are English only; Al Hayl lists no fees, only a caretaker.
+- Multilingual note-takers (Votars) are weakest exactly where Emiratis speak: dialect and Arabic-English mixing.
+- Tour tools (Bókun) lack automatic messages in the traveller's own language.
+
+Running total: 870 sites logged (30 Nov – 31 Dec).
