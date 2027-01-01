@@ -2072,3 +2072,57 @@ Booking, reminder, AI and meeting tools:
 - Tour tools (Bókun) lack automatic messages in the traveller's own language.
 
 Running total: 870 sites logged (30 Nov – 31 Dec).
+
+## 2027-01-01 (UAE time)
+
+Note: text-only fetching, so colours and fonts were seen only where a page describes them. Today went to Sharjah's smaller museums, Khor Fakkan and Kalba, Umm Al Quwain, Sharjah's park celebrations, Dubai's community wedding halls and volunteering, plus venue marketplaces, signup calendars, group polls and AI chat agents. Vendor pages are the vendors' own claims. Dropped because already in the log: Smart Police Stations, Taw-seel, Dola, Squire, Rallly, RAK National Museum, SMA online ticketing. Empty pages: two WAM articles (no body text), Khadlaj About page (metadata only).
+
+### Sites checked today (25)
+
+UAE sites (look, feel, tone, process):
+1. Al Mahatta Museum (whichmuseum) — https://whichmuseum.com/museum/al-mahatta-museum-sharjah-23992 — First UAE airport building; AED 5–10; seniors 60+ with one companion, PoD and school trips free; free on Museum Day, Martyrs' Day and National Day.
+2. Sharjah museum fee exemption (Khaleej Times, 2019) — https://www.khaleejtimes.com/article/free-entry-to-museums-in-uae-announced-but-for-select-residents?amp=1 — Elderly and PoD exempt; hearing-impaired tours and an autism-friendly programme for ages 7–12; no word on proof.
+3. Umm Al Quwain National Museum (Bayut) — https://www.bayut.com/mybayut/umm-al-quwain-museum-guide — Inside the 1768 fort; AED 4, under-15 free; short hours; phone number only, no booking or languages stated.
+4. Emirates Park Zoo (Headout) — https://www.headout.com/emirates-park-zoo-tickets/emirates-park-zoo-tickets-e-2312/ — No cancelling or rescheduling; basic ticket not valid on public holidays; animal activities depend on the animals' health; no heat-timing advice.
+5. Al Rafisah Dam, 1-day family trip (Visit Sharjah) — https://www.visitsharjah.com/al-rafisah-dam/suggested-itineraries/1-day-trip-for-families — Nine stops with durations but no clock times; kayaking listed with no booking step; English only.
+6. Fujairah hiking (Fujairah Tourism) — https://tourism.fujairah.ae/destinations/hiking — Trails for all levels, some lit by solar lights at night; hard trail "best with an expert"; accessibility controls; no best-time or safety detail.
+7. Jashe and Sahnah Festival, Kalba (Gulf News) — https://gulfnews.com/uae/sharjah-to-launch-first-jashe-and-sahnah-festival-in-kalba-later-this-month-1.500668757 — Four-day festival for sun-dried fish and fish paste; productive families sell; no registration steps given.
+8. Eid Al Etihad in Sharjah's parks (Gulf Today, 2026) — https://www.gulftoday.ae/news/2026/11/28/sharjahs-parks-and-public-spaces-welcome-families-visitors-for-55th-eid-al-etihad-celebrations — Park-by-park programme (Bedouin tent, wedding re-enactments, poetry nights, family stalls); no hours, prices or registration.
+9. Al Tawar and Al Barsha wedding halls (Dubai Municipality) — https://www.dm.gov.ae/projects/al-tawar-and-al-barsha-wedding-halls/ — 1,000 guests, splits into two halls of 500; bride's room, VIP entrance; traditional Dubai facades; no booking steps.
+10. Ma'an "We Volunteer" (Abu Dhabi Media Office) — https://www.mediaoffice.abudhabi/en/community/in-the-presence-of-theyab-bin-mohamed-bin-zayed-authority-of-social-contribution-maan-launches-we-volunteer-initiative/ — Register by site or app; a volunteer "ladder", ranking and incentives; no word on hours tracking.
+11. Emirati Chef's Table, Founder Series (Dubai Media Office, 2026) — https://mediaoffice.ae/en/news/2026/september/09-09/dubai-sme-and-kitopi-expand-the-emirati-chefs — Dubai SME and Kitopi give 12 Emirati food founders kitchens, delivery and marketing in three monthly batches.
+12. LiveWell with Nakheel festival — https://www.nakheel.com/media-centre/press-release/news-detail/2023/12/12/livewell-with-nakheel-launches-its-first-wellness-festival-feb — Free half-day resident festival, pre-registration on a microsite; five wellbeing themes.
+13. Amal, AI physician assistant (Gulf News, 2026) — https://gulfnews.com/uae/health/uae-unveils-amal-first-ai-physician-assistant-to-transform-patient-care-1.500441023 — EHS; pre-visit interview by link sent at booking, summary for the doctor; "curated" UAE dialect and accent; consent not mentioned.
+14. Nord Anglia NAS Abu Dhabi, book a visit — https://www.nordangliaeducation.com/nas-abu-dhabi/admissions/book-a-visit — Two fixed weekly group tours: one with the principal, one with admissions; English only.
+15. Saudi German Hospital, book an appointment — https://www.saudigerman.com/?p=189207 — Booking counts only after a customer-service call-back; no form detail on the page.
+16. LEGOLAND Dubai accessibility guide — https://www.legoland.com/dubai/plan-your-visit/before-you-visit/accessibility-guide-at-legoland-dubai-resort/ — Arabic and English PDF guides; nothing about passes, proof or quiet spaces on the page itself.
+17. Mumzworld Arabic app (Wamda, 2016) — https://www.wamda.com/2016/09/mumzworld-launches-arabic-app — Full Arabic catalogue took longest because of size; Arabic customer called "very important"; nothing on dialect or tone.
+
+Booking, scheduling and AI tools:
+18. Rosie — https://heyrosie.com — AI phone answering trained from the Google Business Profile; warm/cold and "waterfall" transfers; English and Spanish only; no AI-disclosure statement.
+19. Motion auto-scheduling — https://usemotion.com/help/time-management/auto-scheduling/concept-auto-scheduling — Tasks re-placed on the calendar whenever meetings or deadlines shift; no warnings described.
+20. Teamup event signups — https://calendar.teamup.com/kb/what-are-event-signups/ — Sign up with name and email only; button disappears at the cap or deadline; no waitlist.
+21. Bookly (Capterra reviews) — https://www.capterra.com/p/180137/Bookly/reviews — Complaints: paid add-ons for payments, updates breaking features; missing multi-slot and multi-day bookings.
+22. Goldie, barber app comparison — https://heygoldie.com/blog/best-booking-apps-for-barbers — Vendor's own roundup; walk-ins handled well only by a kiosk-and-TV app; Booksy clients loyal to the app, not the barber.
+23. meetergo, When2Meet alternative — https://meetergo.com/en/magazine/when2meet-alternative — Winning poll slot becomes a booking with invites; notes When2Meet stops at the overlap with no invite or reminder.
+24. Tidio Lyro, trust and quality — https://www.tidio.com/ai-agent/trust-and-quality/ — Answers only from the business's own content, shows each answer's source, says "I don't know" and hands over; AI disclosure left to the business.
+25. Peerspace for hosts — https://hosts.peerspace.com — Hourly venue rental with a host-set minimum; overtime billed in 30-minute blocks at a host-chosen rate (see idea 1).
+
+### Unique ideas worth keeping
+
+1. **Running over at the majlis or hall (طوّلنا؟)** ⭐ Best idea of the day, source re-checked.
+   - From: https://hosts.peerspace.com Re-checked 2027-01-01: the page says overtime is charged in 30-minute increments, the host picks the overtime rate (1x or 1.5x the hourly rate), and overtime is paid to the host after the booking, along with extras. Hosts also set a minimum rental time. Whether guests are told the overtime rule in advance or must agree to it, the page doesn't say.
+   - Why unique: the log covers extending parking permits and booking halls and majlis spaces, but nothing deals with the thing that always happens at Emirati gatherings: they run long. No site we have seen tells the person booking, in advance and plainly, what staying longer will cost.
+   - PHONIEX version: when booking a hall, majlis, chalet, tent or meeting room by the hour, the confirmation adds one line with the venue's overtime rule in plain words («لو طوّلتوا: كل نص ساعة زيادة بـ… والمكان يقرر إذا يسمح»), or says honestly that the venue hasn't said. Near the end, only if the user chose it at booking, one message (counts in the 3 alerts): «باقي ربع ساعة. تبون نطلب تمديد نص ساعة؟». The assistant asks the venue; it never agrees to extra charges on the user's behalf.
+
+### Gaps seen in others
+
+- Pending vs confirmed: Saudi German Hospital's booking only counts after a call-back, but the page doesn't say when that call comes. PHONIEX can say "طلبناه، ينتظر اتصالهم" and chase once.
+- Free-entry rules (seniors plus one companion, PoD, free national days at Sharjah museums) rarely say what proof to bring; tickets with no refund (Emirates Park Zoo) give no help when plans change.
+- Day itineraries (Al Rafisah) list durations but no clock times or booking steps; PHONIEX could turn one into a timed family day.
+- Signup calendars (Teamup) close the list at the cap with no waitlist.
+- AI agents (Rosie, Lyro) still leave AI disclosure to the business; Rosie speaks only English and Spanish.
+- Community events in Sharjah and Kalba give programmes but no hours, prices or registration.
+- Umm Al Quwain and Al Mahatta museum pages give no languages or booking, only a phone number.
+
+Running total: 895 sites logged (30 Nov 2026 – 1 Jan 2027).
