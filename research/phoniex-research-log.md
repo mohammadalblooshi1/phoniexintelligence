@@ -2126,3 +2126,57 @@ Booking, scheduling and AI tools:
 - Umm Al Quwain and Al Mahatta museum pages give no languages or booking, only a phone number.
 
 Running total: 895 sites logged (30 Nov 2026 – 1 Jan 2027).
+
+## 2027-01-02 (UAE time)
+
+Note: text-only fetching, so colours and fonts were not visible. Today went to Dubai and Abu Dhabi home healthcare, nature volunteering, tenancy and court e-services, garden and desert outings, henna season, plus board-minutes tools, invitation/RSVP tools, WhatsApp booking bots and newer AI note apps. Many entries are news, guide, store or review pages rather than the brand's own site; vendor pages are the vendors' own claims. Dropped because already in the log: Justlife (App Store entry logged), Aster doctor-at-home (myAster logged), volunteers.ae Ramadan listings. Not fetched: a Zawya page on MBRHE (blocked).
+
+### Sites checked today (25)
+
+UAE sites (look, feel, tone, process):
+1. Emirates LitFest digital pass (Gulf News) — https://gulfnews.com/uae/education/emirates-airline-festival-of-literature-in-dubai-now-offers-dh100-digital-tickets-1.76855547 — AED 100 for 10+ live-streamed sessions in Arabic and English; no word on watching later.
+2. Notice Nature (Emirates Nature-WWF) — https://emiratesnaturewwf.ae/page/notice-nature — Citizen science on 12 flagship species (tahr, eagle-owl, caracal); open to families; no join or logging steps on the page.
+3. Calo delivery time — https://help.calo.app/en/articles/4704095-how-to-change-the-delivery-time — Three taps to change the time, but it only takes effect after two days; no confirmation described.
+4. Dubai Miracle Garden (Khaleej Times) — https://www.khaleejtimes.com/travel/uae-attractions/dubai-miracle-garden-season-15-ticket-prices-opening-hours-best-time-to-visit — Resident prices with Emirates ID, PoD free, caregiver discount; 3-hour stay cap; weekday mornings for quiet, 7–9pm for lights.
+5. Dubai Pass, Miracle Garden ticket — https://dubaipass.visitdubai.com/ae/dubaipass/attractions/attractions/miracle-garden-general-admission — Valid any day to season end whatever date is printed; QR at e-gates; non-refundable.
+6. Salamati Home Healthcare (Gulf News) — https://gulfnews.com/amp/uae/health/salamati-home-healthcare-prioritise-your-convenience-comfort-and-well-being-1.1687419851164 — Book by call or WhatsApp and share location; home or hotel; no languages or arrival times.
+7. DrPlus Home Health Care (Khaleej Times) — https://www.khaleejtimes.com/kt-network/drplus-home-health-care-expands-doctor-on-call-services-in-dubai — Doctor visits to home, hotel or office by phone/WhatsApp; area list; no arrival promise.
+8. Call My Doctor platform (Khaleej Times) — https://www.khaleejtimes.com/kt-network/call-my-doctor-launches-digital-platform-to-strengthen-uaes-home-healthcare-ecosystem — Home visits "often within 30 minutes"; "timely updates" but no tracking, language or family detail.
+9. Tawtheeq, Abu Dhabi (Khaleej Times) — https://www.khaleejtimes.com/life-and-living/abu-dhabi-tawtheeq-platform-registration-process-fees-requirements — Landlord-only registration; AED 50 a year per contract; review about six minutes; no renewal reminder mentioned.
+10. Sharjah digital judicial platform (Gulf News, 2026) — https://gulfnews.com/uae/crime/sharjah-launches-integrated-digital-judicial-platform-1.500404582 — Courts, prosecution and notary online; tracking only for criminal cases; AI only "planned".
+11. Ootlah, Hatta hike and kayak — https://ootlah.com/en/oth/5670 — "Instant confirmation" yet tickets may take 10+ minutes; says "no cancellation" and also "full refund 48h before"; guides Hindi and English only.
+12. Love Lake, Al Qudra (The Luxe Voyager) — https://www.theluxevoyager.com/love-lake-dubai-heart-shaped-desert-lakes-timings-complete-guide/ — Free; October–April, early morning or before sunset; bring water and supplies; no toilets mentioned.
+13. UAE henna artists after Eid (Khaleej Times, 2026) — https://www.khaleejtimes.com/uae/henna-artists-booked-after-eid-al-adha — Artists booked up to a week after Eid; new clients come from seeing henna on relatives; no booking method described.
+14. Sharjah Ladies Club members' night (Gulf Today, 2026) — https://www.gulftoday.ae/news/2026/11/11/sharjah-ladies-club-brings-back-spirit-of-the-1980s — 300 members, 1980s theme, raffles and dinner; no registration detail.
+15. The Farm, Al Barari (TableAgent) — https://tableagent.com/dubai/the-farm-restaurant-al-barari/ — Garden restaurant; 15-minute slots, parties 1–99, access code for special events; no deposit stated.
+
+Booking, scheduling and AI tools:
+16. Milo — https://joinmilo.com/ — Family assistant by SMS; morning and evening rundowns to both parents; USD 24/month; no privacy wording on the page.
+17. Boardable AI minutes — https://docs.boardable.com/knowledge/generate-minutes-and-summaries — Prompt-based minutes from its own video calls; admin turns AI on for all meetings or none (no per-meeting consent); warns output may be wrong.
+18. Diligent, approval of minutes — https://www.diligent.com/gb/resources/blog/approval-of-minutes — Draft circulated early, factual corrections only, approved at the next meeting, later changes by formal amendment (see idea 1).
+19. Humanitix accessibility info — https://help.humanitix.com/en/articles/8914069-add-or-edit-accessibility-information-for-your-event — Access info shown on event page and ticket; optional checkout question on access needs, exported for the organiser.
+20. Punchbowl reminders — https://help.punchbowl.com/article/373-will-my-guests-receive-a-reminder-for-the-event — Host schedules one reminder up to 10 days before, to responders, non-responders or both.
+21. Greenvelope sub-events — https://support.greenvelope.com/hc/en-us/articles/43092437725463-How-to-Add-Custom-Questions-to-a-Wedding-RSVP-Meal-Choices-Song-Requests-and-Sub-Events — Sub-events as a checkbox question, limited by guest tag (already covered by the "ليالينا" idea).
+22. Wati clinic WhatsApp bot — https://www.wati.io/geo/how-healthcare-clinics-can-build-a-whatsapp-bot-for-appointment-booking — Buttons for booking, 48h and 2h reminders, shared inbox for human takeover; advises opt-in and keeping results out of bots; no Arabic mentioned.
+23. Bookedin (Capterra reviews) — https://www.capterra.com/p/224018/BookedIN/reviews/?page=3 — Complaints: price, lockouts, no invoicing, reminders that show only the service name, can't book two services in one slot.
+24. Cluely (Bluedot review, a competitor) — https://www.bluedothq.com/blog/cluely-review — Hidden live-call overlay, invisible to others and to recordings; consent and cheating concerns; a reported breach.
+25. Voicenotes (App Store) — https://apps.apple.com/ae/app/id6483293628 — Voice notes in 100+ languages, summaries, WhatsApp bot; tracking identifiers declared; a user misses the auto-join meeting bot.
+
+### Unique ideas worth keeping
+
+1. **Minutes stay a draft until the group confirms them (محضر مسودة لين نعتمده)** ⭐ Best idea of the day, source re-checked.
+   - From: https://www.diligent.com/gb/resources/blog/approval-of-minutes Re-checked 2027-01-02: the page says draft minutes should go to members early so corrections can be noted in advance; corrections cover factual errors or omissions only, not re-opening the debate; minutes are approved at the next meeting of the same group (early on the agenda, motion, second, majority vote); after approval they change only by a formal amendment at a later meeting, recorded in that meeting's minutes; the chair and/or secretary sign. The approved copy keeps absent members informed. Language: the page doesn't say.
+   - Why unique: the log's minutes ideas cover consent, your own share, open items, unanswered questions, contradictions and promises, but every one treats the AI's minutes as final the moment they appear. None has a draft stage or a record of what was corrected, which is exactly where AI minutes need a human check.
+   - PHONIEX version: minutes arrive marked «مسودة» to everyone who agreed to be recorded. Each person can flag a factual fix («هذا مب اللي انقال») but not re-argue a point; the assistant shows the fix to the host, who decides. At the start of the next meeting (or by a date the host picks), one line: «نعتمد محضر المرة اللي طافت؟». Once confirmed, the minutes are locked with «اعتمدها: …» and the date; any later change appears as a dated note, never a silent edit. Absent members get the confirmed copy, not the draft. No extra reminder beyond the 3-alert limit.
+
+### Gaps seen in others
+
+- Changes that don't apply yet: Calo's new delivery time starts two days later, and Dubai Pass tickets work on days other than the printed one. PHONIEX can say plainly «يبدأ من يوم …» in the confirmation.
+- Listings contradict themselves (Ootlah: "no cancellation" and "48h full refund"; "instant" but 10+ minutes). PHONIEX can flag the conflict and ask the venue instead of guessing.
+- Home healthcare in Dubai (Salamati, DrPlus, Call My Doctor) books by call or WhatsApp with no arrival window, staff language or family coordination stated.
+- AI minutes tools turn AI on for every meeting at once (Boardable) or hide it from others entirely (Cluely); PHONIEX's visible, per-meeting consent stays a clear difference.
+- WhatsApp bot builders (Wati) don't mention Arabic; booking tools' reminders show only a service name (Bookedin complaint).
+- Henna season: artists are booked up around Eid with no waitlist or booking flow mentioned; an Eid-week waitlist is open ground.
+- Tawtheeq and Sharjah's judicial platform mention no renewal reminder or status updates for civil cases.
+
+Running total: 920 sites logged (30 Nov 2026 – 2 Jan 2027).
